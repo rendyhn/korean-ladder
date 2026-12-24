@@ -1,0 +1,965 @@
+@1-1|안녕하세요?|Halo, saya Rina|Hello, I'm Rina
+> Memperkenalkan diri dengan sopan ~ Introduce yourself politely
+> Mengatakan “A adalah B” dan “A bukan B” ~ Say “A is B” and “A is not B”
+#N은/는 N이에요/예요|A adalah B|A is B
+= **은/는** menandai topik: “kalau soal A…”. Setelah batchim pakai 은 (선생님은), setelah vokal pakai 는 (저는). || **은/는** marks the topic: “as for A…”. After a batchim use 은 (선생님은), after a vowel 는 (저는).
+= Kata “adalah” menempel di belakang kata benda: setelah batchim **이에요**, setelah vokal **예요**. || “Is/am/are” is attached to the noun: after a batchim **이에요**, after a vowel **예요**.
+:학생 + 이에요¦학생이에요
+:친구 + 예요¦친구예요
+저[는] 리나[예요].|Saya Rina.|I am Rina.
+민수 씨[는] 학생[이에요].|Minsu pelajar.|Minsu is a student.
+제 이름[은] 유미[예요].|Nama saya Yumi.|My name is Yumi.
+#N이/가 아니에요|A bukan B|A is not B
+= Untuk menyangkal kata benda pakai **아니에요** dengan partikel **이/가**: 이 setelah batchim, 가 setelah vokal. || To deny a noun use **아니에요** with the particle **이/가**: 이 after a batchim, 가 after a vowel.
+저는 선생님[이 아니에요].|Saya bukan guru.|I am not a teacher.
+유미 씨는 제 친구[가 아니에요].|Yumi bukan teman saya.|Yumi is not my friend.
+아니요, 저는 학생[이 아니에요].|Tidak, saya bukan pelajar.|No, I am not a student.
+%처음 만나요|Pertama kali bertemu|Meeting for the first time
+민수: 안녕하세요? 저는 김민수예요.|Halo, saya Kim Minsu.|Hello, I'm Kim Minsu.
+리나: 안녕하세요? 제 이름은 리나예요.|Halo, nama saya Rina.|Hello, my name is Rina.
+민수: 리나 씨는 학생이에요?|Rina pelajar?|Are you a student, Rina?
+리나: 네, 저는 학생이에요. 민수 씨도 학생이에요?|Ya, saya pelajar. Minsu juga pelajar?|Yes, I'm a student. Are you a student too, Minsu?
+민수: 아니요, 저는 학생이 아니에요. 선생님이에요.|Bukan, saya bukan pelajar. Saya guru.|No, I'm not a student. I'm a teacher.
+리나: 아, 네. 만나서 반갑습니다.|Oh, begitu. Senang bertemu dengan Anda.|Oh, I see. Nice to meet you.
+민수: 네, 반가워요, 리나 씨.|Ya, senang bertemu, Rina.|Yes, nice to meet you, Rina.
+?민수 씨는 학생이에요?|아니요, 선생님이에요.|네, 학생이에요.|아니요, 가수예요.|네, 친구예요.|5
+&제 친구 유미|Teman saya Yumi|My friend Yumi
+안녕하세요?|Halo.|Hello.
+저는 리나예요.|Saya Rina.|I am Rina.
+저는 학생이에요.|Saya pelajar.|I am a student.
+이 사람은 제 친구예요.|Orang ini teman saya.|This person is my friend.
+이름은 유미예요.|Namanya Yumi.|Her name is Yumi.
+유미 씨는 학생이 아니에요.|Yumi bukan pelajar.|Yumi is not a student.
+유미 씨는 선생님이에요.|Yumi guru.|Yumi is a teacher.
+?리나 씨는 학생이에요?|네, 학생이에요.|아니요, 선생님이에요.|아니요, 유미예요.|네, 선생님이에요.|3
+?선생님은 누구예요?|유미|리나|민수|수진|7
+!Orang Korea jarang memanggil langsung dengan “kamu”. Pakai nama + **씨** (민수 씨) untuk yang setara, dan jabatan + **님** (선생님) untuk yang lebih tinggi. Jangan pakai 씨 untuk dirimu sendiri. || Koreans rarely say “you” directly. Use the name + **씨** (민수 씨) for equals and the title + **님** (선생님) for people above you. Never use 씨 for yourself.
+@1-2|어느 나라 사람이에요?|Asal negara dan pekerjaan|Countries and jobs
+> Menanyakan asal dan pekerjaan ~ Ask where someone is from and what they do
+> Memakai gaya formal 입니다 ~ Use the formal style 입니다
+#N입니다 / N입니까?|“Adalah” dalam gaya formal|“To be” in the formal style
+= Dalam situasi resmi (wawancara, pidato, perkenalan di kantor) pakai **입니다**; pertanyaannya **입니까?** Bentuknya sama setelah vokal dan batchim. Dibaca [임니다]. || In formal situations (interviews, speeches, introductions at work) use **입니다**; the question is **입니까?** The form is the same after vowels and batchim. It is pronounced [임니다].
+저는 회사원[입니다].|Saya karyawan.|I am an office worker.
+직업이 무엇[입니까]?|Apa pekerjaan Anda?|What is your job?
+저는 한국 사람[입니다].|Saya orang Korea.|I am Korean.
+#어느 / 무슨 N|“Yang mana” dan “apa”|“Which” and “what kind of”
+= **어느** memilih dari beberapa kemungkinan (negara mana), **무슨** menanyakan jenisnya (pekerjaan apa). || **어느** picks from a set (which country), **무슨** asks about the kind (what job).
+[어느] 나라 사람이에요?|Orang negara mana?|Which country are you from?
+[무슨] 일을 해요?|Kerjanya apa?|What work do you do?
+#N도|Juga|Also, too
+= **도** menggantikan 은/는 dan 이/가: 저는 → 저**도**. || **도** replaces 은/는 and 이/가: 저는 → 저**도**.
+저[도] 대학생이에요.|Saya juga mahasiswa.|I am a university student too.
+마이클 씨[도] 외국인이에요.|Michael juga orang asing.|Michael is a foreigner too.
+%회사에서|Di kantor|At the office
+수진: 안녕하세요? 저는 박수진입니다.|Halo, saya Park Sujin.|Hello, I am Park Sujin.
+마이클: 안녕하십니까? 저는 마이클입니다.|Selamat pagi, saya Michael.|Good morning, I am Michael.
+수진: 마이클 씨는 어느 나라 사람이에요?|Michael orang negara mana?|Which country are you from, Michael?
+마이클: 저는 미국 사람이에요. 수진 씨는 한국 사람이에요?|Saya orang Amerika. Sujin orang Korea?|I'm American. Are you Korean, Sujin?
+수진: 네, 한국 사람이에요. 마이클 씨는 직업이 뭐예요?|Ya, orang Korea. Apa pekerjaan Michael?|Yes, I'm Korean. What is your job, Michael?
+마이클: 저는 기자예요.|Saya wartawan.|I'm a reporter.
+수진: 아, 그래요? 저는 회사원이에요.|Oh, begitu? Saya karyawan.|Oh, really? I'm an office worker.
+?마이클 씨의 직업은 무엇입니까?|기자|회사원|의사|가수|6
+&우리 반 친구들|Teman-teman sekelas saya|My classmates
+저는 리나입니다.|Saya Rina.|I am Rina.
+저는 인도네시아 사람입니다.|Saya orang Indonesia.|I am Indonesian.
+저는 대학생입니다.|Saya mahasiswa.|I am a university student.
+유미 씨는 일본 사람입니다.|Yumi orang Jepang.|Yumi is Japanese.
+유미 씨는 간호사입니다.|Yumi perawat.|Yumi is a nurse.
+흐엉 씨는 베트남 사람입니다.|Huong orang Vietnam.|Huong is Vietnamese.
+흐엉 씨도 대학생입니다.|Huong juga mahasiswa.|Huong is a university student too.
+?유미 씨는 어느 나라 사람입니까?|일본|베트남|한국|인도네시아|4
+?누가 대학생입니까?|리나와 흐엉|유미와 흐엉|리나와 유미|유미|7
+!Untuk kewarganegaraan cukup tambahkan **사람** setelah nama negara: 인도네시아 사람. Orang Korea menyebut negaranya **한국** atau **우리나라** (“negara kami”). || For nationality just add **사람** after the country: 인도네시아 사람. Koreans call their country **한국** or **우리나라** (“our country”).
+@1-3|이게 뭐예요?|Benda: ini, itu, dan milik siapa|Things: this, that and whose
+> Menanyakan nama benda ~ Ask what things are called
+> Mengatakan milik siapa suatu benda ~ Say whose something is
+#이 / 그 / 저|Ini, itu, itu di sana|This, that, that over there
+= **이** dekat pembicara, **그** dekat lawan bicara (atau sudah dibicarakan), **저** jauh dari keduanya. Dengan 것 menjadi 이것, 그것, 저것; lisan: **이거, 그거, 저거**. || **이** is near the speaker, **그** near the listener (or already mentioned), **저** far from both. With 것 they become 이것, 그것, 저것; in speech **이거, 그거, 저거**.
+[이거]는 뭐예요?|Ini apa?|What is this?
+[그] 책은 사전이에요.|Buku itu kamus.|That book is a dictionary.
+[저] 사람은 누구예요?|Siapa orang di sana itu?|Who is that person over there?
+#N의 N|Milik|Of, 's
+= **의** menunjukkan pemilik dan biasanya dibaca [에]. Dalam percakapan sering dihilangkan: 민수 씨 가방. “Punya saya” = 제 거. || **의** shows the owner and is usually read [에]. In speech it is often dropped: 민수 씨 가방. “Mine” = 제 거.
+이거는 유미 씨[의] 우산이에요.|Ini payung Yumi.|This is Yumi's umbrella.
+선생님[의] 안경이에요.|Itu kacamata guru.|They are the teacher's glasses.
+그 휴대폰은 [제 거]예요.|HP itu punya saya.|That phone is mine.
+#N이/가|Penanda subjek|Subject marker
+= **이/가** menandai subjek, terutama saat memperkenalkan sesuatu yang baru atau menjawab “siapa/apa”. 이것이 → **이게**, 그것이 → **그게**. 누구 + 가 = **누가**, 저 + 가 = **제가**. || **이/가** marks the subject, above all when something is new or answers “who/what”. 이것이 → **이게**, 그것이 → **그게**. 누구 + 가 = **누가**, 저 + 가 = **제가**.
+[이게] 뭐예요?|Ini apa?|What is this?
+[제가] 리나예요.|Sayalah Rina.|I am Rina.
+%누구 거예요?|Punya siapa?|Whose is it?
+유미: 이게 뭐예요?|Ini apa?|What is this?
+민수: 그건 지갑이에요.|Itu dompet.|That is a wallet.
+유미: 민수 씨 지갑이에요?|Dompet Minsu?|Is it your wallet, Minsu?
+민수: 아니요, 제 거 아니에요. 리나 씨 거예요.|Bukan, bukan punya saya. Punya Rina.|No, it isn't mine. It's Rina's.
+유미: 그럼 저 시계는 누구 거예요?|Kalau jam di sana itu punya siapa?|Then whose is that watch over there?
+민수: 아, 저건 제 시계예요!|Ah, itu jam saya!|Ah, that is my watch!
+유미: 여기 있어요, 민수 씨.|Ini dia, Minsu.|Here you are, Minsu.
+민수: 고마워요.|Terima kasih.|Thanks.
+?지갑은 누구 거예요?|리나 씨 거|민수 씨 거|유미 씨 거|선생님 거|4
+&제 가방|Tas saya|My bag
+이거는 제 가방이에요.|Ini tas saya.|This is my bag.
+이거는 한국어 책이에요.|Ini buku bahasa Korea.|This is a Korean book.
+이거는 공책이에요.|Ini buku tulis.|This is a notebook.
+그리고 이거는 연필이에요.|Dan ini pensil.|And this is a pencil.
+이 사전은 제 사전이 아니에요.|Kamus ini bukan kamus saya.|This dictionary is not mine.
+선생님의 사전이에요.|Kamus guru.|It is the teacher's dictionary.
+이 휴대폰은 제 거예요.|HP ini punya saya.|This phone is mine.
+?사전은 누구 거예요?|선생님 거|리나 씨 거|친구 거|유미 씨 거|6
+?이 가방에 없는 것은 뭐예요?|우산|공책|연필|휴대폰|3
+!Saat memberi atau menerima barang, pakai kedua tangan, atau tangan kanan dengan tangan kiri menyentuh lengan kanan. Ini tanda hormat, terutama kepada orang yang lebih tua. || When you hand over or receive something, use both hands, or the right hand with the left touching the right arm. It shows respect, above all to older people.
+@1-4|어디에 있어요?|Ada di mana?|Where is it?
+> Mengatakan ada atau tidak ada ~ Say that something exists or not
+> Menyebut letak benda dan tempat ~ Say where things and places are
+#N이/가 있어요 / 없어요|Ada, punya / tidak ada, tidak punya|There is, have / there isn't, don't have
+= **있다** berarti “ada” dan “punya”. Lawannya bukan 안 있다, melainkan kata tersendiri: **없다**. || **있다** means both “there is” and “to have”. Its opposite is not 안 있다 but a word of its own: **없다**.
+의자[가 있어요].|Ada kursi.|There is a chair.
+저는 컴퓨터[가 없어요].|Saya tidak punya komputer.|I don't have a computer.
+시간[이 있어요]?|Ada waktu?|Do you have time?
+#N에 있어요|Berada di|To be at, in
+= **에** menandai tempat sesuatu berada. || **에** marks the place where something is.
+민수 씨는 도서관[에 있어요].|Minsu ada di perpustakaan.|Minsu is at the library.
+화장실이 어디[에 있어요]?|Toilet ada di mana?|Where is the toilet?
+#위 / 아래 / 앞 / 뒤 / 옆 / 안 / 밖|Kata letak|Position words
+= Urutannya terbalik dari bahasa Indonesia: benda dulu, baru letaknya: 책상 **위** = atas meja. || The order is the reverse of English: first the thing, then the position: 책상 **위** = on the desk.
+:위¦{{atas||on, above}}¦앞¦{{depan||in front}}¦안¦{{dalam||inside}}
+:아래, 밑¦{{bawah||under}}¦뒤¦{{belakang||behind}}¦밖¦{{luar||outside}}
+:옆¦{{samping||beside}}¦사이¦{{antara||between}}¦¦
+책상 [위에] 책이 있어요.|Di atas meja ada buku.|There is a book on the desk.
+은행은 병원 [옆에] 있어요.|Bank ada di samping rumah sakit.|The bank is next to the hospital.
+학교 [앞에] 식당이 있어요.|Di depan sekolah ada rumah makan.|There is a restaurant in front of the school.
+%화장실이 어디에 있어요?|Toilet di mana?|Where is the toilet?
+리나: 저기요, 화장실이 어디에 있어요?|Permisi, toilet di mana?|Excuse me, where is the toilet?
+아저씨: 저기 은행이 있어요. 은행 옆에 있어요.|Di sana ada bank. Toiletnya di samping bank.|There is a bank over there. It is next to the bank.
+리나: 감사합니다. 이 근처에 우체국도 있어요?|Terima kasih. Di dekat sini ada kantor pos juga?|Thank you. Is there a post office near here too?
+아저씨: 네, 있어요. 시장 뒤에 있어요.|Ada. Di belakang pasar.|Yes, there is. It is behind the market.
+리나: 시장은 어디예요?|Pasarnya di mana?|Where is the market?
+아저씨: 저 공원 앞이에요.|Di depan taman itu.|In front of that park.
+리나: 네, 감사합니다!|Baik, terima kasih!|Okay, thank you!
+?우체국은 어디에 있어요?|시장 뒤|은행 옆|공원 안|학교 앞|4
+&제 방|Kamar saya|My room
+여기는 제 방이에요.|Ini kamar saya.|This is my room.
+방에 책상과 의자가 있어요.|Di kamar ada meja dan kursi.|There are a desk and a chair in the room.
+책상 위에 컴퓨터가 있어요.|Di atas meja ada komputer.|There is a computer on the desk.
+컴퓨터 옆에 시계가 있어요.|Di samping komputer ada jam.|There is a clock next to the computer.
+책상 아래에 가방이 있어요.|Di bawah meja ada tas.|There is a bag under the desk.
+가방 안에 지갑이 있어요.|Di dalam tas ada dompet.|There is a wallet in the bag.
+창문은 책상 앞에 있어요.|Jendela ada di depan meja.|The window is in front of the desk.
+방에 텔레비전은 없어요.|Di kamar tidak ada TV.|There is no TV in the room.
+?지갑은 어디에 있어요?|가방 안|책상 위|의자 아래|창문 앞|6
+?방에 없는 것은 뭐예요?|텔레비전|컴퓨터|시계|창문|8
+!Untuk memanggil orang asing, katakan **저기요** (“permisi”). Di rumah makan orang juga memakai **여기요** atau **사장님** (“Bos”). || To get a stranger's attention say **저기요** (“excuse me”). In restaurants people also say **여기요** or **사장님** (“boss”).
+@1-5|전화번호가 몇 번이에요?|Angka, telepon, dan harga|Numbers, phone and prices
+> Menghitung dengan angka Sino-Korea ~ Count with Sino-Korean numbers
+> Menyebut nomor telepon dan harga ~ Say phone numbers and prices
+#일, 이, 삼…|Angka Sino-Korea|Sino-Korean numbers
+= Angka ini dipakai untuk **uang, nomor, tanggal, menit, lantai**. Puluhan dibuat dengan “dua-sepuluh”: 20 = 이십, 35 = 삼십오. Bilangan besar dikelompokkan per **만** (10.000), bukan per seribu: 50.000 = 오만. || These numbers are used for **money, numbers, dates, minutes and floors**. Tens are built as “two-ten”: 20 = 이십, 35 = 삼십오. Big numbers are grouped by **만** (10,000), not by thousand: 50,000 = 오만.
+:1 일¦2 이¦3 삼¦4 사¦5 오
+:6 육¦7 칠¦8 팔¦9 구¦10 십
+:100 백¦1.000 천¦10.000 만¦0 영/공¦{{16 [심뉵]||16 [심뉵]}}
+교실은 [삼] 층에 있어요.|Kelas ada di lantai tiga.|The classroom is on the third floor.
+책은 [만 오천] 원이에요.|Bukunya 15.000 won.|The book is 15,000 won.
+우리 집은 [십이] 층이에요.|Rumah saya di lantai 12.|My home is on the 12th floor.
+#몇 번 / 얼마예요?|Nomor berapa / berapa harganya?|What number / how much?
+= **몇** + kata satuan menanyakan angka; **얼마** menanyakan harga. Nomor telepon dibaca digit demi digit, 0 = **공**, tanda hubung = **의** [에]. || **몇** + a counter asks for a number; **얼마** asks for a price. Phone numbers are read digit by digit, 0 = **공**, the dash = **의** [에].
+전화번호가 [몇 번]이에요?|Nomor teleponnya berapa?|What is your phone number?
+이 우산은 [얼마예요]?|Payung ini berapa harganya?|How much is this umbrella?
+도서관은 [몇 층]에 있어요?|Perpustakaan ada di lantai berapa?|What floor is the library on?
+%전화번호|Nomor telepon|Phone number
+유미: 민수 씨, 전화번호가 몇 번이에요?|Minsu, nomor teleponnya berapa?|Minsu, what is your phone number?
+민수: 공일공 이삼사오의 육칠팔구예요.|010-2345-6789.|It's 010-2345-6789.
+유미: 공일공 이삼사오 육칠팔구, 맞아요?|010-2345-6789, benar?|010-2345-6789, right?
+민수: 네, 맞아요. 유미 씨 집은 어디예요?|Ya, benar. Rumah Yumi di mana?|Yes, right. Where do you live, Yumi?
+유미: 서울아파트 오 층이에요.|Apartemen Seoul lantai lima.|Seoul Apartments, fifth floor.
+민수: 어, 저도 서울아파트예요! 우리 집은 칠 층이에요.|Lho, saya juga di Apartemen Seoul! Rumah saya di lantai tujuh.|Oh, I'm in Seoul Apartments too! I'm on the seventh floor.
+유미: 정말요? 반가워요!|Sungguh? Senangnya!|Really? How nice!
+?유미 씨 집은 몇 층이에요?|오 층|칠 층|삼 층|이 층|5
+&문구점|Toko alat tulis|The stationery shop
+학교 앞에 가게가 있어요.|Di depan sekolah ada toko.|There is a shop in front of the school.
+가게에 볼펜과 공책이 있어요.|Di toko itu ada bolpoin dan buku tulis.|The shop has pens and notebooks.
+볼펜은 천오백 원이에요.|Bolpoinnya 1.500 won.|A pen is 1,500 won.
+공책은 삼천 원이에요.|Buku tulisnya 3.000 won.|A notebook is 3,000 won.
+가위는 오천 원이에요.|Guntingnya 5.000 won.|Scissors are 5,000 won.
+그 가게에 우산도 있어요.|Di toko itu ada payung juga.|The shop has umbrellas too.
+우산은 만 이천 원이에요.|Payungnya 12.000 won.|An umbrella is 12,000 won.
+?공책은 얼마예요?|3,000원|1,500원|5,000원|12,000원|4
+?우산은 얼마예요?|12,000원|5,000원|2,000원|10,000원|7
+!Banyak gedung Korea menulis lantai 4 sebagai **F**, karena angka empat (사) berbunyi sama dengan “mati” (사, 死). Kepercayaan serupa ada di Tiongkok dan Jepang. || Many Korean buildings label the 4th floor **F**, because the number four (사) sounds like “death” (사, 死). China and Japan have a similar belief.
+@1-6|가족이 몇 명이에요?|Keluarga dan angka asli Korea|Family and native Korean numbers
+> Menghitung orang dan umur ~ Count people and ages
+> Memperkenalkan keluarga ~ Introduce your family
+#하나, 둘, 셋…|Angka asli Korea|Native Korean numbers
+= Angka ini dipakai untuk **menghitung benda, orang, umur, dan jam**. Di depan kata satuan, lima angka memendek: 하나 → **한**, 둘 → **두**, 셋 → **세**, 넷 → **네**, 스물 → **스무**. || These numbers are used to **count things, people, ages and hours**. Before a counter five of them get shorter: 하나 → **한**, 둘 → **두**, 셋 → **세**, 넷 → **네**, 스물 → **스무**.
+:1 하나¦2 둘¦3 셋¦4 넷¦5 다섯
+:6 여섯¦7 일곱¦8 여덟¦9 아홉¦10 열
+:11 열하나¦20 스물¦30 서른¦40 마흔¦50 쉰
+동생이 [두] 명 있어요.|Saya punya dua adik.|I have two younger siblings.
+저는 [스무] 살이에요.|Umur saya dua puluh tahun.|I am twenty years old.
+의자가 [다섯] 개 있어요.|Ada lima kursi.|There are five chairs.
+#몇 명 / 몇 살|Berapa orang / umur berapa|How many people / how old
+= Urutannya: benda + angka + satuan. **명** untuk orang (hormat: 분), **살** untuk umur, **개** untuk benda. || The order is: noun + number + counter. **명** for people (polite: 분), **살** for age, **개** for things.
+가족이 [몇 명]이에요?|Keluarganya berapa orang?|How many people are in your family?
+동생은 [몇 살]이에요?|Adikmu umur berapa?|How old is your younger sibling?
+#N하고 N / N와/과 N|Dan (menghubungkan benda)|And (joining nouns)
+= **하고** dipakai dalam percakapan. **와/과** lebih tertulis: 와 setelah vokal, 과 setelah batchim. || **하고** is for conversation. **와/과** is more written: 와 after a vowel, 과 after a batchim.
+언니[하고] 남동생이 있어요.|Saya punya kakak perempuan dan adik laki-laki.|I have an older sister and a younger brother.
+아버지[와] 어머니는 부산에 있어요.|Ayah dan ibu ada di Busan.|My father and mother are in Busan.
+빵[과] 우유가 있어요.|Ada roti dan susu.|There are bread and milk.
+%가족사진|Foto keluarga|A family photo
+수진: 이거는 우리 가족사진이에요.|Ini foto keluarga saya.|This is a photo of my family.
+리나: 가족이 몇 명이에요?|Keluarganya berapa orang?|How many people are in your family?
+수진: 다섯 명이에요. 할머니, 부모님, 오빠, 그리고 저예요.|Lima orang: nenek, orang tua, kakak laki-laki, dan saya.|Five: my grandmother, my parents, my older brother and me.
+리나: 오빠는 몇 살이에요?|Kakakmu umur berapa?|How old is your brother?
+수진: 스물여덟 살이에요. 의사예요.|Dua puluh delapan tahun. Dia dokter.|Twenty-eight. He's a doctor.
+리나: 동생은 없어요?|Tidak punya adik?|Don't you have younger siblings?
+수진: 네, 없어요. 리나 씨는요?|Ya, tidak punya. Kalau Rina?|No, I don't. And you, Rina?
+리나: 저는 여동생이 한 명 있어요. 열다섯 살이에요.|Saya punya satu adik perempuan. Umurnya lima belas.|I have one younger sister. She's fifteen.
+?수진 씨 가족은 몇 명이에요?|다섯 명|네 명|세 명|여섯 명|3
+?리나 씨 동생은 몇 살이에요?|열다섯 살|스물여덟 살|스무 살|열 살|8
+&우리 가족|Keluarga saya|My family
+우리 가족은 모두 네 명이에요.|Keluarga saya semuanya empat orang.|There are four people in my family.
+아버지, 어머니, 누나 그리고 제가 있어요.|Ada ayah, ibu, kakak perempuan, dan saya.|There are my father, my mother, my older sister and me.
+아버지는 쉰 살이에요. 경찰이에요.|Ayah berumur lima puluh tahun. Beliau polisi.|My father is fifty. He is a police officer.
+어머니는 마흔여덟 살이에요. 학교 선생님이에요.|Ibu berumur empat puluh delapan tahun. Beliau guru sekolah.|My mother is forty-eight. She is a school teacher.
+누나는 스물네 살이에요. 남편이 있어요.|Kakak perempuan berumur dua puluh empat tahun. Dia punya suami.|My sister is twenty-four. She has a husband.
+저는 스무 살이에요. 대학생이에요.|Saya berumur dua puluh tahun. Saya mahasiswa.|I am twenty. I am a university student.
+집에 고양이도 두 마리 있어요.|Di rumah juga ada dua ekor kucing.|We also have two cats at home.
+?어머니의 직업은 뭐예요?|선생님|경찰|의사|대학생|4
+?누나는 몇 살이에요?|스물네 살|스무 살|마흔여덟 살|쉰 살|5
+!Sebutan kakak bergantung pada jenis kelamin **pembicara**: laki-laki memanggil 형 (kakak laki-laki) dan 누나 (kakak perempuan); perempuan memanggil 오빠 dan 언니. Adik selalu 동생. Orang Korea juga suka berkata **우리** (“kami”) untuk milik keluarga: 우리 엄마. || The word for an older sibling depends on the **speaker's** sex: men say 형 (older brother) and 누나 (older sister); women say 오빠 and 언니. Younger ones are always 동생. Koreans also like to say **우리** (“our”) for family: 우리 엄마.
+@1-7|매일 뭐 해요?|Kegiatan sehari-hari|Everyday activities
+> Mengatakan apa yang kamu lakukan ~ Say what you do
+> Membentuk kalimat sekarang dengan -아요/어요 ~ Form present sentences with -아요/어요
+#V/A-아요/어요|Bentuk sekarang yang sopan|The polite present
+= Buang 다, lihat vokal terakhir: **ㅏ/ㅗ → 아요**, vokal lain → **어요**, 하다 → **해요**. Vokal yang bertemu akan menyatu. || Drop 다 and look at the last vowel: **ㅏ/ㅗ → 아요**, other vowels → **어요**, 하다 → **해요**. Vowels that meet melt together.
+:가다 → 가요¦오다 → 와요¦보다 → 봐요
+:먹다 → 먹어요¦마시다 → 마셔요¦배우다 → 배워요
+:공부하다 → 공부해요¦쓰다 → 써요¦듣다 → 들어요
+저는 매일 운동[해요].|Saya berolahraga setiap hari.|I exercise every day.
+민수 씨는 지금 [자요].|Minsu sekarang tidur.|Minsu is sleeping now.
+동생은 한국어를 [배워요].|Adik saya belajar bahasa Korea.|My younger sibling is learning Korean.
+#N을/를|Penanda objek|Object marker
+= Menandai benda yang dikenai tindakan: **을** setelah batchim, **를** setelah vokal. || Marks what the action is done to: **을** after a batchim, **를** after a vowel.
+저는 커피[를] 마셔요.|Saya minum kopi.|I drink coffee.
+아버지는 신문[을] 읽어요.|Ayah membaca koran.|My father reads the newspaper.
+우리는 음악[을] 들어요.|Kami mendengarkan musik.|We listen to music.
+%뭐 해요?|Sedang apa?|What are you doing?
+민수: 유미 씨, 지금 뭐 해요?|Yumi, sedang apa?|Yumi, what are you doing?
+유미: 저는 책을 읽어요. 민수 씨는요?|Saya membaca buku. Kalau Minsu?|I'm reading a book. And you, Minsu?
+민수: 저는 영화를 봐요.|Saya menonton film.|I'm watching a film.
+유미: 영화를 좋아해요?|Suka film?|Do you like films?
+민수: 네, 아주 좋아해요. 매일 저녁에 봐요.|Ya, suka sekali. Saya menonton setiap malam.|Yes, a lot. I watch one every evening.
+유미: 저는 음악을 좋아해요. 매일 음악을 들어요.|Saya suka musik. Setiap hari saya mendengarkan musik.|I like music. I listen to music every day.
+민수: 그래요? 저도 음악을 좋아해요.|Oh ya? Saya juga suka musik.|Really? I like music too.
+?유미 씨는 지금 뭐 해요?|책을 읽어요.|영화를 봐요.|음악을 들어요.|밥을 먹어요.|2
+&리나의 하루|Sehari bersama Rina|Rina's day
+리나 씨는 아침에 일어나요.|Rina bangun di pagi hari.|Rina gets up in the morning.
+빵을 먹고 우유를 마셔요.|Ia makan roti dan minum susu.|She eats bread and drinks milk.
+그리고 학교에 가요.|Lalu ia pergi ke sekolah.|Then she goes to school.
+학교에서 한국어를 배워요.|Di sekolah ia belajar bahasa Korea.|At school she learns Korean.
+점심에는 친구하고 밥을 먹어요.|Siangnya ia makan nasi bersama teman.|At noon she eats with a friend.
+저녁에는 운동을 해요.|Sorenya ia berolahraga.|In the evening she exercises.
+밤에 샤워하고 자요.|Malamnya ia mandi lalu tidur.|At night she showers and goes to bed.
+?리나 씨는 아침에 뭐 먹어요?|빵|밥|과자|라면|2
+?저녁에 뭐 해요?|운동해요.|한국어를 배워요.|영화를 봐요.|일해요.|6
+!Kalimat yang sama bisa menjadi pernyataan, pertanyaan, dan ajakan; hanya nadanya yang berbeda: 가요. (Saya pergi) · 가요? (Pergi?) · 가요! (Ayo!). || The same sentence can be a statement, a question or an invitation; only the tone differs: 가요. (I go) · 가요? (Are you going?) · 가요! (Let's go!).
+@1-8|어디에 가요?|Pergi ke mana?|Where are you going?
+> Mengatakan tujuan dan tempat kegiatan ~ Say where you go and where you do things
+#N에 가요 / 와요|Pergi ke / datang ke|Go to / come to
+= **에** menandai tujuan dengan 가다, 오다, 다니다 (rutin pergi: sekolah, kerja). || **에** marks the destination with 가다, 오다, 다니다 (go regularly: school, work).
+저는 편의점[에 가요].|Saya pergi ke minimarket.|I'm going to the convenience store.
+친구가 우리 집[에 와요].|Teman datang ke rumah saya.|A friend is coming to my house.
+형은 대학교[에 다녀요].|Kakak kuliah.|My older brother goes to university.
+#N에서|Di (tempat melakukan sesuatu)|At, in (place of an action)
+= Untuk tempat **melakukan** sesuatu pakai **에서**; untuk tempat **berada** (있다/없다) pakai 에. || For the place where you **do** something use **에서**; for where something **is** (있다/없다) use 에.
+백화점[에서] 옷을 사요.|Saya membeli baju di toserba.|I buy clothes at the department store.
+언니는 약국[에서] 일해요.|Kakak perempuan saya bekerja di apotek.|My older sister works at a pharmacy.
+우리는 공원[에서] 운동해요.|Kami berolahraga di taman.|We exercise in the park.
+#N하고 같이|Bersama|Together with
+= **하고 같이** atau **와/과 함께** = bersama. Sendirian: **혼자**. || **하고 같이** or **와/과 함께** = together with. Alone: **혼자**.
+친구[하고 같이] 노래방에 가요.|Saya pergi ke karaoke bersama teman.|I go to karaoke with a friend.
+저는 [혼자] 영화관에 가요.|Saya pergi ke bioskop sendirian.|I go to the cinema alone.
+%같이 가요!|Ayo pergi bersama!|Let's go together!
+수진: 마이클 씨, 어디에 가요?|Michael, mau ke mana?|Michael, where are you going?
+마이클: 서점에 가요. 수진 씨는 어디에 가요?|Ke toko buku. Sujin mau ke mana?|To the bookshop. Where are you going, Sujin?
+수진: 저는 카페에 가요. 카페에서 친구를 만나요.|Saya ke kafe. Saya bertemu teman di kafe.|I'm going to a café. I'm meeting a friend there.
+마이클: 카페가 어디에 있어요?|Kafenya di mana?|Where is the café?
+수진: 서점 옆에 있어요.|Di samping toko buku.|It's next to the bookshop.
+마이클: 그럼 같이 가요!|Kalau begitu ayo bersama!|Then let's go together!
+수진: 네, 좋아요.|Ya, boleh.|Yes, good.
+?수진 씨는 카페에서 뭐 해요?|친구를 만나요.|책을 읽어요.|일해요.|공부해요.|3
+&우리 동네|Lingkungan saya|My neighbourhood
+저는 서울에 살아요.|Saya tinggal di Seoul.|I live in Seoul.
+우리 집 근처에 큰 백화점이 있어요.|Di dekat rumah saya ada toserba besar.|There is a big department store near my house.
+백화점 옆에는 미술관도 있어요.|Di samping toserba ada galeri seni juga.|There is also an art gallery next to it.
+저는 수영장에 다녀요.|Saya rutin pergi ke kolam renang.|I go to the swimming pool regularly.
+수영장에서 매일 아침 운동해요.|Setiap pagi saya berolahraga di kolam renang.|I exercise at the pool every morning.
+그리고 빵집에서 빵을 많이 사요.|Lalu saya membeli banyak roti di toko roti.|Then I buy a lot of bread at the bakery.
+저녁에는 친구와 함께 카페에서 커피를 마셔요.|Sorenya saya minum kopi di kafe bersama teman.|In the evening I drink coffee at a café with friends.
+?미술관은 어디에 있어요?|백화점 옆|빵집 앞|수영장 안|카페 뒤|3
+?이 사람은 어디에서 운동해요?|수영장|공원|운동장|헬스클럽|5
+!**노래방** (ruang bernyanyi) adalah hiburan yang populer di Korea. Satu grup menyewa ruangan sendiri, sehingga tidak perlu bernyanyi di depan orang asing. Ada juga **코인 노래방**, bayar per lagu. || **노래방** (singing room) is a popular pastime in Korea. A group rents its own room, so you never sing in front of strangers. There are also **코인 노래방**, where you pay per song.
+@1-9|몇 시예요?|Jam dan jadwal|Telling the time
+> Menyebutkan jam dan jadwal ~ Tell the time and your schedule
+#몇 시 몇 분|Jam berapa, menit berapa|What time is it
+= Jam memakai angka **asli Korea** (한 시, 두 시), menit memakai angka **Sino** (십 분). “Setengah” = **반**. || Hours use the **native** numbers (한 시, 두 시), minutes the **Sino** numbers (십 분). “Half past” = **반**.
+:1:00¦한 시¦7:30¦일곱 시 반
+:3:15¦세 시 십오 분¦12:50¦열두 시 오십 분
+지금 [몇 시]예요?|Sekarang jam berapa?|What time is it now?
+[두 시 이십 분]이에요.|Jam dua lewat dua puluh.|It is twenty past two.
+#N에 (시간)|Pada (waktu)|At (time)
+= Waktu diberi partikel **에**: 세 시에, 오전에. Tanpa 에: 지금, 오늘, 어제, 내일, 매일. || Time takes the particle **에**: 세 시에, 오전에. Without 에: 지금, 오늘, 어제, 내일, 매일.
+수업은 아홉 시[에] 시작해요.|Pelajaran mulai jam sembilan.|The class starts at nine.
+보통 몇 시[에] 자요?|Biasanya tidur jam berapa?|What time do you usually go to bed?
+#N부터 N까지|Dari … sampai …|From … to …
+= Untuk waktu pakai **부터 … 까지**. Untuk tempat pakai **에서 … 까지**. || For time use **부터 … 까지**. For places use **에서 … 까지**.
+아홉 시[부터] 열두 시[까지] 공부해요.|Saya belajar dari jam sembilan sampai dua belas.|I study from nine to twelve.
+점심시간은 열두 시[부터]예요.|Jam makan siang mulai jam dua belas.|Lunch break is from twelve.
+집[에서] 학교[까지] 삼십 분이에요.|Dari rumah ke sekolah tiga puluh menit.|It is thirty minutes from home to school.
+%회의 시간|Waktu rapat|Meeting time
+마이클: 수진 씨, 지금 몇 시예요?|Sujin, sekarang jam berapa?|Sujin, what time is it now?
+수진: 한 시 사십 분이에요.|Jam satu empat puluh.|It's one forty.
+마이클: 회의는 몇 시에 시작해요?|Rapatnya mulai jam berapa?|What time does the meeting start?
+수진: 두 시에 시작해요. 네 시에 끝나요.|Mulai jam dua. Selesai jam empat.|It starts at two. It ends at four.
+마이클: 두 시간이에요? 길어요!|Dua jam? Lama sekali!|Two hours? That's long!
+수진: 네. 회의 후에 같이 커피 마셔요.|Ya. Setelah rapat ayo minum kopi bersama.|Yes. Let's have coffee together after the meeting.
+마이클: 좋아요. 저는 여섯 시에 퇴근해요.|Boleh. Saya pulang kerja jam enam.|Good. I leave work at six.
+?회의는 몇 시에 끝나요?|네 시|두 시|한 시 사십 분|여섯 시|4
+&회사원의 하루|Sehari seorang karyawan|An office worker's day
+저는 보통 여섯 시 반에 일어나요.|Saya biasanya bangun jam setengah tujuh.|I usually get up at half past six.
+세수하고 아침을 먹어요.|Saya cuci muka dan sarapan.|I wash my face and have breakfast.
+여덟 시에 버스를 타요.|Jam delapan saya naik bus.|I take the bus at eight.
+아홉 시부터 여섯 시까지 회사에서 일해요.|Saya bekerja di kantor dari jam sembilan sampai jam enam.|I work at the office from nine to six.
+점심시간은 열두 시부터 한 시까지예요.|Istirahat makan siang dari jam dua belas sampai jam satu.|Lunch break is from twelve to one.
+일곱 시에 집에 와요.|Jam tujuh saya sampai di rumah.|I come home at seven.
+저녁을 먹고 한 시간 운동해요.|Saya makan malam lalu berolahraga satu jam.|I have dinner and exercise for an hour.
+보통 열한 시에 자요.|Biasanya saya tidur jam sebelas.|I usually go to bed at eleven.
+?몇 시에 버스를 타요?|여덟 시|여섯 시 반|아홉 시|일곱 시|3
+?저녁을 먹고 뭐 해요?|운동해요.|일해요.|버스를 타요.|세수해요.|7
+!Jam digital, tiket, dan militer di Korea memakai 24 jam, tetapi dalam percakapan orang berkata **오전** (pagi) atau **오후** (siang/sore) 3시. Waktu antara tengah malam dan subuh disebut **새벽**. || Digital clocks, tickets and the army use 24 hours in Korea, but in conversation people say **오전** (a.m.) or **오후** (p.m.) 3시. The time between midnight and dawn is called **새벽**.
+@1-10|생일이 언제예요?|Tanggal, hari, dan janji|Dates, days and plans
+> Menyebut tanggal, bulan, dan hari ~ Say dates, months and days
+> Mengajak teman ~ Invite a friend
+#년 / 월 / 일 / 요일|Tahun, bulan, tanggal, hari|Year, month, day, weekday
+= Urutannya dari besar ke kecil: 2026년 5월 3일. Angka Sino, dengan dua pengecualian: **유월** (Juni) dan **시월** (Oktober). “Tanggal berapa” = **며칠**. || The order goes from big to small: 2026년 5월 3일. Sino numbers, with two exceptions: **유월** (June) and **시월** (October). “What date” = **며칠**.
+오늘은 [며칠]이에요?|Hari ini tanggal berapa?|What is the date today?
+제 생일은 [시월 십이일]이에요.|Ulang tahun saya 12 Oktober.|My birthday is 12 October.
+오늘은 [무슨 요일]이에요?|Hari ini hari apa?|What day is it today?
+#N에 / N 전에 / N 후에|Pada, sebelum, sesudah|On, before, after
+= Hari dan tanggal memakai **에**. “Dua hari sebelumnya” = 이틀 **전에**; “setelah kelas” = 수업 **후에**. || Days and dates take **에**. “Before the exam” = 시험 **전에**; “after class” = 수업 **후에**.
+토요일[에] 친구를 만나요.|Hari Sabtu saya bertemu teman.|I meet a friend on Saturday.
+수업 [전에] 커피를 마셔요.|Sebelum pelajaran saya minum kopi.|I drink coffee before class.
+퇴근 [후에] 운동을 해요.|Setelah pulang kerja saya berolahraga.|I exercise after work.
+#V-(으)ㄹ까요?|Bagaimana kalau kita…?|Shall we…?
+= Untuk mengajak atau meminta pendapat. Setelah vokal **ㄹ까요**, setelah batchim **을까요**. || To suggest something or ask for an opinion. After a vowel **ㄹ까요**, after a batchim **을까요**.
+같이 영화를 [볼까요]?|Bagaimana kalau kita menonton film?|Shall we watch a film?
+일요일에 같이 점심을 [먹을까요]?|Hari Minggu kita makan siang bersama, yuk?|Shall we have lunch together on Sunday?
+몇 시에 [만날까요]?|Kita bertemu jam berapa?|What time shall we meet?
+%주말에 만나요|Bertemu di akhir pekan|Meeting at the weekend
+민수: 리나 씨, 생일이 언제예요?|Rina, ulang tahunnya kapan?|Rina, when is your birthday?
+리나: 오월 이십 일이에요.|Tanggal 20 Mei.|It's on 20 May.
+민수: 어, 이번 주 수요일이에요?|Lho, hari Rabu minggu ini?|Oh, is it this Wednesday?
+리나: 네, 맞아요.|Ya, benar.|Yes, that's right.
+민수: 그럼 같이 저녁을 먹을까요?|Kalau begitu makan malam bersama, yuk?|Then shall we have dinner together?
+리나: 수요일은 시간이 없어요. 토요일은 어때요?|Rabu saya tidak ada waktu. Bagaimana kalau Sabtu?|I have no time on Wednesday. How about Saturday?
+민수: 토요일 좋아요. 여섯 시에 만날까요?|Sabtu boleh. Ketemu jam enam?|Saturday is good. Shall we meet at six?
+리나: 네, 여섯 시에 만나요.|Ya, sampai ketemu jam enam.|Yes, see you at six.
+?두 사람은 언제 만나요?|토요일 여섯 시|수요일 여섯 시|토요일 다섯 시|일요일 여섯 시|7
+&유미의 달력|Kalender Yumi|Yumi's calendar
+오늘은 사월 육 일 월요일이에요.|Hari ini Senin, 6 April.|Today is Monday, 6 April.
+화요일과 목요일에는 한국어 수업이 있어요.|Selasa dan Kamis ada pelajaran bahasa Korea.|On Tuesday and Thursday there is Korean class.
+금요일은 휴일이에요.|Jumat hari libur.|Friday is a day off.
+토요일은 어머니 생일이에요.|Sabtu ulang tahun ibu.|Saturday is my mother's birthday.
+그래서 내일 백화점에서 케이크와 꽃을 사요.|Karena itu besok saya membeli kue dan bunga di toserba.|So tomorrow I'm buying a cake and flowers at the department store.
+다음 주 월요일부터 시험이 있어요.|Mulai Senin minggu depan ada ujian.|From next Monday there are exams.
+주말에는 집에서 공부해요.|Akhir pekan saya belajar di rumah.|At the weekend I study at home.
+?어머니 생일은 언제예요?|토요일|금요일|내일|월요일|4
+?다음 주에 무엇이 있어요?|시험|생일|휴일|파티|6
+!Di hari ulang tahun orang Korea makan **미역국** (sup rumput laut). Sup yang sama dimakan ibu setelah melahirkan, jadi ini juga cara mengingat jasa ibu. Sebaliknya, sebelum ujian sup ini dihindari karena rumput lautnya licin: “terpeleset” (미끄러지다) juga berarti gagal ujian. || On their birthday Koreans eat **미역국** (seaweed soup). Mothers eat the same soup after giving birth, so it is also a way to remember them. Before an exam people avoid it: the seaweed is slippery, and “to slip” (미끄러지다) also means to fail.
+@1-11|뭘 좋아해요?|Makanan dan kesukaan|Food and likes
+> Mengatakan suka, tidak suka, dan ingin ~ Say what you like, dislike and want
+#N을/를 좋아해요 · N이/가 좋아요|Suka|Like
+= Dua cara dengan arti hampir sama. **좋아하다** adalah kata kerja, jadi memakai 을/를; **좋다** kata sifat (“bagus, enak hati”), jadi memakai 이/가. Lawannya 싫어하다 dan 싫다. || Two ways with nearly the same meaning. **좋아하다** is a verb and takes 을/를; **좋다** is an adjective (“be good”) and takes 이/가. The opposites are 싫어하다 and 싫다.
+저는 딸기[를 좋아해요].|Saya suka stroberi.|I like strawberries.
+저는 한국 음식[이 좋아요].|Saya suka makanan Korea.|I like Korean food.
+동생은 생선[을 싫어해요].|Adik saya tidak suka ikan.|My younger brother dislikes fish.
+#V-고 싶어요|Ingin|Want to
+= Akar kata kerja + **고 싶어요**. Untuk orang ketiga: **-고 싶어 해요**. || Verb stem + **고 싶어요**. For a third person: **-고 싶어 해요**.
+비빔밥을 [먹고 싶어요].|Saya ingin makan bibimbap.|I want to eat bibimbap.
+한국에 [가고 싶어요].|Saya ingin pergi ke Korea.|I want to go to Korea.
+민수 씨는 집에서 [쉬고 싶어 해요].|Minsu ingin beristirahat di rumah.|Minsu wants to rest at home.
+#아주 / 너무 / 제일|Sangat, terlalu, paling|Very, too, most
+= Kata-kata ini berdiri di depan kata sifat atau kata kerja. **제일** dan **가장** = paling. || These words stand before the adjective or verb. **제일** and **가장** = most.
+이 수박은 [아주] 맛있어요.|Semangka ini enak sekali.|This watermelon is very tasty.
+저는 과일 중에서 귤을 [제일] 좋아해요.|Di antara buah-buahan saya paling suka jeruk.|Of all fruit I like tangerines most.
+%배가 고파요|Lapar|I'm hungry
+유미: 민수 씨, 배고파요. 뭐 먹고 싶어요?|Minsu, saya lapar. Mau makan apa?|Minsu, I'm hungry. What do you want to eat?
+민수: 저는 국수를 먹고 싶어요. 유미 씨는요?|Saya ingin makan mi. Kalau Yumi?|I want noodles. And you, Yumi?
+유미: 저는 고기를 먹고 싶어요. 돼지고기 좋아해요?|Saya ingin makan daging. Suka daging babi?|I want meat. Do you like pork?
+민수: 아니요, 저는 돼지고기를 안 먹어요. 닭고기는 좋아해요.|Tidak, saya tidak makan daging babi. Kalau ayam saya suka.|No, I don't eat pork. I like chicken.
+유미: 그럼 닭고기를 먹어요. 학교 앞 식당이 아주 맛있어요.|Kalau begitu ayo makan ayam. Rumah makan di depan sekolah enak sekali.|Then let's have chicken. The restaurant in front of the school is very good.
+민수: 좋아요. 그리고 카페에서 케이크도 먹어요!|Boleh. Lalu makan kue juga di kafe!|Good. And then cake at the café!
+?민수 씨가 안 먹는 음식은 뭐예요?|돼지고기|닭고기|국수|케이크|4
+&제가 좋아하는 음식|Makanan kesukaan saya|The food I like
+저는 과일을 아주 좋아해요.|Saya suka sekali buah.|I like fruit very much.
+사과, 포도, 바나나를 매일 먹어요.|Setiap hari saya makan apel, anggur, dan pisang.|I eat apples, grapes and bananas every day.
+그런데 야채는 싫어해요.|Tetapi saya tidak suka sayur.|But I dislike vegetables.
+한국 음식 중에서 김치찌개를 제일 좋아해요.|Di antara masakan Korea saya paling suka sup kimchi.|Of all Korean dishes I like kimchi stew most.
+김치찌개는 정말 맛있어요.|Sup kimchi benar-benar enak.|Kimchi stew is really tasty.
+오늘은 라면이 먹고 싶어요.|Hari ini saya ingin makan ramyeon.|Today I want ramyeon.
+라면하고 계란을 사요.|Saya membeli ramyeon dan telur.|I'm buying ramyeon and eggs.
+?이 사람이 싫어하는 것은 뭐예요?|야채|과일|라면|김치찌개|3
+?오늘 뭐 먹고 싶어요?|라면|김치찌개|사과|계란|6
+!“Kenyang” dalam bahasa Korea adalah 배가 **부르다**, “lapar” 배가 **고프다**. Sapaan **밥 먹었어요?** (“sudah makan?”) sering dipakai seperti “apa kabar”. Jawab saja 네, 먹었어요. || “Full” is 배가 **부르다** in Korean and “hungry” 배가 **고프다**. The greeting **밥 먹었어요?** (“have you eaten?”) is often used like “how are you?”. Just answer 네, 먹었어요.
+@1-12|비빔밥 하나 주세요|Memesan di rumah makan|Ordering in a restaurant
+> Memesan makanan dan minuman ~ Order food and drinks
+> Meminta dengan sopan ~ Make polite requests
+#N 주세요|Minta…|Please give me…
+= Benda + jumlah + **주세요**. Untuk satuan: 개 (benda), 잔 (gelas), 병 (botol), 그릇 (mangkuk), 인분 (porsi). **좀** membuatnya lebih halus. || Thing + amount + **주세요**. Counters: 개 (things), 잔 (glasses, cups), 병 (bottles), 그릇 (bowls), 인분 (portions). **좀** makes it softer.
+물 좀 [주세요].|Minta air.|Some water, please.
+비빔밥 [두 그릇] 주세요.|Bibimbap dua mangkuk.|Two bowls of bibimbap, please.
+불고기 [삼 인분] 주세요.|Bulgogi tiga porsi.|Three portions of bulgogi, please.
+#V-(으)세요|Silakan… / Tolong…|Please do…
+= Perintah sopan. Setelah vokal **세요**, setelah batchim **으세요**. Bentuk khusus: 먹다/마시다 → **드세요**. || A polite instruction. After a vowel **세요**, after a batchim **으세요**. Special: 먹다/마시다 → **드세요**.
+여기에 [앉으세요].|Silakan duduk di sini.|Please sit here.
+맛있게 [드세요].|Selamat menikmati.|Enjoy your meal.
+이쪽으로 [오세요].|Silakan ke sini.|Please come this way.
+#ㅂ 불규칙 (1)|Kata sifat berakhiran ㅂ|Adjectives ending in ㅂ
+= Pada banyak kata berakhiran ㅂ, ㅂ berubah menjadi 우 di depan vokal: 맵다 → **매워요**, 뜨겁다 → **뜨거워요**, 차갑다 → **차가워요**. || In many words ending in ㅂ, the ㅂ turns into 우 before a vowel: 맵다 → **매워요**, 뜨겁다 → **뜨거워요**, 차갑다 → **차가워요**.
+떡볶이가 너무 [매워요].|Tteokbokki-nya terlalu pedas.|The tteokbokki is too spicy.
+국이 [뜨거워요]. 천천히 드세요.|Supnya panas. Makanlah pelan-pelan.|The soup is hot. Eat slowly.
+%식당에서|Di rumah makan|At the restaurant
+종업원: 어서 오세요. 몇 분이세요?|Selamat datang. Berapa orang?|Welcome. How many of you?
+수진: 두 명이에요. 메뉴 좀 주세요.|Dua orang. Minta menunya.|Two. The menu, please.
+종업원: 네, 여기 있습니다. 뭐 드시겠어요?|Ya, ini. Mau makan apa?|Yes, here you are. What would you like?
+수진: 된장찌개 하나하고 냉면 하나 주세요.|Sup doenjang satu dan naengmyeon satu.|One doenjang stew and one cold noodles, please.
+마이클: 된장찌개는 매워요?|Sup doenjang pedas?|Is the doenjang stew spicy?
+종업원: 아니요, 안 매워요. 조금 짜요.|Tidak, tidak pedas. Agak asin.|No, it isn't. It's a little salty.
+마이클: 여기요, 맥주도 한 병 주세요.|Permisi, bir satu botol juga.|Excuse me, a bottle of beer too, please.
+종업원: 네, 잠깐만 기다리세요.|Baik, tunggu sebentar.|Yes, one moment, please.
+?두 사람은 무엇을 주문해요?|된장찌개와 냉면|비빔밥과 냉면|된장찌개와 불고기|김밥과 떡볶이|4
+&단골 식당|Rumah makan langganan|My regular restaurant
+우리 회사 앞에 작은 식당이 있어요.|Di depan kantor saya ada rumah makan kecil.|There is a small restaurant in front of my office.
+주인아주머니가 음식을 아주 잘 만들어요.|Ibu pemiliknya pandai memasak.|The lady who owns it cooks very well.
+저는 보통 김치찌개나 비빔밥을 시켜요.|Saya biasanya memesan sup kimchi atau bibimbap.|I usually order kimchi stew or bibimbap.
+반찬은 네 개 나와요.|Lauk pendampingnya ada empat.|Four side dishes come with it.
+반찬은 무료예요.|Lauk pendampingnya gratis.|The side dishes are free.
+김치찌개는 맵지만 맛있어요.|Sup kimchinya pedas tetapi enak.|The kimchi stew is spicy but tasty.
+한 그릇에 구천 원이에요.|Satu mangkuk 9.000 won.|A bowl costs 9,000 won.
+?반찬은 얼마예요?|무료|구천 원|네 개|천 원|5
+?김치찌개는 어때요?|맵지만 맛있어요.|싸지만 맛없어요.|달고 맛있어요.|짜고 비싸요.|6
+!Di rumah makan Korea, lauk kecil (**반찬**) dan air biasanya gratis dan boleh minta tambah: 반찬 **좀 더 주세요**. Sendok dan sumpit sering ada di laci meja, dan tidak ada budaya memberi tip. || In Korean restaurants the little side dishes (**반찬**) and water are usually free, and you may ask for more: 반찬 **좀 더 주세요**. Spoons and chopsticks are often in a drawer of the table, and tipping is not customary.
+@1-13|이 바지 얼마예요?|Belanja pakaian|Shopping for clothes
+> Menggambarkan barang ~ Describe things
+> Menawar dan membayar ~ Bargain and pay
+#A-(으)ㄴ N|Kata sifat di depan kata benda|Adjectives before a noun
+= Kata sifat berdiri **di depan** benda dan mendapat **ㄴ/은**: 크다 → **큰** 가방, 작다 → **작은** 가방. 있다/없다 mendapat **는**: 맛있**는** 빵. || The adjective stands **before** the noun and takes **ㄴ/은**: 크다 → **큰** 가방, 작다 → **작은** 가방. 있다/없다 take **는**: 맛있**는** 빵.
+[큰] 가방이 필요해요.|Saya perlu tas besar.|I need a big bag.
+[예쁜] 치마를 사고 싶어요.|Saya ingin membeli rok yang cantik.|I want to buy a pretty skirt.
+저는 [매운] 음식을 좋아해요.|Saya suka makanan pedas.|I like spicy food.
+#V/A-지만|Tetapi|But
+= Menyambung dua kalimat berlawanan. Untuk memulai kalimat baru: **하지만**, **그런데**. || Joins two contrasting sentences. To start a new sentence use **하지만**, **그런데**.
+이 구두는 예쁘[지만] 비싸요.|Sepatu ini bagus tetapi mahal.|These shoes are pretty but expensive.
+옷이 많[지만] 또 사고 싶어요.|Baju saya banyak, tetapi ingin beli lagi.|I have many clothes but want to buy more.
+#벌 / 켤레 / 장 / 권 / 대 / 마리|Kata satuan lain|More counters
+= Setiap jenis benda punya satuannya, dan memakai angka asli Korea. || Each kind of thing has its counter, used with native Korean numbers.
+:옷 한 벌¦{{baju||clothes}}¦책 두 권¦{{buku||books}}
+:양말 세 켤레¦{{kaus kaki, sepatu||socks, shoes}}¦차 네 대¦{{mobil, mesin||cars, machines}}
+:표 다섯 장¦{{tiket, kertas, kaus||tickets, paper, shirts}}¦개 여섯 마리¦{{hewan||animals}}
+티셔츠 두 [장] 주세요.|Kausnya dua helai.|Two T-shirts, please.
+양말 세 [켤레]에 오천 원이에요.|Kaus kaki tiga pasang lima ribu won.|Three pairs of socks for 5,000 won.
+%좀 깎아 주세요|Tolong kurangi harganya|A little cheaper, please
+주인: 어서 오세요. 뭘 찾으세요?|Selamat datang. Cari apa?|Welcome. What are you looking for?
+리나: 청바지를 사고 싶어요. 이 바지 얼마예요?|Saya ingin membeli jins. Celana ini berapa?|I'd like to buy jeans. How much are these?
+주인: 사만 오천 원이에요.|45.000 won.|45,000 won.
+리나: 예쁘지만 좀 비싸요. 다른 바지도 있어요?|Bagus tapi agak mahal. Ada celana lain?|They're nice but a bit expensive. Do you have others?
+주인: 이건 어때요? 삼만 원이에요.|Kalau ini bagaimana? 30.000 won.|How about these? 30,000 won.
+리나: 이건 너무 커요. 더 작은 바지 있어요?|Ini terlalu besar. Ada yang lebih kecil?|These are too big. Do you have a smaller pair?
+주인: 네, 여기 있어요.|Ada, ini.|Yes, here you are.
+리나: 좋아요. 두 벌 살게요. 좀 깎아 주세요!|Bagus. Saya beli dua. Kurangi sedikit, ya!|Good. I'll take two. A little cheaper, please!
+?리나 씨는 무엇을 사요?|작은 바지|큰 바지|치마|티셔츠|6
+&쇼핑|Belanja|Shopping
+저는 주말에 동생과 쇼핑을 해요.|Akhir pekan saya berbelanja dengan adik.|At the weekend I go shopping with my sister.
+백화점은 좋지만 너무 비싸요.|Toserba bagus tetapi terlalu mahal.|The department store is nice but too expensive.
+그래서 우리는 보통 시장에 가요.|Karena itu kami biasanya ke pasar.|So we usually go to the market.
+시장에는 싸고 예쁜 옷이 많아요.|Di pasar banyak baju murah dan bagus.|The market has many cheap, pretty clothes.
+오늘 저는 하얀 운동화 한 켤레를 사요.|Hari ini saya membeli sepasang sepatu kets putih.|Today I'm buying a pair of white trainers.
+운동화는 할인해서 이만 원이에요.|Sepatunya didiskon menjadi 20.000 won.|The trainers are reduced to 20,000 won.
+동생은 멋있는 모자를 사요.|Adik saya membeli topi keren.|My sister is buying a cool hat.
+?왜 시장에 가요?|옷이 싸서|집이 가까워서|백화점이 없어서|음식이 맛있어서|4
+?동생은 무엇을 사요?|모자|운동화|양말|치마|7
+!Menawar (**깎다**) lumrah di pasar tradisional seperti 남대문시장, tetapi tidak di toserba, minimarket, atau toko dengan label harga. Tulisan **1+1** (원 플러스 원) berarti beli satu gratis satu. || Bargaining (**깎다**) is normal in traditional markets such as 남대문시장, but not in department stores, convenience stores or shops with price tags. **1+1** (원 플러스 원) means buy one, get one free.
+@1-14|무슨 색을 좋아해요?|Warna dan penampilan|Colours and appearance
+> Menyebut warna dan pakaian ~ Name colours and clothes
+> Memuji penampilan ~ Pay a compliment
+#ㅎ 불규칙|Kata warna berakhiran ㅎ|Colour words ending in ㅎ
+= Pada kata warna, ㅎ hilang: 빨갛다 → **빨개요**, **빨간** 모자. Sebagai kata benda pakai 색: 빨간색. || In colour words the ㅎ disappears: 빨갛다 → **빨개요**, **빨간** 모자. As a noun use 색: 빨간색.
+:빨갛다¦빨개요¦빨간¦{{merah||red}}
+:파랗다¦파래요¦파란¦{{biru||blue}}
+:노랗다¦노래요¦노란¦{{kuning||yellow}}
+:하얗다¦하얘요¦하얀¦{{putih||white}}
+:까맣다¦까매요¦까만¦{{hitam||black}}
+[빨간] 모자가 예뻐요.|Topi merahnya bagus.|The red hat is pretty.
+가을 하늘이 정말 [파래요].|Langit musim gugur sungguh biru.|The autumn sky is really blue.
+#V/A-고|Dan (menyambung kalimat)|And (joining sentences)
+= **-고** menempel pada akar kata tanpa perubahan. Bisa berarti “dan” atau “lalu”. || **-고** is attached to the stem without any change. It can mean “and” or “and then”.
+이 원피스는 길[고] 예뻐요.|Gaun ini panjang dan cantik.|This dress is long and pretty.
+저는 청바지를 입[고] 운동화를 신어요.|Saya memakai jins dan sepatu kets.|I wear jeans and trainers.
+#V/A-네요|Wah, ternyata…|Oh, how…
+= Untuk hal yang baru kamu lihat atau sadari; cocok untuk memuji. || For something you have just seen or noticed; good for compliments.
+옷이 정말 잘 어울리[네요]!|Bajunya cocok sekali!|Those clothes really suit you!
+머리가 아주 기[네요].|Rambutnya panjang sekali, ya.|Your hair is really long!
+%파티에 뭘 입어요?|Pakai apa ke pesta?|What shall I wear to the party?
+유미: 수진 씨, 이 원피스 어때요?|Sujin, bagaimana gaun ini?|Sujin, how is this dress?
+수진: 예쁘네요! 그런데 너무 짧아요.|Cantik! Tapi terlalu pendek.|It's pretty! But it's too short.
+유미: 그럼 이 까만색 치마는요?|Kalau rok hitam ini?|Then what about this black skirt?
+수진: 와, 멋있네요. 하얀 블라우스하고 잘 어울려요.|Wah, keren. Cocok dengan blus putih.|Wow, that looks great. It goes well with a white blouse.
+유미: 구두는 빨간색을 신을까요?|Sepatunya pakai yang merah?|Shall I wear red shoes?
+수진: 아니요, 검은색이 더 좋아요.|Jangan, yang hitam lebih bagus.|No, black is better.
+유미: 고마워요, 수진 씨!|Terima kasih, Sujin!|Thanks, Sujin!
+?유미 씨는 무엇을 입어요?|까만 치마와 하얀 블라우스|짧은 원피스|빨간 치마와 구두|파란 스웨터|4
+&우리 가족의 옷|Pakaian keluarga saya|My family's clothes
+오늘은 사촌 언니의 결혼식이에요.|Hari ini pernikahan sepupu saya.|Today is my cousin's wedding.
+아버지는 검은색 양복을 입고 파란 넥타이를 매요.|Ayah memakai setelan hitam dan dasi biru.|My father wears a black suit and a blue tie.
+어머니는 분홍색 한복을 입어요.|Ibu memakai hanbok merah muda.|My mother wears a pink hanbok.
+한복은 치마가 길고 색깔이 아름다워요.|Rok hanbok panjang dan warnanya indah.|The skirt of a hanbok is long and its colours are beautiful.
+저는 초록색 원피스를 입고 낮은 구두를 신어요.|Saya memakai gaun hijau dan sepatu berhak rendah.|I wear a green dress and low shoes.
+언니는 하얀 드레스를 입어요.|Sepupu saya memakai gaun putih.|My cousin wears a white dress.
+모두 정말 멋있네요!|Semuanya sungguh menawan!|Everyone looks wonderful!
+?어머니는 무엇을 입어요?|한복|양복|원피스|드레스|3
+?이 사람의 원피스는 무슨 색이에요?|초록색|분홍색|하얀색|파란색|5
+!Kata “memakai” berbeda menurut bagian tubuh: baju **입다**, sepatu dan kaus kaki **신다**, topi dan kacamata **쓰다**, sarung tangan dan cincin **끼다**, dasi **매다**. Melepas semuanya: **벗다**. || “To wear” depends on the part of the body: clothes **입다**, shoes and socks **신다**, hats and glasses **쓰다**, gloves and rings **끼다**, ties **매다**. Taking any of them off: **벗다**.
+@1-15|날씨가 어때요?|Cuaca dan musim|Weather and seasons
+> Menggambarkan cuaca ~ Describe the weather
+> Memberi alasan sederhana ~ Give simple reasons
+#ㅂ 불규칙 (2)|Panas, dingin, dan kawan-kawan|Hot, cold and friends
+= Kata cuaca juga ikut pola ㅂ → 우: 덥다 → **더워요**, **더운** 날; 춥다 → **추워요**, **추운** 날. Pengecualian: 입다, 좁다 → 입어요, 좁아요. || Weather words also follow ㅂ → 우: 덥다 → **더워요**, **더운** 날; 춥다 → **추워요**, **추운** 날. Exceptions: 입다, 좁다 → 입어요, 좁아요.
+여름은 아주 [더워요].|Musim panas panas sekali.|Summer is very hot.
+[추운] 날에는 집에 있어요.|Di hari yang dingin saya di rumah saja.|On cold days I stay at home.
+#V/A-아서/어서 (1)|Karena|Because
+= Alasan + **아서/어서** + akibat. Cara membentuknya sama dengan -아요/어요. Tidak dipakai untuk perintah atau ajakan. || Reason + **아서/어서** + result. It is formed like -아요/어요. Do not use it before a command or suggestion.
+날씨가 좋[아서] 산책해요.|Karena cuacanya bagus, saya jalan-jalan.|The weather is nice, so I take a walk.
+비가 [와서] 집에 있어요.|Karena hujan, saya di rumah.|It is raining, so I am at home.
+길이 막[혀서] 늦어요.|Karena macet, saya terlambat.|There is a traffic jam, so I am late.
+#자주 / 가끔 / 항상 / 별로|Seberapa sering, seberapa banyak|How often, how much
+= **별로** selalu bersama bentuk negatif: 별로 **안** 추워요 = tidak begitu dingin. || **별로** always goes with a negative: 별로 **안** 추워요 = not very cold.
+한국은 여름에 비가 [자주] 와요.|Di Korea sering hujan pada musim panas.|In Korea it often rains in summer.
+오늘은 [별로 안] 추워요.|Hari ini tidak begitu dingin.|It is not very cold today.
+%어느 계절을 좋아해요?|Suka musim apa?|Which season do you like?
+마이클: 요즘 날씨가 정말 따뜻해요.|Akhir-akhir ini cuacanya hangat sekali.|The weather is really warm these days.
+흐엉: 네, 봄이에요. 꽃도 많이 피었어요.|Ya, sudah musim semi. Bunga juga banyak yang mekar.|Yes, it's spring. Many flowers are out too.
+마이클: 흐엉 씨는 어느 계절을 제일 좋아해요?|Huong paling suka musim apa?|Which season do you like best, Huong?
+흐엉: 저는 겨울을 좋아해요. 베트남 남쪽에는 눈이 안 와서 눈이 신기해요.|Saya suka musim dingin. Di Vietnam selatan tidak ada salju, jadi salju menarik bagi saya.|I like winter. There is no snow in southern Vietnam, so snow fascinates me.
+마이클: 한국의 겨울은 많이 추워요.|Musim dingin di Korea dingin sekali.|Winter in Korea is very cold.
+흐엉: 맞아요. 하지만 스키를 타고 싶어요!|Benar. Tapi saya ingin main ski!|True. But I want to ski!
+마이클: 저는 가을이 좋아요. 시원하고 단풍이 아름다워요.|Saya suka musim gugur. Sejuk dan daunnya indah.|I like autumn. It's cool and the leaves are beautiful.
+?흐엉 씨는 왜 겨울을 좋아해요?|눈이 신기해서|시원해서|단풍이 아름다워서|꽃이 많아서|4
+&한국의 사계절|Empat musim di Korea|The four seasons in Korea
+한국에는 봄, 여름, 가을, 겨울이 있어요.|Di Korea ada musim semi, panas, gugur, dan dingin.|Korea has spring, summer, autumn and winter.
+봄은 따뜻하고 바람이 자주 불어요.|Musim semi hangat dan sering berangin.|Spring is warm and often windy.
+여름은 덥고 비가 많이 와요.|Musim panas panas dan banyak hujan.|Summer is hot and it rains a lot.
+그래서 사람들이 바다나 수영장에 가요.|Karena itu orang-orang pergi ke laut atau kolam renang.|So people go to the sea or the pool.
+가을은 하늘이 맑고 시원해서 산에 많이 가요.|Musim gugur langitnya cerah dan sejuk, jadi banyak yang ke gunung.|In autumn the sky is clear and it is cool, so many go to the mountains.
+겨울은 춥고 눈이 와요.|Musim dingin dingin dan turun salju.|Winter is cold and it snows.
+겨울에는 스키를 타는 사람이 많아요.|Pada musim dingin banyak orang bermain ski.|In winter many people ski.
+?여름에 사람들은 어디에 가요?|바다|산|스키장|도서관|4
+?가을 날씨는 어때요?|맑고 시원해요.|덥고 비가 와요.|춥고 눈이 와요.|따뜻하고 흐려요.|5
+!Musim hujan di Korea disebut **장마**, biasanya dari akhir Juni sampai akhir Juli. Musim semi kadang disertai **황사**, debu kuning dari gurun di Tiongkok dan Mongolia. || The Korean rainy season is called **장마** and usually lasts from late June to late July. Spring sometimes brings **황사**, yellow dust from the deserts of China and Mongolia.
+@1-16|주말에 뭐 했어요?|Bercerita tentang akhir pekan|Talking about your weekend
+> Bercerita tentang masa lampau ~ Talk about the past
+> Mengatakan tujuan pergi ~ Say what you go somewhere for
+#V/A-았어요/었어요|Bentuk lampau|The past
+= Ambil bentuk -아요/어요, buang 요, tambahkan **ㅆ어요**: 가요 → **갔어요**, 먹어요 → **먹었어요**, 해요 → **했어요**. Kata benda: 학생**이었어요**, 친구**였어요**. || Take the -아요/어요 form, drop 요 and add **ㅆ어요**: 가요 → **갔어요**, 먹어요 → **먹었어요**, 해요 → **했어요**. Nouns: 학생**이었어요**, 친구**였어요**.
+어제 친구를 [만났어요].|Kemarin saya bertemu teman.|I met a friend yesterday.
+파티가 아주 [재미있었어요].|Pestanya seru sekali.|The party was great fun.
+주말에 집에서 [쉬었어요].|Akhir pekan saya beristirahat di rumah.|I rested at home at the weekend.
+#V-(으)러 가다|Pergi untuk|Go in order to
+= **-(으)러** menunjukkan tujuan, hanya dengan 가다, 오다, 다니다. || **-(으)러** gives the purpose, only with 가다, 오다, 다니다.
+사진을 [찍으러] 공원에 갔어요.|Saya ke taman untuk memotret.|I went to the park to take photos.
+밥 [먹으러] 가요!|Ayo pergi makan!|Let's go and eat!
+#V-기 전에 / V-(으)ㄴ 후에|Sebelum … / setelah …|Before … / after …
+= Sebelum melakukan: akar + **기 전에**. Setelah melakukan: akar + **(으)ㄴ 후에** (atau 다음에). || Before doing: stem + **기 전에**. After doing: stem + **(으)ㄴ 후에** (or 다음에).
+[자기 전에] 책을 읽어요.|Sebelum tidur saya membaca buku.|I read before going to bed.
+[청소한 후에] 커피를 마셨어요.|Setelah bersih-bersih saya minum kopi.|After cleaning I drank coffee.
+%월요일 아침|Senin pagi|Monday morning
+수진: 마이클 씨, 주말 잘 보냈어요?|Michael, akhir pekannya menyenangkan?|Michael, did you have a good weekend?
+마이클: 네, 토요일에 설악산에 갔어요.|Ya, Sabtu saya pergi ke Gunung Seorak.|Yes, on Saturday I went to Mt Seorak.
+수진: 와, 등산했어요? 힘들었어요?|Wah, mendaki? Capek?|Wow, did you hike? Was it hard?
+마이클: 조금 힘들었지만 경치가 정말 아름다웠어요.|Agak capek, tetapi pemandangannya indah sekali.|A little hard, but the view was really beautiful.
+수진: 사진도 많이 찍었어요?|Banyak memotret juga?|Did you take many photos too?
+마이클: 네, 여기 보세요. 수진 씨는 뭐 했어요?|Ya, lihat ini. Sujin ngapain?|Yes, look here. What did you do, Sujin?
+수진: 저는 청소하고 빨래했어요. 그리고 드라마를 봤어요.|Saya bersih-bersih dan mencuci. Lalu menonton drama.|I cleaned and did the laundry. And I watched a drama.
+?수진 씨는 주말에 뭐 했어요?|집안일을 했어요.|등산했어요.|사진을 찍었어요.|파티를 했어요.|7
+&부산 여행|Perjalanan ke Busan|A trip to Busan
+지난주에 친구와 부산으로 여행을 갔어요.|Minggu lalu saya berwisata ke Busan bersama teman.|Last week I travelled to Busan with a friend.
+기차를 타고 갔어요.|Kami naik kereta.|We went by train.
+먼저 시장을 구경했어요.|Pertama kami melihat-lihat pasar.|First we looked around the market.
+시장에서 맛있는 생선을 먹었어요.|Di pasar kami makan ikan yang enak.|At the market we ate delicious fish.
+그다음에 바다에서 놀았어요.|Setelah itu kami bermain di laut.|After that we played at the sea.
+밤에는 바다 앞에서 사진을 많이 찍었어요.|Malamnya kami banyak memotret di depan laut.|At night we took many photos by the sea.
+피곤했지만 정말 즐거웠어요.|Capek, tetapi sungguh menyenangkan.|We were tired, but it was really enjoyable.
+?부산에 어떻게 갔어요?|기차로|버스로|비행기로|배로|2
+?시장에서 뭐 했어요?|생선을 먹었어요.|수영했어요.|옷을 샀어요.|잤어요.|4
+!Mendaki gunung adalah salah satu hobi favorit orang Korea; sekitar 70% daratannya memang pegunungan atau perbukitan. Di puncak orang makan 김밥 dan saling menyapa walau tidak kenal. || Hiking is one of Koreans' favourite hobbies; about 70% of the land is mountains and hills. On the summit people eat 김밥 and greet each other even as strangers.
+@1-17|취미가 뭐예요?|Hobi dan kemampuan|Hobbies and abilities
+> Membicarakan hobi ~ Talk about hobbies
+> Mengatakan bisa dan tidak bisa ~ Say what you can and cannot do
+#V-(으)ㄹ 수 있어요 / 없어요|Bisa / tidak bisa|Can / cannot
+= Kemampuan atau kemungkinan. Setelah vokal **ㄹ 수**, setelah batchim **을 수**. || Ability or possibility. After a vowel **ㄹ 수**, after a batchim **을 수**.
+저는 기타를 [칠 수 있어요].|Saya bisa bermain gitar.|I can play the guitar.
+오늘은 [만날 수 없어요].|Hari ini saya tidak bisa bertemu.|I can't meet today.
+한글을 [읽을 수 있어요]?|Bisa membaca hangeul?|Can you read Hangeul?
+#안 / 못|Tidak / tidak bisa|Not / cannot
+= **안** = tidak (karena tidak mau atau memang begitu), **못** = tidak bisa. Letaknya di depan kata kerja; pada kata …하다 letaknya di depan 하다: 운동 **안** 해요. Bentuk panjang: **-지 않다, -지 못하다**. || **안** = not (by choice or simply so), **못** = cannot. They stand before the verb; with …하다 words before 하다: 운동 **안** 해요. Long forms: **-지 않다, -지 못하다**.
+저는 술을 [안] 마셔요.|Saya tidak minum minuman keras.|I don't drink alcohol.
+어제 [못] 잤어요.|Kemarin saya tidak bisa tidur.|I couldn't sleep yesterday.
+이 문제는 어렵[지 않아요].|Soal ini tidak sulit.|This problem is not difficult.
+#V-는 것|Hal melakukan…|Doing…
+= Mengubah kata kerja menjadi kata benda. 것을 → **걸**, 것이 → **게** dalam percakapan. || Turns a verb into a noun. 것을 → **걸**, 것이 → **게** in speech.
+저는 그림 그리[는 것]을 좋아해요.|Saya suka menggambar.|I like drawing.
+제 취미는 노래하[는 거]예요.|Hobi saya bernyanyi.|My hobby is singing.
+%같이 배드민턴 쳐요|Ayo main bulu tangkis|Let's play badminton
+민수: 리나 씨는 취미가 뭐예요?|Hobi Rina apa?|What are your hobbies, Rina?
+리나: 저는 배드민턴을 좋아해요. 인도네시아에서 인기가 아주 많아요.|Saya suka bulu tangkis. Di Indonesia sangat populer.|I like badminton. It's very popular in Indonesia.
+민수: 잘 쳐요?|Jago?|Are you good at it?
+리나: 네, 조금 쳐요. 민수 씨도 칠 수 있어요?|Ya, lumayan. Minsu bisa main juga?|Yes, a bit. Can you play too, Minsu?
+민수: 아니요, 저는 배드민턴은 못 쳐요. 축구는 잘해요.|Tidak, saya tidak bisa bulu tangkis. Kalau sepak bola saya jago.|No, I can't play badminton. I'm good at football.
+리나: 배드민턴은 어렵지 않아요. 제가 가르쳐 줄게요.|Bulu tangkis tidak sulit. Nanti saya ajari.|Badminton isn't hard. I'll teach you.
+민수: 정말요? 그럼 토요일에 체육관에서 만나요!|Sungguh? Kalau begitu Sabtu ketemu di gedung olahraga!|Really? Then let's meet at the gym on Saturday!
+?민수 씨가 잘하는 것은 뭐예요?|축구|배드민턴|농구|수영|5
+&내 취미|Hobi saya|My hobby
+제 취미는 요리하는 것과 사진을 찍는 거예요.|Hobi saya memasak dan memotret.|My hobbies are cooking and taking photos.
+저는 드라마에서 한국 음식을 보고 요리를 시작했어요.|Saya mulai memasak setelah melihat makanan Korea di drama.|I started cooking after seeing Korean food in dramas.
+지금은 김밥과 떡볶이를 만들 수 있어요.|Sekarang saya bisa membuat gimbap dan tteokbokki.|Now I can make gimbap and tteokbokki.
+하지만 김치는 아직 못 만들어요.|Tetapi saya belum bisa membuat kimchi.|But I can't make kimchi yet.
+음식을 만든 후에 항상 사진을 찍어요.|Setelah memasak saya selalu memotretnya.|After cooking I always take a photo.
+친구들이 제 사진을 좋아해요.|Teman-teman suka foto saya.|My friends like my photos.
+특히 떡볶이 사진이 인기가 많아요.|Terutama foto tteokbokki, banyak yang suka.|The tteokbokki photos are especially popular.
+?아직 못 만드는 음식은 뭐예요?|김치|김밥|떡볶이|비빔밥|4
+?음식을 만든 후에 뭐 해요?|사진을 찍어요.|드라마를 봐요.|친구를 만나요.|운동해요.|5
+!Kata kerja “bermain” bergantung pada kegiatannya: **치다** untuk yang dipukul atau dipetik (테니스, 기타, 피아노), **하다** untuk bola lain (축구, 농구), **타다** untuk yang dinaiki (스키, 자전거). || The verb for “play” depends on the activity: **치다** for things you hit or pluck (테니스, 기타, 피아노), **하다** for other ball games (축구, 농구), **타다** for things you ride (스키, 자전거).
+@1-18|지하철로 가요|Naik kendaraan umum|Getting around
+> Menjelaskan cara pergi dan lamanya ~ Explain how you travel and how long it takes
+> Mengatakan harus ~ Say that you must
+#N(으)로|Dengan (alat, kendaraan)|By (means)
+= **로** setelah vokal dan ㄹ, **으로** setelah batchim lain. Jalan kaki: **걸어서**. || **로** after a vowel or ㄹ, **으로** after other batchim. On foot: **걸어서**.
+회사에 지하철[로] 가요.|Saya ke kantor naik kereta bawah tanah.|I go to work by subway.
+젓가락[으로] 먹어요.|Makan dengan sumpit.|You eat it with chopsticks.
+학교까지 [걸어서] 가요.|Saya berjalan kaki ke sekolah.|I walk to school.
+#시간이 걸리다|Memakan waktu|To take (time)
+= **얼마나 걸려요?** = berapa lama? Jawab dengan lamanya + **걸려요**. || **얼마나 걸려요?** = how long does it take? Answer with the length + **걸려요**.
+서울에서 부산까지 기차로 [얼마나 걸려요]?|Dari Seoul ke Busan naik kereta berapa lama?|How long does it take from Seoul to Busan by train?
+두 시간 반쯤 [걸려요].|Sekitar dua setengah jam.|It takes about two and a half hours.
+#V-아야/어야 해요|Harus|Must, have to
+= Bentuk seperti -아요/어요, lalu **야 해요** (atau 야 돼요). || Form it like -아요/어요, then add **야 해요** (or 야 돼요).
+2호선으로 [갈아타야 해요].|Harus pindah ke jalur 2.|You have to change to line 2.
+내일 일찍 [일어나야 해요].|Besok saya harus bangun pagi.|I have to get up early tomorrow.
+%공항에 어떻게 가요?|Bagaimana ke bandara?|How do I get to the airport?
+리나: 저기요, 공항에 어떻게 가요?|Permisi, bagaimana cara ke bandara?|Excuse me, how do I get to the airport?
+아주머니: 지하철이 제일 빨라요. 버스는 길이 막혀요.|Kereta bawah tanah paling cepat. Kalau bus jalannya macet.|The subway is fastest. The bus gets stuck in traffic.
+리나: 지하철역은 여기에서 멀어요?|Stasiunnya jauh dari sini?|Is the station far from here?
+아주머니: 아니요, 가까워요. 걸어서 오 분 걸려요.|Tidak, dekat. Jalan kaki lima menit.|No, it's near. Five minutes on foot.
+리나: 몇 호선을 타야 해요?|Harus naik jalur berapa?|Which line do I have to take?
+아주머니: 2호선을 타고 홍대입구역에서 공항철도로 갈아타세요.|Naik jalur 2, lalu pindah ke kereta bandara di Stasiun Hongdae.|Take line 2 and change to the airport railway at Hongik University.
+리나: 네, 정말 감사합니다.|Baik, terima kasih banyak.|Okay, thank you so much.
+?공항에 어떻게 가요?|지하철로|버스로|택시로|걸어서|2
+&출근길|Perjalanan ke kantor|The way to work
+수진 씨의 집은 회사에서 멀어요.|Rumah Sujin jauh dari kantor.|Sujin's home is far from the office.
+아침 일곱 시에 집에서 나와요.|Ia keluar rumah jam tujuh pagi.|She leaves home at seven in the morning.
+먼저 버스를 타고 지하철역까지 가요.|Pertama ia naik bus sampai stasiun kereta bawah tanah.|First she takes a bus to the subway station.
+버스는 십 분쯤 걸려요.|Naik bus sekitar sepuluh menit.|The bus takes about ten minutes.
+역에서 3호선을 타고 시청에서 내려요.|Di stasiun ia naik jalur 3 dan turun di Balai Kota.|At the station she takes line 3 and gets off at City Hall.
+지하철에서는 음악을 듣거나 책을 읽어요.|Di kereta ia mendengarkan musik atau membaca buku.|On the subway she listens to music or reads.
+집에서 회사까지 모두 한 시간 걸려요.|Dari rumah ke kantor semuanya satu jam.|From home to work it takes an hour in all.
+?버스는 얼마나 걸려요?|십 분쯤|한 시간|칠 분|삼십 분|4
+?지하철에서 뭐 해요?|책을 읽어요.|자요.|전화해요.|빵을 먹어요.|6
+!Dengan kartu transportasi seperti **T-money**, pindah dari bus ke kereta bawah tanah (atau sebaliknya) dalam waktu tertentu dihitung sebagai satu perjalanan. Kursi di ujung gerbong adalah **노약자석**, untuk lansia, penyandang disabilitas, dan ibu hamil. || With a transport card such as **T-money**, changing between bus and subway within a certain time counts as one trip. The seats at the end of each carriage are **노약자석**, for older people, disabled people and pregnant women.
+@1-19|길 좀 가르쳐 주세요|Menanyakan jalan|Asking the way
+> Menanyakan dan menunjukkan jalan ~ Ask for and give directions
+#V-아/어 주세요|Tolong lakukan (untukku)|Please do … for me
+= Meminta bantuan. Bentuk -아요/어요 tanpa 요 + **주세요**. Lebih halus: **-아/어 주시겠어요?** || Asks someone for help. The -아요/어요 form without 요 + **주세요**. Softer: **-아/어 주시겠어요?**
+길 좀 [가르쳐 주세요].|Tolong tunjukkan jalannya.|Please tell me the way.
+문을 [열어 주세요].|Tolong bukakan pintunya.|Please open the door.
+여기에 이름을 [써 주세요].|Tolong tulis nama di sini.|Please write your name here.
+#N(으)로 가다|Ke arah|Towards
+= Arah memakai **(으)로**: 오른쪽**으로** = ke kanan. || Directions take **(으)로**: 오른쪽**으로** = to the right.
+사거리에서 왼쪽[으로] 가세요.|Di perempatan belok kiri.|Turn left at the crossroads.
+3번 출구[로] 나오세요.|Keluarlah dari pintu keluar 3.|Come out of exit 3.
+#V/A-(으)면|Kalau|If, when
+= Syarat: setelah vokal dan ㄹ **면**, setelah batchim **으면**. || A condition: after a vowel or ㄹ **면**, after a batchim **으면**.
+똑바로 [가면] 은행이 있어요.|Kalau lurus terus, ada bank.|If you go straight, there is a bank.
+시간이 [있으면] 같이 가요.|Kalau ada waktu, ayo pergi bersama.|If you have time, let's go together.
+%우체국을 찾아요|Mencari kantor pos|Looking for the post office
+마이클: 실례합니다. 우체국이 어디에 있어요?|Permisi, kantor pos di mana?|Excuse me, where is the post office?
+아저씨: 이 길로 똑바로 가세요. 그럼 사거리가 나와요.|Jalan lurus saja. Nanti ada perempatan.|Go straight along this road. You'll come to a crossroads.
+마이클: 네, 사거리요.|Ya, perempatan.|Yes, the crossroads.
+아저씨: 사거리에서 오른쪽으로 가세요. 그리고 횡단보도를 건너세요.|Di perempatan belok kanan. Lalu seberangi zebra cross.|Turn right there. Then cross at the zebra crossing.
+마이클: 횡단보도를 건너면 바로 있어요?|Kalau menyeberang langsung ketemu?|Is it right there after the crossing?
+아저씨: 네, 높은 건물 1층이에요. 약국 옆이에요.|Ya, di lantai 1 gedung tinggi. Di samping apotek.|Yes, on the ground floor of a tall building. Next to the pharmacy.
+마이클: 감사합니다. 안녕히 계세요.|Terima kasih. Selamat tinggal.|Thank you. Goodbye.
+?우체국은 어디에 있어요?|약국 옆|은행 앞|사거리 왼쪽|지하도 안|6
+&우리 집에 오는 길|Jalan ke rumah saya|The way to my home
+민수 씨, 우리 집에 오는 길이에요.|Minsu, ini jalan ke rumah saya.|Minsu, here is the way to my home.
+먼저 지하철 4호선을 타고 혜화역에서 내리세요.|Pertama naik jalur 4 dan turun di Stasiun Hyehwa.|First take line 4 and get off at Hyehwa station.
+2번 출구로 나오세요.|Keluarlah dari pintu keluar 2.|Come out of exit 2.
+출구 앞에 편의점이 있어요.|Di depan pintu keluar ada minimarket.|There is a convenience store in front of the exit.
+편의점을 지나서 똑바로 오 분쯤 걸으세요.|Lewati minimarket dan jalan lurus sekitar lima menit.|Pass it and walk straight for about five minutes.
+신호등에서 길을 건너면 큰 아파트가 있어요.|Kalau menyeberang di lampu merah, ada apartemen besar.|If you cross at the traffic lights, there is a big apartment building.
+우리 집은 그 아파트 9층이에요. 엘리베이터를 타고 올라오세요.|Rumah saya di lantai 9 apartemen itu. Naiklah dengan lift.|I live on the 9th floor of that building. Take the lift up.
+?몇 번 출구로 나와요?|2번|4번|9번|5번|3
+?아파트는 어디에 있어요?|신호등 건너편|편의점 옆|역 안|출구 앞|6
+!Alamat resmi Korea memakai nama jalan (**도로명주소**): 대로 untuk jalan besar, 로 untuk jalan sedang, 길 untuk gang. Aplikasi peta Korea seperti Naver Map dan KakaoMap biasanya lebih lengkap untuk jalan kaki dan transportasi umum. || Official Korean addresses use street names (**도로명주소**): 대로 for avenues, 로 for streets, 길 for lanes. Korean map apps such as Naver Map and KakaoMap are usually more complete for walking and public transport.
+@1-20|머리가 아파요|Tubuh dan sakit|The body and feeling ill
+> Mengatakan bagian tubuh yang sakit ~ Say what hurts
+> Memahami nasihat dan larangan ~ Understand advice and warnings
+#N이/가 아파요|… sakit|… hurts
+= 아프다 → **아파요**: ㅡ hilang di depan 아/어 (으 탈락). Begitu juga 고프다 → 고파요, 바쁘다 → 바빠요, 쓰다 → 써요. || 아프다 → **아파요**: ㅡ drops before 아/어 (으 탈락). Likewise 고프다 → 고파요, 바쁘다 → 바빠요, 쓰다 → 써요.
+목[이 아파요].|Tenggorokan saya sakit.|My throat hurts.
+어제부터 배[가 아파요].|Sejak kemarin perut saya sakit.|My stomach has hurt since yesterday.
+#V-지 마세요|Jangan…|Don't…
+= Larangan sopan. || A polite prohibition.
+술을 마시[지 마세요].|Jangan minum minuman keras.|Don't drink alcohol.
+걱정하[지 마세요]. 괜찮아요.|Jangan khawatir. Tidak apa-apa.|Don't worry. It's all right.
+#V-아도/어도 돼요 · V-(으)면 안 돼요|Boleh / tidak boleh|May / must not
+= Meminta izin: **-아도/어도 돼요?** Melarang: **-(으)면 안 돼요**. || Asking permission: **-아도/어도 돼요?** Forbidding: **-(으)면 안 돼요**.
+여기에 [앉아도 돼요]?|Boleh duduk di sini?|May I sit here?
+오늘은 [운동하면 안 돼요].|Hari ini tidak boleh berolahraga.|You must not exercise today.
+%병원에서|Di rumah sakit|At the doctor's
+의사: 어디가 아프세요?|Sakit di mana?|What seems to be the trouble?
+리나: 머리가 아프고 기침을 많이 해요.|Kepala saya sakit dan banyak batuk.|I have a headache and cough a lot.
+의사: 언제부터 아팠어요?|Sejak kapan sakitnya?|Since when?
+리나: 그저께부터 아팠어요. 어젯밤에는 열도 있었어요.|Sejak dua hari lalu. Tadi malam juga demam.|Since the day before yesterday. Last night I had a fever too.
+의사: 감기예요. 약을 먹고 푹 쉬세요.|Ini flu. Minum obat dan istirahatlah yang cukup.|It's a cold. Take medicine and rest well.
+리나: 수영을 해도 돼요?|Boleh berenang?|May I swim?
+의사: 아니요, 지금 수영하면 안 돼요. 따뜻한 물을 많이 드세요.|Jangan, sekarang tidak boleh berenang. Minum banyak air hangat.|No, you mustn't swim now. Drink plenty of warm water.
+리나: 네, 감사합니다.|Baik, terima kasih.|Yes, thank you.
+?리나 씨는 왜 병원에 갔어요?|감기에 걸려서|다리를 다쳐서|배탈이 나서|이가 아파서|5
+&약국|Apotek|The pharmacy
+지난 토요일에 축구를 하다가 다리를 다쳤어요.|Sabtu lalu kaki saya cedera saat bermain sepak bola.|Last Saturday I hurt my leg playing football.
+무릎에서 피가 났어요.|Lutut saya berdarah.|My knee was bleeding.
+친구가 약국에서 약을 사 왔어요.|Teman membelikan obat di apotek.|A friend bought medicine at the pharmacy.
+약사가 설명했어요.|Apotekernya menjelaskan.|The pharmacist explained.
+“하루에 두 번 이 약을 바르세요.”|“Oleskan obat ini dua kali sehari.”|“Apply this medicine twice a day.”
+“일주일 동안 뛰지 마세요.”|“Jangan berlari selama seminggu.”|“Don't run for a week.”
+지금은 많이 괜찮아요.|Sekarang sudah jauh lebih baik.|It is much better now.
+?약을 하루에 몇 번 발라요?|두 번|한 번|세 번|일곱 번|5
+?어디를 다쳤어요?|무릎|허리|어깨|손가락|2
+!Untuk sakit ringan orang Korea biasanya ke klinik kecil (**의원**, papan namanya 내과, 이비인후과…), lalu membawa resep ke apotek terdekat. Obat bebas seperti obat flu dan pereda nyeri juga dijual di minimarket 24 jam. || For minor illness Koreans usually see a small clinic (**의원**, with signs such as 내과, 이비인후과…) and take the prescription to the nearest pharmacy. Simple medicines for colds and pain are also sold in 24-hour convenience stores.
+@1-21|우리 집을 소개할게요|Rumah dan perabot|House and furniture
+> Menggambarkan rumah ~ Describe a home
+> Mengatakan apa yang sedang berlangsung ~ Say what is going on right now
+#V-고 있어요|Sedang|To be doing
+= Menekankan bahwa sesuatu sedang berlangsung. Hormat: **-고 계세요**. || Stresses that something is in progress. Polite: **-고 계세요**.
+엄마는 부엌에서 [요리하고 있어요].|Ibu sedang memasak di dapur.|Mum is cooking in the kitchen.
+지금 샤워[하고 있어요].|Sekarang sedang mandi.|I'm having a shower now.
+#N보다 (더)|Lebih … daripada|More … than
+= Yang dibandingkan mendapat **보다**. **더** boleh dihilangkan. || The thing you compare with takes **보다**. **더** may be left out.
+침실[보다] 거실이 [더] 넓어요.|Ruang tamu lebih luas daripada kamar tidur.|The living room is bigger than the bedroom.
+오늘은 어제[보다] 조용해요.|Hari ini lebih tenang daripada kemarin.|Today is quieter than yesterday.
+#V-(으)ㄹ게요|Saya akan … (janji)|I'll … (promise)
+= Janji atau niat yang disampaikan kepada lawan bicara. Hanya untuk “saya”. Dibaca [께요]. || A promise or intention told to the listener. Only for “I”. It is read [께요].
+제가 [닦을게요].|Biar saya yang mengelap.|I'll wipe it.
+내일 [전화할게요].|Besok saya telepon.|I'll call tomorrow.
+%새집|Rumah baru|The new flat
+유미: 어서 오세요, 리나 씨! 여기가 우리 집이에요.|Selamat datang, Rina! Ini rumah saya.|Welcome, Rina! This is my place.
+리나: 와, 거실이 아주 넓고 깨끗하네요!|Wah, ruang tamunya luas dan bersih!|Wow, the living room is big and clean!
+유미: 네, 어제 청소했어요. 소파에 앉으세요.|Ya, kemarin saya bersihkan. Silakan duduk di sofa.|Yes, I cleaned yesterday. Please sit on the sofa.
+리나: 고마워요. 저쪽은 침실이에요?|Terima kasih. Sebelah sana kamar tidur?|Thanks. Is that the bedroom over there?
+유미: 네, 침대하고 옷장이 있어요. 좀 좁아요.|Ya, ada tempat tidur dan lemari. Agak sempit.|Yes, with a bed and a wardrobe. It's a bit small.
+리나: 지금 뭐 만들고 있어요? 냄새가 좋아요.|Sedang masak apa? Baunya sedap.|What are you making? It smells good.
+유미: 된장찌개를 만들고 있어요. 잠깐만 기다리세요. 물 갖다 줄게요.|Sedang membuat sup doenjang. Tunggu sebentar. Saya ambilkan air.|I'm making doenjang stew. Wait a moment. I'll bring you some water.
+?유미 씨는 지금 뭐 하고 있어요?|요리하고 있어요.|청소하고 있어요.|자고 있어요.|전화하고 있어요.|7
+&내 방 청소|Membersihkan kamarku|Cleaning my room
+제 방은 넓지 않지만 저는 제 방을 좋아해요.|Kamar saya tidak luas, tetapi saya menyukainya.|My room isn't big, but I like it.
+침대 옆에는 작은 책장이 있어요.|Di samping tempat tidur ada rak buku kecil.|There is a small bookcase next to the bed.
+벽에는 가족사진과 거울이 있어요.|Di dinding ada foto keluarga dan cermin.|There are a family photo and a mirror on the wall.
+오늘은 방이 더러워서 청소를 했어요.|Hari ini kamar kotor, jadi saya membersihkannya.|Today the room was dirty, so I cleaned it.
+먼저 창문을 열고 쓰레기를 버렸어요.|Pertama saya membuka jendela dan membuang sampah.|First I opened the window and threw away the rubbish.
+그다음에 바닥을 깨끗하게 닦았어요.|Setelah itu saya mengepel lantai sampai bersih.|Then I wiped the floor clean.
+마지막으로 책상 위에 꽃병을 놓았어요.|Terakhir saya menaruh vas bunga di atas meja.|Finally I put a vase on the desk.
+?제일 먼저 뭐 했어요?|창문을 열었어요.|바닥을 닦았어요.|꽃병을 놓았어요.|책을 읽었어요.|5
+?벽에 무엇이 있어요?|거울|책장|꽃병|시계|3
+!Rumah Korea dihangatkan dari lantai dengan sistem **온돌** (sekarang memakai pipa air panas). Karena itu orang nyaman duduk dan tidur di lantai, dan sepatu **selalu dilepas** di pintu masuk (현관). || Korean homes are heated from the floor by the **온돌** system (today with hot-water pipes). That is why people are comfortable sitting and sleeping on the floor, and shoes are **always taken off** at the entrance (현관).
+@1-22|여보세요?|Telepon dan membuat janji|Phone calls and appointments
+> Menelepon dan membuat janji ~ Make a call and arrange to meet
+> Menolak dan meminta maaf ~ Decline and apologise
+#V-(으)ㄹ까요? → V-아요/어요 / V-(으)ㅂ시다|Mengajak dan menjawab|Suggest and answer
+= Jawaban ajakan: 네, **-아요/어요** atau lebih formal **-(으)ㅂ시다** (“mari”). Jangan pakai -(으)ㅂ시다 kepada orang yang lebih tua. || Answers to a suggestion: 네, **-아요/어요**, or more formally **-(으)ㅂ시다** (“let's”). Do not use -(으)ㅂ시다 to older people.
+내일 [만날까요]? 네, 내일 [만납시다].|Besok ketemu? Ya, mari besok ketemu.|Shall we meet tomorrow? Yes, let's.
+잠깐 [쉽시다].|Mari istirahat sebentar.|Let's take a short break.
+#V/A-(으)ㄴ데/는데|…, tapi / jadi begini…|…, but / so…
+= Memberi latar sebelum inti kalimat: ajakan, pertanyaan, atau penolakan halus. Kata kerja **-는데**, kata sifat **-(으)ㄴ데**, kata benda **인데**. || Gives the background before your main point: a suggestion, a question or a gentle refusal. Verbs **-는데**, adjectives **-(으)ㄴ데**, nouns **인데**.
+비가 [오는데] 택시를 탈까요?|Hujan nih, naik taksi saja?|It's raining; shall we take a taxi?
+저는 리나[인데] 민수 씨 있어요?|Saya Rina, Minsu ada?|This is Rina; is Minsu there?
+가고 [싶은데] 시간이 없어요.|Saya ingin pergi, tetapi tidak ada waktu.|I'd like to go, but I have no time.
+#V-아서/어서 죄송해요|Maaf karena…|Sorry for…
+= Untuk maaf dan terima kasih selalu pakai **-아서/어서** (tanpa bentuk lampau): 늦**어서** 미안해요. || For apologies and thanks always use **-아서/어서** (never the past form): 늦**어서** 미안해요.
+[늦어서] 죄송합니다.|Maaf saya terlambat.|I'm sorry I'm late.
+전화를 못 [받아서] 미안해요.|Maaf tidak mengangkat telepon.|Sorry I couldn't answer the phone.
+%콘서트에 갈까요?|Ke konser, yuk?|Shall we go to the concert?
+민수: 여보세요? 유미 씨, 저 민수예요.|Halo? Yumi, ini Minsu.|Hello? Yumi, it's Minsu.
+유미: 아, 민수 씨. 안녕하세요?|Oh, Minsu. Halo.|Oh, Minsu. Hello.
+민수: 금요일에 콘서트 표가 두 장 있는데 같이 갈까요?|Saya punya dua tiket konser hari Jumat, pergi bersama, yuk?|I have two concert tickets for Friday; shall we go together?
+유미: 정말 가고 싶은데 금요일에는 약속이 있어요. 미안해요.|Ingin sekali, tetapi Jumat saya ada janji. Maaf.|I'd really like to, but I have plans on Friday. Sorry.
+민수: 괜찮아요. 그럼 다음 주에 연극 보러 갈까요?|Tidak apa-apa. Kalau begitu minggu depan nonton teater?|That's all right. Then shall we go to a play next week?
+유미: 네, 좋아요! 다음 주 토요일은 어때요?|Ya, boleh! Bagaimana kalau Sabtu depan?|Yes, good! How about Saturday next week?
+민수: 좋아요. 제가 표를 살게요. 이따가 문자 보낼게요.|Oke. Biar saya beli tiketnya. Nanti saya kirim pesan.|Good. I'll buy the tickets. I'll text you later.
+유미: 네, 끊을게요. 안녕히 계세요.|Ya, saya tutup ya. Sampai jumpa.|Okay, I'll hang up now. Goodbye.
+?두 사람은 무엇을 보러 가요?|연극|콘서트|영화|축구|5
+&문자 메시지|Pesan singkat|A text message
+흐엉 씨, 안녕하세요? 수진이에요.|Huong, halo. Ini Sujin.|Hello Huong, it's Sujin.
+내일 두 시 약속을 네 시로 바꿀 수 있어요?|Janji besok jam dua bisa diganti jam empat?|Can we move tomorrow's two o'clock appointment to four?
+갑자기 회의가 생겨서 정말 미안해요.|Maaf sekali, tiba-tiba ada rapat.|I'm so sorry; a meeting has suddenly come up.
+만약 네 시가 안 되면 저녁도 좋아요.|Kalau jam empat tidak bisa, malam juga boleh.|If four isn't possible, the evening is fine too.
+장소는 그대로 학교 앞 카페예요.|Tempatnya tetap di kafe depan sekolah.|The place is still the café in front of the school.
+이 문자를 보면 꼭 연락해 주세요.|Kalau membaca pesan ini, tolong hubungi saya.|When you see this, please get in touch.
+그럼 내일 만나요!|Sampai ketemu besok!|See you tomorrow!
+?왜 약속 시간을 바꿔요?|회의가 생겨서|몸이 아파서|길이 막혀서|표가 없어서|3
+?내일 어디에서 만나요?|카페|학교 안|회사|식당|5
+!Menutup telepon dengan 안녕히 계세요 atau **끊을게요** (“saya tutup, ya”) itu sopan. Orang Korea lebih sering memakai aplikasi **카카오톡** (“카톡”) daripada SMS; pesan berakhir ㅋㅋㅋ (tertawa) atau ㅠㅠ (menangis). || Ending a call with 안녕히 계세요 or **끊을게요** (“I'll hang up now”) is polite. Koreans use the app **카카오톡** (“카톡”) far more than SMS; messages often end in ㅋㅋㅋ (laughing) or ㅠㅠ (crying).
+@1-23|선물을 드렸어요|Hadiah dan bahasa hormat|Presents and honorifics
+> Memberi dan menerima hadiah ~ Give and receive presents
+> Memakai bahasa hormat untuk orang yang lebih tua ~ Use honorific language for elders
+#V/A-(으)시-|Menghormati orang yang dibicarakan|Honouring the person you talk about
+= Sisipkan **(으)시** setelah akar: 가다 → 가**시**다 → **가세요** (sekarang), **가셨어요** (lampau). Jangan dipakai untuk diri sendiri. || Insert **(으)시** after the stem: 가다 → 가**시**다 → **가세요** (now), **가셨어요** (past). Never use it for yourself.
+:먹다, 마시다¦드시다¦자다¦주무시다
+:있다¦계시다¦말하다¦말씀하시다
+:이름¦성함¦나이¦연세
+할머니는 부산에 [사세요].|Nenek tinggal di Busan.|Grandmother lives in Busan.
+선생님은 지금 교실에 [계세요].|Guru sekarang ada di kelas.|The teacher is in the classroom now.
+아버지는 벌써 [주무세요].|Ayah sudah tidur.|Father is already asleep.
+#N에게 / 한테 / 께|Kepada|To (a person)
+= **한테** lisan, **에게** tertulis, **께** untuk yang dihormati (dengan 드리다). “Dari” = 한테서, 에게서, 께. || **한테** in speech, **에게** in writing, **께** for someone you respect (with 드리다). “From” = 한테서, 에게서, 께.
+친구[한테] 책을 줬어요.|Saya memberi buku kepada teman.|I gave a book to a friend.
+부모님[께] 편지를 드렸어요.|Saya memberi surat kepada orang tua.|I gave my parents a letter.
+언니[에게서] 반지를 받았어요.|Saya menerima cincin dari kakak.|I got a ring from my older sister.
+#V-아/어 드리다|Melakukan untuk orang yang dihormati|Do something for someone you respect
+= Bentuk hormat dari 아/어 주다. **도와 드릴까요?** = Bisa saya bantu? || The humble form of 아/어 주다. **도와 드릴까요?** = May I help you?
+제가 가방을 [들어 드릴게요].|Saya bawakan tasnya, ya.|I'll carry your bag for you.
+할머니께 사진을 [보여 드렸어요].|Saya memperlihatkan foto kepada nenek.|I showed Grandmother the photos.
+%할머니 생신|Ulang tahun nenek|Grandmother's birthday
+리나: 수진 씨, 그 큰 상자는 뭐예요?|Sujin, kotak besar itu apa?|Sujin, what is that big box?
+수진: 할머니 생신 선물이에요. 내일이 할머니 생신이에요.|Hadiah ulang tahun nenek. Besok ulang tahun beliau.|A birthday present for my grandmother. Tomorrow is her birthday.
+리나: 축하해요! 할머니는 연세가 어떻게 되세요?|Selamat! Nenek usianya berapa?|Congratulations! How old is she?
+수진: 여든 살이세요. 아주 건강하세요.|Delapan puluh tahun. Beliau sangat sehat.|She's eighty. She's very healthy.
+리나: 무슨 선물을 샀어요?|Beli hadiah apa?|What did you buy?
+수진: 따뜻한 목도리예요. 할머니께서 좋아하실까요?|Syal hangat. Apa nenek akan suka, ya?|A warm scarf. Do you think she will like it?
+리나: 그럼요! 아주 기뻐하실 거예요.|Tentu! Beliau pasti senang.|Of course! She'll be delighted.
+?수진 씨는 무슨 선물을 샀어요?|목도리|꽃다발|반지|화장품|6
+&초대장|Undangan|An invitation
+안녕하세요? 마이클입니다.|Halo, saya Michael.|Hello, this is Michael.
+다음 주 토요일은 제 생일입니다.|Sabtu depan adalah ulang tahun saya.|Saturday next week is my birthday.
+우리 집에서 작은 파티를 합니다.|Saya mengadakan pesta kecil di rumah.|I am having a small party at my home.
+여러분을 모두 초대하고 싶습니다.|Saya ingin mengundang Anda semua.|I would like to invite all of you.
+맛있는 음식은 제가 준비하겠습니다.|Makanan enak akan saya siapkan.|I will prepare the food.
+선물은 필요 없습니다.|Tidak perlu membawa hadiah.|No presents are needed.
+저녁 여섯 시까지 와 주세요.|Tolong datang sebelum jam enam sore.|Please come by six in the evening.
+?무엇이 필요 없어요?|선물|음식|초대장|시간|6
+?파티는 어디에서 해요?|마이클 씨 집|식당|회사|카페|3
+!Hadiah yang populer: tisu dan sabun cuci untuk rumah baru (supaya rezeki “berbusa”), 떡 (kue beras) dan 엿 (gulali) sebelum ujian supaya “lengket” lulus. Hadiah biasanya **tidak dibuka di depan pemberinya** kecuali diminta. || Popular presents: tissue and washing powder for a new home (so that fortune “bubbles up”), 떡 (rice cake) and 엿 (taffy) before an exam so that you “stick”. Presents are usually **not opened in front of the giver** unless asked.
+@1-24|한국어 공부가 어때요?|Belajar bahasa Korea|Learning Korean
+> Membicarakan pelajaran dan ujian ~ Talk about classes and exams
+#V/A-지요?/죠?|…, kan?|…, right?
+= Meminta persetujuan atas hal yang kamu kira diketahui lawan bicara. Lisan: **죠**. || Asks for agreement about something you expect the listener to know. In speech: **죠**.
+한국어가 재미있[지요]?|Bahasa Korea menarik, kan?|Korean is fun, isn't it?
+내일 시험이 있[죠]?|Besok ada ujian, kan?|There's an exam tomorrow, right?
+#V-(으)면서|Sambil|While
+= Dua kegiatan oleh orang yang sama. || Two activities by the same person.
+음악을 [들으면서] 공부해요.|Saya belajar sambil mendengarkan musik.|I study while listening to music.
+[걸으면서] 단어를 외워요.|Saya menghafal kata sambil berjalan.|I memorise words while walking.
+#V/A-기 때문에 · N 때문에|Karena|Because (of)
+= Lebih tegas dan formal daripada -아서/어서. Dengan kata benda: 시험 **때문에**. || Firmer and more formal than -아서/어서. With a noun: 시험 **때문에**.
+시험이 [있기 때문에] 바빠요.|Saya sibuk karena ada ujian.|I'm busy because I have an exam.
+감기 [때문에] 학교에 못 갔어요.|Karena flu, saya tidak bisa ke sekolah.|I couldn't go to school because of a cold.
+%시험 전날|Sehari sebelum ujian|The day before the exam
+흐엉: 리나 씨, 시험 준비 다 했어요?|Rina, persiapan ujiannya sudah selesai?|Rina, are you ready for the exam?
+리나: 아니요, 아직 못 했어요. 단어를 자꾸 잊어버려요.|Belum. Saya terus lupa kata-katanya.|No, not yet. I keep forgetting the words.
+흐엉: 저도 그래요. 문법은 쉬운데 단어가 많죠?|Saya juga. Tata bahasanya mudah, tapi katanya banyak, kan?|Me too. The grammar is easy, but there are so many words, right?
+리나: 네. 흐엉 씨는 어떻게 외워요?|Ya. Huong menghafalnya bagaimana?|Yes. How do you memorise them?
+흐엉: 저는 드라마를 보면서 배워요. 그리고 매일 다섯 문장을 써요.|Saya belajar sambil menonton drama. Lalu setiap hari menulis lima kalimat.|I learn while watching dramas. And I write five sentences every day.
+리나: 좋은 방법이네요. 모르는 게 있으면 물어봐도 돼요?|Cara yang bagus. Kalau ada yang tidak saya tahu, boleh tanya?|That's a good way. May I ask you if there's something I don't know?
+흐엉: 그럼요. 언제든지 물어보세요!|Tentu. Tanya kapan saja!|Of course. Ask any time!
+?흐엉 씨는 단어를 어떻게 공부해요?|드라마를 보면서|노래하면서|사전을 외워서|선생님께 물어봐서|5
+&한국어 교실|Kelas bahasa Korea|The Korean class
+우리 반에는 학생이 열두 명 있어요.|Di kelas kami ada dua belas siswa.|There are twelve students in our class.
+수업은 아침 아홉 시에 시작해요.|Pelajaran mulai jam sembilan pagi.|Class starts at nine in the morning.
+먼저 숙제를 보고 새 단어를 배워요.|Pertama kami memeriksa PR dan belajar kata baru.|First we check the homework and learn new words.
+선생님은 문법을 쉽게 설명하세요.|Guru menjelaskan tata bahasa dengan mudah.|The teacher explains the grammar simply.
+우리는 친구와 대화를 연습해요.|Kami berlatih percakapan dengan teman.|We practise conversation with a partner.
+저는 처음에 많이 틀렸어요.|Awalnya saya banyak salah.|At first I made many mistakes.
+하지만 열심히 공부했기 때문에 이제는 한국 친구와 이야기할 수 있어요.|Tetapi karena rajin belajar, sekarang saya bisa mengobrol dengan teman Korea.|But because I studied hard, I can now talk with Korean friends.
+?수업에서 제일 먼저 뭐 해요?|숙제를 봐요.|대화를 연습해요.|시험을 봐요.|문법을 배워요.|3
+?이 사람은 이제 뭘 할 수 있어요?|한국 친구와 이야기할 수 있어요.|문법을 설명할 수 있어요.|책을 쓸 수 있어요.|수업을 할 수 있어요.|7
+!Tahun ajaran Korea mulai bulan **Maret**, bukan Juli atau September. Hari besar para pelajar adalah **수능**, ujian masuk universitas di bulan November: pesawat tidak lepas landas dan mendarat selama tes menyimak bahasa Inggris. || The Korean school year starts in **March**. The great day for pupils is **수능**, the university entrance exam in November: planes do not take off or land during the English listening test.
+@1-25|귀여운 고양이|Orang dan hewan|People and animals
+> Menggambarkan orang dan hewan ~ Describe people and animals
+> Menjelaskan benda dengan kalimat ~ Describe things with a clause
+#V-는 N / V-(으)ㄴ N|… yang sedang / … yang sudah|… that does / … that did
+= Kata kerja berdiri di depan kata benda, seperti “yang”. Sekarang **-는**, lampau **-(으)ㄴ**. || A verb clause stands before the noun. Present **-는**, past **-(으)ㄴ**.
+저기 [웃는] 사람이 제 동생이에요.|Orang yang tertawa di sana itu adik saya.|The person laughing over there is my younger brother.
+어제 [본] 영화가 재미있었어요.|Film yang saya tonton kemarin seru.|The film I saw yesterday was good.
+제가 [좋아하는] 동물은 토끼예요.|Hewan yang saya suka adalah kelinci.|The animal I like is the rabbit.
+#N처럼 / N같이|Seperti|Like
+= Untuk perumpamaan. **같은** + kata benda: 인형 **같은** 고양이. || For comparisons. **같은** + noun: 인형 **같은** 고양이 (a cat like a doll).
+동생은 가수[처럼] 노래해요.|Adik saya bernyanyi seperti penyanyi.|My sister sings like a singer.
+아기가 천사[같이] 자요.|Bayinya tidur seperti malaikat.|The baby sleeps like an angel.
+#아무것도 / 아무도 + 안|Tidak ada apa pun / siapa pun|Nothing / nobody
+= **아무** + 도 selalu bersama bentuk negatif. || **아무** + 도 always goes with a negative.
+교실에 [아무도 없어요].|Di kelas tidak ada siapa pun.|There is nobody in the classroom.
+아침에 [아무것도 안] 먹었어요.|Pagi ini saya tidak makan apa pun.|I ate nothing this morning.
+%동물원에서|Di kebun binatang|At the zoo
+유미: 와, 저기 보세요! 큰 코끼리가 있어요.|Wah, lihat di sana! Ada gajah besar.|Wow, look over there! There's a big elephant.
+민수: 물을 마시고 있네요. 유미 씨는 무슨 동물을 좋아해요?|Sedang minum. Yumi suka hewan apa?|It's drinking. What animals do you like, Yumi?
+유미: 저는 토끼처럼 작고 귀여운 동물을 좋아해요.|Saya suka hewan yang kecil dan imut seperti kelinci.|I like small, cute animals like rabbits.
+민수: 저는 호랑이가 멋있어요. 저기 자는 호랑이 보여요?|Menurut saya harimau keren. Kelihatan harimau yang tidur di sana?|I think tigers are great. Can you see the one sleeping over there?
+유미: 네, 보여요. 그런데 뱀은 어디 있어요?|Ya, kelihatan. Kalau ular di mana?|Yes, I can. But where are the snakes?
+민수: 저 건물 안에 있는데 저는 무서워서 안 가고 싶어요.|Di dalam gedung itu, tapi saya takut jadi tidak mau ke sana.|In that building, but I'm scared, so I don't want to go.
+유미: 하하, 그럼 새를 보러 가요!|Haha, kalau begitu ayo lihat burung!|Haha, then let's go and see the birds!
+?민수 씨는 왜 뱀을 안 봐요?|무서워서|시간이 없어서|재미없어서|멀어서|6
+&우리 강아지 초코|Anak anjing kami, Choco|Our puppy Choco
+우리 집에는 두 살 강아지가 있어요.|Di rumah kami ada anjing kecil berumur dua tahun.|We have a two-year-old little dog.
+이름은 초코예요. 털 색깔이 초콜릿 같아요.|Namanya Choco. Warna bulunya seperti cokelat.|Its name is Choco. Its fur is the colour of chocolate.
+초코는 우리 가족이 집에 오면 문 앞으로 뛰어와요.|Kalau kami pulang, Choco berlari ke depan pintu.|When we come home, Choco runs to the door.
+제가 울면 옆에 조용히 앉아요.|Kalau saya menangis, ia duduk diam di samping saya.|When I cry, it sits quietly beside me.
+초코가 싫어하는 것은 목욕이에요.|Yang tidak disukai Choco adalah mandi.|What Choco dislikes is having a bath.
+목욕 소리만 들리면 침대 밑으로 들어가요.|Begitu mendengar suara mandi, ia masuk ke bawah tempat tidur.|As soon as it hears the bath, it goes under the bed.
+저는 초코와 산책하는 시간이 제일 행복해요.|Waktu paling bahagia bagi saya adalah berjalan-jalan dengan Choco.|I'm happiest when I walk with Choco.
+?초코가 싫어하는 것은 뭐예요?|목욕|산책|초콜릿|가족|5
+?가족이 집에 오면 초코는 어떻게 해요?|문 앞으로 뛰어와요.|침대 밑으로 들어가요.|조용히 앉아요.|울어요.|3
+!Suara hewan dalam bahasa Korea: anjing **멍멍**, kucing **야옹**, sapi **음메**, ayam jago **꼬끼오**, babi **꿀꿀**. Setiap orang Korea juga punya shio (**띠**): “무슨 띠예요?” adalah cara halus menanyakan umur. || Animal sounds in Korean: dogs **멍멍**, cats **야옹**, cows **음메**, roosters **꼬끼오**, pigs **꿀꿀**. Every Korean also has a zodiac animal (**띠**): “무슨 띠예요?” is a gentle way to ask someone's age.
+@1-26|방학에 뭐 할 거예요?|Rencana dan perjalanan|Plans and travel
+> Berbicara tentang rencana ~ Talk about plans
+> Menduga dengan sopan ~ Make a guess
+#V-(으)ㄹ 거예요|Akan; mungkin|Will; probably
+= Untuk rencana sendiri dan dugaan tentang orang lain (sering dengan **아마**). || For your own plans and for guesses about others (often with **아마**).
+방학에 고향에 [갈 거예요].|Liburan nanti saya akan pulang kampung.|I'm going home in the holidays.
+내일은 아마 [추울 거예요].|Besok mungkin dingin.|It will probably be cold tomorrow.
+점심에 김밥을 [먹을 거예요].|Siang nanti saya akan makan gimbap.|I'm going to have gimbap for lunch.
+#V-(으)려고 해요|Berniat|Intend to
+= Niat yang belum pasti atau baru dimulai. Di tengah kalimat: **-(으)려고** = supaya, untuk. || An intention that is not fixed yet. In mid-sentence: **-(으)려고** = in order to.
+내년에 한국에서 [공부하려고 해요].|Tahun depan saya berniat belajar di Korea.|I'm planning to study in Korea next year.
+선물을 [사려고] 백화점에 갔어요.|Saya ke toserba untuk membeli hadiah.|I went to the department store to buy a present.
+#N이/가 되다 · A-아지다/어지다|Menjadi|To become
+= Kata benda + **이/가 되다**; kata sifat + **아/어지다**: 춥다 → 추워지다. || Noun + **이/가 되다**; adjective + **아/어지다**: 춥다 → 추워지다.
+저는 의사[가 되고] 싶어요.|Saya ingin menjadi dokter.|I want to become a doctor.
+날씨가 [따뜻해졌어요].|Cuacanya menjadi hangat.|It has become warm.
+%여행 계획|Rencana perjalanan|Travel plans
+수진: 흐엉 씨, 방학에 뭐 할 거예요?|Huong, liburan nanti mau apa?|Huong, what are you doing in the holidays?
+흐엉: 먼저 고향에 돌아가려고 해요. 부모님이 보고 싶어요.|Pertama saya mau pulang kampung. Kangen orang tua.|First I'm going home. I miss my parents.
+수진: 언제 떠나요?|Berangkat kapan?|When are you leaving?
+흐엉: 7월 1일에 떠나서 보름쯤 있을 거예요. 수진 씨는요?|Berangkat 1 Juli dan tinggal sekitar dua minggu. Kalau Sujin?|I'm leaving on 1 July and staying about two weeks. And you?
+수진: 저는 친구들하고 제주도에 가려고 해요. 비행기표도 벌써 샀어요.|Saya mau ke Pulau Jeju dengan teman-teman. Tiket pesawatnya juga sudah dibeli.|I'm going to Jeju Island with friends. I've already bought the plane tickets.
+흐엉: 좋겠네요! 제주도는 경치가 유명하죠?|Asyiknya! Pemandangan Jeju terkenal, kan?|Lucky you! Jeju is famous for its scenery, isn't it?
+수진: 네, 바닷가에서 말도 탈 거예요. 갔다 와서 사진 보여 줄게요.|Ya, saya juga akan naik kuda di pantai. Nanti saya tunjukkan fotonya.|Yes, I'm going to ride a horse on the beach too. I'll show you the photos afterwards.
+?흐엉 씨는 방학에 어디에 가요?|고향|제주도|부산|서울|2
+&나의 꿈|Impian saya|My dream
+저는 인도네시아의 작은 섬에서 태어났어요.|Saya lahir di sebuah pulau kecil di Indonesia.|I was born on a small island in Indonesia.
+어릴 때 한국 드라마를 보고 한국을 좋아하게 되었어요.|Waktu kecil saya menonton drama Korea dan menjadi suka Korea.|As a child I watched Korean dramas and came to like Korea.
+지금은 서울에서 한국어를 배우고 있어요.|Sekarang saya sedang belajar bahasa Korea di Seoul.|Now I am learning Korean in Seoul.
+저는 관광 안내원이 되고 싶어요.|Saya ingin menjadi pemandu wisata.|I want to become a tour guide.
+한국 사람들에게 우리나라를 소개하려고 해요.|Saya ingin memperkenalkan negara saya kepada orang Korea.|I'd like to introduce my country to Koreans.
+내년에는 토픽 시험도 볼 거예요.|Tahun depan saya juga akan mengikuti ujian TOPIK.|Next year I'll also take the TOPIK exam.
+열심히 하면 제 꿈이 꼭 이루어질 거예요.|Kalau rajin, impian saya pasti terwujud.|If I work hard, my dream will surely come true.
+?이 사람은 무엇이 되고 싶어요?|관광 안내원|배우|선생님|가수|4
+?내년에 뭐 할 거예요?|토픽 시험을 볼 거예요.|고향에 돌아갈 거예요.|드라마를 만들 거예요.|섬에 갈 거예요.|6
+!Dua hari raya terbesar adalah **설날** (Tahun Baru Imlek) dan **추석** (panen, sekitar September–Oktober). Jutaan orang pulang kampung; tiket KTX sudah dijual berminggu-minggu sebelumnya dan cepat habis. || The two biggest holidays are **설날** (Lunar New Year) and **추석** (harvest festival, around September–October). Millions travel to their home towns; KTX tickets go on sale weeks ahead and sell out fast.

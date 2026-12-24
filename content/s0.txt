@@ -1,0 +1,178 @@
+@0-1|아 어 오 우|Vokal dasar dan cara kerja hangeul|Basic vowels and how Hangeul works
+> Memahami bagaimana huruf Korea disusun ~ Understand how Korean letters are put together
+> Membaca enam vokal: ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ ~ Read six vowels: ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ
+<h2>{{Huruf yang diciptakan supaya mudah||An alphabet designed to be easy}}</h2>
+<p>{{Hangeul diciptakan oleh Raja Sejong pada tahun 1443 dan diumumkan pada tahun 1446. Sebelumnya orang Korea menulis dengan aksara Tionghoa, yang sulit dipelajari rakyat biasa. Hangeul bukan gambar seperti aksara Mandarin, melainkan <b>alfabet</b>: setiap huruf mewakili satu bunyi.||Hangeul was created by King Sejong in 1443 and proclaimed in 1446. Before that Koreans wrote with Chinese characters, which were hard for ordinary people to learn. Hangeul is not a set of pictures like Chinese characters but an <b>alphabet</b>: each letter stands for one sound.}}</p>
+<h2>{{Satu kotak = satu suku kata||One block = one syllable}}</h2>
+<p>{{Huruf tidak berjajar seperti huruf Latin, tetapi disusun menjadi kotak. Setiap kotak adalah satu suku kata dan selalu punya konsonan awal + vokal, kadang ditambah konsonan akhir di bawah.||The letters do not stand in a row like Latin letters; they are stacked into blocks. Each block is one syllable with a first consonant + a vowel, sometimes with a final consonant below.}}</p>
+<div class="tbl-wrap"><table class="tbl"><tbody><tr><td><b style="font-size:1.8rem">나</b></td><td>ㄴ + ㅏ</td><td>{{vokal tegak → di <b>kanan</b>||tall vowel → on the <b>right</b>}}</td></tr><tr><td><b style="font-size:1.8rem">노</b></td><td>ㄴ + ㅗ</td><td>{{vokal mendatar → di <b>bawah</b>||flat vowel → <b>below</b>}}</td></tr><tr><td><b style="font-size:1.8rem">난</b></td><td>ㄴ + ㅏ + ㄴ</td><td>{{konsonan akhir → paling bawah||final consonant → at the bottom}}</td></tr></tbody></table></div>
+<h2>{{Enam vokal pertama||The first six vowels}}</h2>
+<p>{{Bentuk vokal berasal dari tiga unsur: titik (langit), garis mendatar (bumi) dan garis tegak (manusia). Ketuk setiap huruf untuk melihat urutan goresannya.||The vowel shapes come from three elements: a dot (heaven), a flat line (earth) and an upright line (a person). Tap each letter to see its stroke order.}}</p>
+<div data-w="jamo" data-set="ㅏㅓㅗㅜㅡㅣ"></div>
+<div class="box box-key"><p class="box-label">{{Kunci pelafalan||Key to the sounds}}</p><ul><li>{{ㅓ dan ㅗ berbeda. Untuk ㅓ mulut terbuka dan bibir santai; untuk ㅗ bibir membulat maju.||ㅓ and ㅗ differ. For ㅓ the mouth is open and the lips relaxed; for ㅗ the lips are round and pushed forward.}}</li><li>{{ㅡ: ucapkan “u” lalu tarik bibir melebar seperti tersenyum. Mirip e pada “emas”.||ㅡ: say “oo”, then spread your lips as if smiling.}}</li></ul></div>
+<h2>{{Huruf ㅇ yang diam||The silent ㅇ}}</h2>
+<p>{{Suku kata tidak boleh dimulai dengan vokal saja. Kalau tidak ada konsonan, tempatnya diisi ㅇ yang tidak berbunyi: 아, 어, 오, 우, 으, 이.||A block may not start with a vowel alone. If there is no consonant, the place is filled by ㅇ, which is silent: 아, 어, 오, 우, 으, 이.}}</p>
+<h2>{{Coba baca||Try to read}}</h2>
+<p>아이 ({{anak||child}}) · 오이 ({{mentimun||cucumber}}) · 이 ({{dua; gigi||two; tooth}}) · 오 ({{lima||five}}) · 아우 ({{adik||younger sibling}})</p>
+<div data-w="trace" data-set="아어오우으이"></div>
+?? {{Huruf mana yang berbunyi “o” dengan bibir membulat?||Which letter is “o” with rounded lips?}}|ㅗ|ㅓ|ㅜ|ㅡ|ㅗ = o
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|오|어|우|으|오 = o|오
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|어|오|으|아|어 = eo|어
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|우|으|오|이|우 = u|우
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|오이|아이|우이|어이|오이 = oi|오이
+?? {{Di mana vokal ㅗ diletakkan?||Where does the vowel ㅗ go?}}|{{di bawah konsonan||below the consonant}}|{{di kanan konsonan||right of the consonant}}|{{di kiri konsonan||left of the consonant}}|{{di atas konsonan||above the consonant}}|{{Vokal mendatar (ㅗ ㅜ ㅡ) selalu di bawah.||Flat vowels (ㅗ ㅜ ㅡ) always go below.}}
+?? {{Apa bunyi ㅇ di awal suku kata?||What sound does ㅇ make at the start of a block?}}|{{tidak berbunyi||none, it is silent}}|ng|h|m|{{Di awal, ㅇ hanya mengisi tempat kosong.||At the start ㅇ only fills the empty place.}}
+?? {{Siapa yang menciptakan hangeul?||Who created Hangeul?}}|{{Raja Sejong||King Sejong}}|{{Laksamana Yi Sun-sin||Admiral Yi Sun-sin}}|{{Raja Taejo||King Taejo}}|{{Seorang misionaris||A missionary}}|{{Raja Sejong menciptakannya tahun 1443 dan mengumumkannya tahun 1446.||King Sejong created it in 1443 and proclaimed it in 1446.}}
+@0-2|가 나 다|Konsonan dasar|Basic consonants
+> Membaca sepuluh konsonan pertama ~ Read the first ten consonants
+> Menggabungkan konsonan dan vokal ~ Combine consonants and vowels
+<h2>{{Bentuknya meniru mulut||The shapes copy the mouth}}</h2>
+<p>{{Menurut penjelasan aslinya, konsonan dasar menggambarkan alat ucap: ㄱ pangkal lidah menutup tenggorokan, ㄴ ujung lidah menyentuh langit-langit, ㅁ bentuk mulut, ㅅ gigi, ㅇ tenggorokan. Goresan tambahan berarti bunyi yang lebih kuat: ㄴ → ㄷ → ㅌ.||According to the original explanation, the basic consonants picture the organs of speech: ㄱ the root of the tongue closing the throat, ㄴ the tip of the tongue touching the gum, ㅁ the mouth, ㅅ a tooth, ㅇ the throat. An extra stroke means a stronger sound: ㄴ → ㄷ → ㅌ.}}</p>
+<div data-w="jamo" data-set="ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅎ"></div>
+<div class="box box-key"><p class="box-label">{{Dua bunyi, satu huruf||Two sounds, one letter}}</p><p>{{ㄱ ㄷ ㅂ ㅈ terdengar mendekati k, t, p, c di awal kata dan g, d, b, j di antara vokal. Contoh: 가 (ka/ga), 아가 (aga); 부부 terdengar “pubu”. Penuturnya merasa itu satu bunyi yang sama. ㄹ di antara vokal seperti r (나라 nara).||ㄱ ㄷ ㅂ ㅈ sound closer to k, t, p, ch at the start of a word and like g, d, b, j between vowels. For example 가 (ka/ga), 아가 (aga); 부부 sounds like “pubu”. Speakers feel them as one and the same sound. ㄹ between vowels is like r (나라 nara).}}</p></div>
+<h2>{{Tabel suku kata||Syllable table}}</h2>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th></th><th>ㅏ</th><th>ㅓ</th><th>ㅗ</th><th>ㅜ</th><th>ㅡ</th><th>ㅣ</th></tr></thead><tbody><tr><th>ㄱ</th><td>가</td><td>거</td><td>고</td><td>구</td><td>그</td><td>기</td></tr><tr><th>ㄴ</th><td>나</td><td>너</td><td>노</td><td>누</td><td>느</td><td>니</td></tr><tr><th>ㄷ</th><td>다</td><td>더</td><td>도</td><td>두</td><td>드</td><td>디</td></tr><tr><th>ㄹ</th><td>라</td><td>러</td><td>로</td><td>루</td><td>르</td><td>리</td></tr><tr><th>ㅁ</th><td>마</td><td>머</td><td>모</td><td>무</td><td>므</td><td>미</td></tr><tr><th>ㅂ</th><td>바</td><td>버</td><td>보</td><td>부</td><td>브</td><td>비</td></tr><tr><th>ㅅ</th><td>사</td><td>서</td><td>소</td><td>수</td><td>스</td><td>시</td></tr><tr><th>ㅈ</th><td>자</td><td>저</td><td>조</td><td>주</td><td>즈</td><td>지</td></tr><tr><th>ㅎ</th><td>하</td><td>허</td><td>호</td><td>후</td><td>흐</td><td>히</td></tr></tbody></table></div>
+<h2>{{Kata pertamamu||Your first words}}</h2>
+<p>나 ({{aku||I}}) · 너 ({{kamu||you}}) · 나무 ({{pohon||tree}}) · 다리 ({{kaki; jembatan||leg; bridge}}) · 머리 ({{kepala||head}}) · 바나나 ({{pisang||banana}}) · 바지 ({{celana||trousers}}) · 구두 ({{sepatu||shoes}}) · 모자 ({{topi||hat}}) · 비 ({{hujan||rain}}) · 소 ({{sapi||cow}}) · 가수 ({{penyanyi||singer}}) · 지도 ({{peta||map}}) · 허리 ({{pinggang||waist}}) · 라디오 ({{radio||radio}}) · 누나 ({{kakak perempuan||older sister}})</p>
+<div data-w="builder"></div>
+<div data-w="trace" data-set="가나다라마바사자하"></div>
+?? {{Bagaimana membaca 나무?||How do you read 나무?}}|namu|nomu|namo|damu|나무 = namu
+?? {{Bagaimana membaca 바지?||How do you read 바지?}}|baji|maji|baki|paso|바지 = baji
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|모자|모사|마자|무자|모자 = moja|모자
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|머리|마리|머니|모리|머리 = meori|머리
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|구두|고도|구구|누두|구두 = gudu|구두
+?? {{Mana yang dibaca “gasu”?||Which one is read “gasu”?}}|가수|나수|가주|거수|가수 = gasu
+?? {{Huruf mana yang meniru bentuk mulut?||Which letter copies the shape of the mouth?}}|ㅁ|ㄴ|ㅅ|ㅎ|ㅁ = m
+?? {{Mana artinya “celana”?||Which one means “trousers”?}}|바지|바다|모자|구두|바지 = {{celana||trousers}}
+@0-3|야 여 요 유|Vokal dengan y dan ㅐ ㅔ|Vowels with y, and ㅐ ㅔ
+> Membaca ㅑ ㅕ ㅛ ㅠ ㅐ ㅔ ㅒ ㅖ ~ Read ㅑ ㅕ ㅛ ㅠ ㅐ ㅔ ㅒ ㅖ
+<h2>{{Satu goresan lagi = tambah y||One more stroke = add y}}</h2>
+<p>{{Tambahkan satu goresan pendek pada vokal, dan bunyinya mendapat “y” di depan: ㅏ a → ㅑ ya, ㅓ eo → ㅕ yeo, ㅗ o → ㅛ yo, ㅜ u → ㅠ yu.||Add one short stroke to a vowel and it gets a “y” in front: ㅏ a → ㅑ ya, ㅓ eo → ㅕ yeo, ㅗ o → ㅛ yo, ㅜ u → ㅠ yu.}}</p>
+<div data-w="jamo" data-set="ㅑㅕㅛㅠ"></div>
+<h2>{{ㅐ dan ㅔ||ㅐ and ㅔ}}</h2>
+<p>{{Dulu ㅐ (mulut lebih terbuka) dan ㅔ berbeda, tetapi sekarang kebanyakan orang Korea mengucapkannya sama, seperti e pada “bebek”. Bedanya harus dihafal dari tulisannya: 개 (anjing), 게 (kepiting).||ㅐ (mouth more open) and ㅔ used to differ, but today most Koreans say them alike, as in “bed”. You learn the difference from the spelling: 개 (dog), 게 (crab).}}</p>
+<div data-w="jamo" data-set="ㅐㅔㅒㅖ"></div>
+<h2>{{Coba baca||Try to read}}</h2>
+<p>야구 ({{bisbol||baseball}}) · 여자 ({{perempuan||woman}}) · 요리 ({{masakan||cooking}}) · 우유 ({{susu||milk}}) · 유리 ({{kaca||glass}}) · 여우 ({{rubah||fox}}) · 휴지 ({{tisu||tissue}}) · 배 ({{perut; kapal; pir||belly; ship; pear}}) · 새 ({{burung||bird}}) · 가게 ({{toko||shop}}) · 노래 ({{lagu||song}}) · 어제 ({{kemarin||yesterday}}) · 네 ({{ya||yes}}) · 얘기 ({{cerita||story}}) · 시계 ({{jam||clock}}) · 예 ({{ya||yes}})</p>
+<div class="box box-tip"><p class="box-label">Tips</p><p>{{Dalam 시계 dan kata lain dengan konsonan + ㅖ, orang biasanya mengucapkannya seperti ㅔ: [시게]. Kaidah baku mengizinkannya.||In 시계 and other words with a consonant + ㅖ, people usually say it like ㅔ: [시게]. The standard rules allow this.}}</p></div>
+<div data-w="trace" data-set="야여요유애에예"></div>
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|우유|여유|오요|우요|우유 = uyu|우유
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|요리|유리|여리|오리|요리 = yori|요리
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|여자|야자|요자|어자|여자 = yeoja|여자
+?? {{Bagaimana membaca 노래?||How do you read 노래?}}|norae|nore|nurae|narae|노래 = norae
+?? {{Goresan tambahan pada vokal berarti…||An extra stroke on a vowel means…}}|{{ditambah bunyi y||a y sound is added}}|{{bunyinya panjang||the sound is long}}|{{bunyinya tegang||the sound is tense}}|{{tidak berubah||nothing changes}}|ㅏ → ㅑ
+?? {{Mana artinya “toko”?||Which one means “shop”?}}|가게|시계|노래|어제|가게 = {{toko||shop}}
+?? {{Mana artinya “kemarin”?||Which one means “yesterday”?}}|어제|가게|예|새|어제 = {{kemarin||yesterday}}
+?? {{Pasangan mana yang sekarang diucapkan hampir sama?||Which pair sounds almost the same today?}}|ㅐ – ㅔ|ㅓ – ㅗ|ㅜ – ㅡ|ㅏ – ㅓ|{{개 dan 게 terdengar sama.||개 and 게 sound the same.}}
+@0-4|카 까|Bunyi berembus dan bunyi tegang|Airy sounds and tense sounds
+> Membedakan ㄱ – ㅋ – ㄲ dan pasangan lainnya ~ Tell ㄱ – ㅋ – ㄲ and the other sets apart
+<h2>{{Tiga serangkai||Sets of three}}</h2>
+<p>{{Inilah bagian pelafalan yang paling menantang. Untuk satu posisi mulut ada tiga bunyi: biasa, berembus, dan tegang.||This is the most demanding part of the pronunciation. For one mouth position there are three sounds: plain, airy and tense.}}</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>{{Biasa||Plain}}</th><th>{{Berembus||Airy}}</th><th>{{Tegang||Tense}}</th></tr></thead><tbody><tr><td>가</td><td>카</td><td>까</td></tr><tr><td>다</td><td>타</td><td>따</td></tr><tr><td>바</td><td>파</td><td>빠</td></tr><tr><td>자</td><td>차</td><td>짜</td></tr><tr><td>사</td><td>–</td><td>싸</td></tr></tbody></table></div>
+<ul><li><b>{{Biasa||Plain}}</b>: {{santai, nada suara rendah.||relaxed, with a low voice.}}</li><li><b>{{Berembus||Airy}}</b>: {{letakkan telapak tangan di depan mulut; kamu harus merasakan embusan napas. Nada suara tinggi.||hold your palm before your mouth; you must feel a puff of air. The voice is high.}}</li><li><b>{{Tegang||Tense}}</b>: {{tahan napas sebentar, lalu lepas tanpa embusan. Mirip k, t, p bahasa Indonesia pada “kaki”, “tata”, “papa”, tetapi lebih kaku. Nada suara tinggi.||hold your breath for a moment, then release without air, like the k in “sky”, t in “sty”, p in “spy”, but stiffer. The voice is high.}}</li></ul>
+<div data-w="jamo" data-set="ㅊㅋㅌㅍㄲㄸㅃㅆㅉ"></div>
+<h2>{{Kata yang berbeda tipis||Words that differ only a little}}</h2>
+<p>자다 ({{tidur||to sleep}}) – 차다 ({{dingin; menendang||cold; to kick}}) – 짜다 ({{asin||salty}})<br>사다 ({{membeli||to buy}}) – 싸다 ({{murah||cheap}})<br>불 ({{api||fire}}) – 풀 ({{rumput||grass}}) – 뿔 ({{tanduk||horn}})</p>
+<h2>{{Coba baca||Try to read}}</h2>
+<p>커피 ({{kopi||coffee}}) · 기차 ({{kereta||train}}) · 치마 ({{rok||skirt}}) · 포도 ({{anggur||grapes}}) · 토끼 ({{kelinci||rabbit}}) · 아빠 ({{papa||dad}}) · 오빠 ({{kakak laki-laki||older brother}}) · 어깨 ({{bahu||shoulder}}) · 코끼리 ({{gajah||elephant}}) · 아저씨 ({{paman||mister}}) · 피아노 ({{piano||piano}}) · 뼈 ({{tulang||bone}})</p>
+<div data-w="trace" data-set="카타파차까따빠싸짜"></div>
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|커피|거피|꺼비|코피|커피 = keopi|커피
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|싸다|사다|차다|자다|싸다 = ssada|싸다
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|짜다|자다|차다|싸다|짜다 = jjada|짜다
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|토끼|도기|토키|또끼|토끼 = tokki|토끼
+?? {{Pasangan “berembus” dari ㄱ adalah…||The airy partner of ㄱ is…}}|ㅋ|ㄲ|ㅎ|ㅊ|ㄱ – ㅋ – ㄲ
+?? {{Pasangan “tegang” dari ㅈ adalah…||The tense partner of ㅈ is…}}|ㅉ|ㅊ|ㅆ|ㅅ|ㅈ – ㅊ – ㅉ
+?? {{Mana artinya “asin”?||Which one means “salty”?}}|짜다|자다|싸다|사다|짜다 = {{asin||salty}}
+?? {{Mana artinya “murah”?||Which one means “cheap”?}}|싸다|사다|짜다|차다|싸다 = {{murah||cheap}}
+@0-5|와 워 위|Vokal gabungan|Combined vowels
+> Membaca ㅘ ㅙ ㅚ ㅝ ㅞ ㅟ ㅢ ~ Read ㅘ ㅙ ㅚ ㅝ ㅞ ㅟ ㅢ
+<h2>{{Dua vokal digabung||Two vowels in one}}</h2>
+<p>{{Vokal ini ditulis sebagai gabungan: ㅗ + ㅏ = ㅘ (wa), ㅜ + ㅓ = ㅝ (wo). ㅗ hanya bergabung dengan ㅏ ㅐ ㅣ, dan ㅜ hanya dengan ㅓ ㅔ ㅣ.||These vowels are written as a combination: ㅗ + ㅏ = ㅘ (wa), ㅜ + ㅓ = ㅝ (wo). ㅗ only joins ㅏ ㅐ ㅣ, and ㅜ only ㅓ ㅔ ㅣ.}}</p>
+<div data-w="jamo" data-set="ㅘㅝㅙㅚㅞㅟㅢ"></div>
+<div class="box box-key"><p class="box-label">{{Kabar baik||Good news}}</p><p>{{ㅙ, ㅚ dan ㅞ sekarang diucapkan hampir sama: “we”. Kamu hanya perlu mengingat tulisannya: 왜 (mengapa), 회사 (perusahaan), 웨이터 (pelayan).||ㅙ, ㅚ and ㅞ sound almost the same today: “we”. You only need to remember the spelling: 왜 (why), 회사 (company), 웨이터 (waiter).}}</p></div>
+<h2>{{Tiga bunyi ㅢ||The three sounds of ㅢ}}</h2>
+<ul><li>{{Di awal kata: ui, dari ㅡ cepat ke ㅣ: 의사 (dokter), 의자 (kursi).||At the start of a word: ui, from ㅡ quickly to ㅣ: 의사 (doctor), 의자 (chair).}}</li><li>{{Di tengah atau setelah konsonan: seperti ㅣ: 회의 [회이] (rapat), 희망 [히망] (harapan).||In the middle or after a consonant: like ㅣ: 회의 [회이] (meeting), 희망 [히망] (hope).}}</li><li>{{Sebagai partikel “milik”: biasanya seperti ㅔ: 나의 [나에] (punyaku).||As the particle “of”: usually like ㅔ: 나의 [나에] (my).}}</li></ul>
+<h2>{{Coba baca||Try to read}}</h2>
+<p>사과 ({{apel||apple}}) · 과자 ({{camilan||snack}}) · 화가 ({{pelukis||painter}}) · 돼지 ({{babi||pig}}) · 회사 ({{perusahaan||company}}) · 뭐 ({{apa||what}}) · 더워요 ({{panas||it is hot}}) · 귀 ({{telinga||ear}}) · 가위 ({{gunting||scissors}}) · 취미 ({{hobi||hobby}}) · 의사 ({{dokter||doctor}}) · 의자 ({{kursi||chair}}) · 스웨터 ({{sweter||sweater}})</p>
+<div data-w="builder"></div>
+?? {{Bagaimana membaca 사과?||How do you read 사과?}}|sagwa|sagoa|sago|sakwo|사과 = sagwa
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|의자|이자|위자|의사|의자 = uija|의자
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|귀|기|괴|구|귀 = gwi|귀
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|과자|가자|고자|궈자|과자 = gwaja|과자
+?? {{Gabungan mana yang benar?||Which combination is right?}}|ㅜ + ㅓ = ㅝ|ㅜ + ㅏ = ㅘ|ㅗ + ㅓ = ㅝ|ㅡ + ㅣ = ㅟ|ㅜ + ㅓ = ㅝ (wo)
+?? {{Bagaimana ㅢ dibaca di kata 희망?||How is ㅢ read in 희망?}}|ㅣ|ㅡ|ㅔ|ㅟ|희망 [히망]
+?? {{Mana artinya “perusahaan”?||Which one means “company”?}}|회사|의사|화가|의자|회사 = {{perusahaan||company}}
+?? {{Mana artinya “apa”?||Which one means “what”?}}|뭐|왜|귀|네|뭐 = {{apa||what}}
+@0-6|받침|Batchim: konsonan akhir|Batchim: the final consonant
+> Membaca suku kata dengan konsonan akhir ~ Read syllables with a final consonant
+> Mengenal tujuh bunyi akhir ~ Know the seven final sounds
+<h2>{{Banyak huruf, tujuh bunyi||Many letters, seven sounds}}</h2>
+<p>{{Konsonan di bawah kotak disebut 받침 (batchim, “penyangga”). Hampir semua konsonan bisa di sana, tetapi hanya ada tujuh bunyi. Bunyi k, t, p di akhir tidak dilepas: mulut menutup lalu berhenti.||The consonant at the bottom of a block is called 받침 (batchim, “support”). Almost every consonant can stand there, but there are only seven sounds. Final k, t, p are not released: the mouth closes and stops.}}</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>{{Bunyi||Sound}}</th><th>{{Huruf||Letters}}</th><th>{{Contoh||Examples}}</th></tr></thead><tbody><tr><td>ㄱ [k]</td><td>ㄱ ㅋ ㄲ</td><td>책 · 부엌 · 밖</td></tr><tr><td>ㄴ [n]</td><td>ㄴ</td><td>산 · 돈</td></tr><tr><td>ㄷ [t]</td><td>ㄷ ㅌ ㅅ ㅆ ㅈ ㅊ ㅎ</td><td>옷 · 낮 · 꽃 · 끝</td></tr><tr><td>ㄹ [l]</td><td>ㄹ</td><td>물 · 달</td></tr><tr><td>ㅁ [m]</td><td>ㅁ</td><td>밤 · 김</td></tr><tr><td>ㅂ [p]</td><td>ㅂ ㅍ</td><td>밥 · 앞</td></tr><tr><td>ㅇ [ng]</td><td>ㅇ</td><td>방 · 강</td></tr></tbody></table></div>
+<div class="box box-key"><p class="box-label">{{Perhatikan||Watch out}}</p><p>{{낮 (siang), 낯 (wajah) dan 낫 (sabit) semuanya terdengar [낟]. Bedanya baru terdengar kalau diikuti vokal: 낮이 [나지], 낯이 [나치], 낫이 [나시].||낮 (daytime), 낯 (face) and 낫 (sickle) all sound like [낟]. You hear the difference only when a vowel follows: 낮이 [나지], 낯이 [나치], 낫이 [나시].}}</p></div>
+<h2>{{Dua konsonan di bawah||Two consonants at the bottom}}</h2>
+<p>{{Beberapa kata punya dua huruf di bawah. Kalau tidak diikuti vokal, hanya satu yang dibunyikan: 값 [갑] (harga), 닭 [닥] (ayam), 여덟 [여덜] (delapan), 삶 [삼] (kehidupan).||Some words have two letters at the bottom. Without a following vowel only one is heard: 값 [갑] (price), 닭 [닥] (chicken), 여덟 [여덜] (eight), 삶 [삼] (life).}}</p>
+<h2>{{Coba baca||Try to read}}</h2>
+<p>한국 ({{Korea||Korea}}) · 김치 ({{kimchi||kimchi}}) · 가방 ({{tas||bag}}) · 선생님 ({{guru||teacher}}) · 학생 ({{pelajar||student}}) · 병원 ({{rumah sakit||hospital}}) · 사랑 ({{cinta||love}}) · 안녕 ({{halo||hi}}) · 눈 ({{mata; salju||eye; snow}}) · 집 ({{rumah||house}}) · 문 ({{pintu||door}}) · 딸 ({{anak perempuan||daughter}}) · 우산 ({{payung||umbrella}}) · 숟가락 ({{sendok||spoon}})</p>
+<div data-w="trace" data-set="한국김밥물꽃앞닭"></div>
+?? {{Ada berapa bunyi batchim?||How many batchim sounds are there?}}|7|14|10|5|ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ
+?? {{Bagaimana 꽃 diucapkan?||How is 꽃 pronounced?}}|[꼳]|[꼬츠]|[꼭]|[꼽]|{{ㅊ di akhir menjadi bunyi ㄷ.||Final ㅊ sounds like ㄷ.}}
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|방|밤|반|밥|방 = bang|방
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|밥|박|밭|밤|밥 = bap|밥
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|산|삼|상|살|산 = san|산
+?? {{Bagaimana 앞 diucapkan?||How is 앞 pronounced?}}|[압]|[아프]|[악]|[앋]|앞 [압] = {{depan||front}}
+?? {{Mana yang punya bunyi akhir berbeda?||Which one has a different final sound?}}|책|옷|꽃|낮|책 = k; 옷, 꽃, 낮 = t
+?? {{Mana artinya “rumah sakit”?||Which one means “hospital”?}}|병원|한국|선생님|가방|병원 = {{rumah sakit||hospital}}
+@0-7|소리의 변화|Tulisan dan ucapan: perubahan bunyi|Spelling and speech: sound changes
+> Menyambung batchim ke vokal berikutnya ~ Link a batchim to the next vowel
+> Mengenali enam perubahan bunyi yang paling sering ~ Recognise the six most common sound changes
+<h2>{{1. Menyambung (연음)||1. Linking (연음)}}</h2>
+<p>{{Kalau batchim bertemu ㅇ, ia pindah ke suku kata berikutnya. Ini aturan terpenting: tanpa ini orang Korea terdengar “terlalu cepat”.||When a batchim meets ㅇ, it moves to the next syllable. This is the most important rule: without it Koreans seem to speak “too fast”.}}</p>
+<p>한국어 [한구거] · 음악 [으막] · 옷이 [오시] · 책을 [채글] · 읽어요 [일거요]</p>
+<h2>{{2. Menjadi sengau (비음화)||2. Turning nasal (비음화)}}</h2>
+<p>{{Bunyi k, t, p di depan ㄴ atau ㅁ berubah menjadi ng, n, m.||The sounds k, t, p before ㄴ or ㅁ become ng, n, m.}}</p>
+<p>국물 [궁물] ({{kuah||broth}}) · 감사합니다 [감사함니다] · 작년 [장년] ({{tahun lalu||last year}}) · 있는 [인는]</p>
+<h2>{{3. ㄴ + ㄹ = ㄹㄹ (유음화)||3. ㄴ + ㄹ = ㄹㄹ (유음화)}}</h2>
+<p>신라 [실라] · 한라산 [할라산] · 설날 [설랄] ({{Tahun Baru Imlek||Lunar New Year}})</p>
+<h2>{{4. Bertemu ㅎ jadi berembus (격음화)||4. Meeting ㅎ: airy (격음화)}}</h2>
+<p>좋다 [조타] · 축하 [추카] ({{selamat||congratulations}}) · 입학 [이팍] · 많다 [만타]</p>
+<p>{{Di depan vokal, ㅎ hilang: 좋아요 [조아요], 많이 [마니].||Before a vowel ㅎ disappears: 좋아요 [조아요], 많이 [마니].}}</p>
+<h2>{{5. ㄷ ㅌ + 이 = ㅈ ㅊ (구개음화)||5. ㄷ ㅌ + 이 = ㅈ ㅊ (구개음화)}}</h2>
+<p>같이 [가치] ({{bersama||together}}) · 굳이 [구지] · 해돋이 [해도지] ({{matahari terbit||sunrise}})</p>
+<h2>{{6. Menjadi tegang (경음화)||6. Turning tense (경음화)}}</h2>
+<p>{{Setelah k, t, p, konsonan ㄱ ㄷ ㅂ ㅅ ㅈ menjadi tegang.||After k, t, p the consonants ㄱ ㄷ ㅂ ㅅ ㅈ become tense.}}</p>
+<p>학교 [학꾜] · 식당 [식땅] · 국밥 [국빱] · 학생 [학쌩] · 숙제 [숙쩨]</p>
+<h2>{{Periksa sendiri||Check it yourself}}</h2>
+<div data-w="sound" data-set="감사합니다"></div>
+<div class="box box-tip"><p class="box-label">Tips</p><p>{{Jangan menghafal semua aturan sekarang. Di setiap pelajaran, kata yang diucapkan berbeda dari tulisannya diberi tanda [ ]. Telingamu akan terbiasa.||Do not memorise all the rules now. In every lesson, words that sound different from their spelling are marked with [ ]. Your ear will get used to them.}}</p></div>
+?? {{Bagaimana 한국어 diucapkan?||How is 한국어 pronounced?}}|[한구거]|[한국어]|[한궁어]|[항구거]|{{ㄱ pindah ke suku kata berikutnya.||ㄱ moves to the next syllable.}}|한국어
+?? {{Bagaimana 감사합니다 diucapkan?||How is 감사합니다 pronounced?}}|[감사함니다]|[감사합니다]|[감사한니다]|[감사항니다]|ㅂ + ㄴ → ㅁ + ㄴ|감사합니다
+?? {{Bagaimana 학교 diucapkan?||How is 학교 pronounced?}}|[학꾜]|[하교]|[항교]|[학쿄]|{{ㄱ setelah k menjadi tegang.||ㄱ after k becomes tense.}}|학교
+?? {{Bagaimana 같이 diucapkan?||How is 같이 pronounced?}}|[가치]|[가티]|[갇이]|[가지]|ㅌ + 이 → 치|같이
+?? {{Bagaimana 좋아요 diucapkan?||How is 좋아요 pronounced?}}|[조아요]|[조하요]|[조타요]|[존아요]|{{ㅎ hilang di depan vokal.||ㅎ disappears before a vowel.}}|좋아요
+?? {{Bagaimana 설날 diucapkan?||How is 설날 pronounced?}}|[설랄]|[선날]|[설날]|[섬날]|ㄹ + ㄴ → ㄹㄹ|설날
+?? {{Bagaimana 축하 diucapkan?||How is 축하 pronounced?}}|[추카]|[축하]|[충하]|[추가]|ㄱ + ㅎ → ㅋ|축하
+?? {{Bagaimana 음악 diucapkan?||How is 음악 pronounced?}}|[으막]|[음악]|[은막]|[으박]|{{ㅁ pindah ke suku kata berikutnya.||ㅁ moves to the next syllable.}}|음악
+@0-8|첫인사|Salam, urutan kalimat, dan mengetik|Greetings, word order and typing
+> Mengucapkan salam pertama dengan sopan ~ Say your first polite greetings
+> Memahami urutan kalimat Korea ~ Understand Korean word order
+> Mengetik hangeul ~ Type Hangeul
+<h2>{{Ungkapan yang langsung terpakai||Expressions you can use at once}}</h2>
+<div class="tbl-wrap"><table class="tbl"><tbody><tr><td>안녕하세요?</td><td>{{Halo (sopan, kapan saja)||Hello (polite, any time of day)}}</td></tr><tr><td>안녕히 가세요.</td><td>{{Selamat jalan (kepada yang pergi)||Goodbye (to the person leaving)}}</td></tr><tr><td>안녕히 계세요.</td><td>{{Selamat tinggal (kepada yang tinggal)||Goodbye (to the person staying)}}</td></tr><tr><td>감사합니다.</td><td>{{Terima kasih||Thank you}}</td></tr><tr><td>죄송합니다.</td><td>{{Mohon maaf||I am sorry}}</td></tr><tr><td>괜찮아요.</td><td>{{Tidak apa-apa||It is all right}}</td></tr><tr><td>네. / 아니요.</td><td>{{Ya. / Tidak.||Yes. / No.}}</td></tr><tr><td>잘 먹겠습니다.</td><td>{{Selamat makan (sebelum makan)||Said before eating}}</td></tr><tr><td>잘 먹었습니다.</td><td>{{Terima kasih atas makanannya||Said after eating}}</td></tr><tr><td>천천히 말해 주세요.</td><td>{{Tolong bicara pelan-pelan||Please speak slowly}}</td></tr><tr><td>다시 한번 말해 주세요.</td><td>{{Tolong ulangi sekali lagi||Please say it once more}}</td></tr></tbody></table></div>
+<h2>{{Kata kerja selalu di akhir||The verb always comes last}}</h2>
+<p>{{Bahasa Indonesia: Saya – minum – kopi. Bahasa Korea: Saya – kopi – minum.||English: I – drink – coffee. Korean: I – coffee – drink.}}</p>
+<div class="tbl-wrap"><table class="tbl"><tbody><tr><td>저는</td><td>커피를</td><td>마셔요</td></tr><tr><td>{{saya + 는 (topik)||I + 는 (topic)}}</td><td>{{kopi + 를 (objek)||coffee + 를 (object)}}</td><td>{{minum||drink}}</td></tr></tbody></table></div>
+<p>{{Potongan kecil seperti 는 dan 를 disebut <b>partikel</b>. Partikel menempel di belakang kata benda dan menunjukkan perannya. Karena itu urutan kata sebelum kata kerja cukup bebas.||Little pieces such as 는 and 를 are called <b>particles</b>. They are attached to a noun and show its role. That is why the order before the verb is fairly free.}}</p>
+<h2>{{Tingkat kesopanan||Levels of politeness}}</h2>
+<ul><li><b>-습니다/ㅂ니다</b>: {{formal; berita, pidato, tentara, layanan pelanggan||formal; news, speeches, the army, customer service}}</li><li><b>-아요/어요</b>: {{sopan sehari-hari; paling berguna untukmu||polite, everyday; the most useful for you}}</li><li><b>-아/어 (반말)</b>: {{santai; hanya dengan teman dekat atau yang lebih muda||casual; only with close friends or younger people}}</li></ul>
+<h2>{{Mengetik||Typing}}</h2>
+<p>{{Di keyboard Korea, konsonan di kiri dan vokal di kanan. Tambahkan keyboard “Korean” di pengaturan HP atau komputermu; urutan mengetiknya sama dengan urutan menulis: ㅎ-ㅏ-ㄴ → 한.||On a Korean keyboard the consonants are on the left and the vowels on the right. Add the “Korean” keyboard in the settings of your phone or computer; you type in writing order: ㅎ-ㅏ-ㄴ → 한.}}</p>
+<div data-w="typing" data-set="안녕,한국,감사,사랑,네,친구,괜찮아요,죄송합니다"></div>
+?? {{Temanmu pulang, kamu tetap di rumah. Kamu berkata…||Your friend leaves, you stay at home. You say…}}|안녕히 가세요.|안녕히 계세요.|감사합니다.|죄송합니다.|{{가다 = pergi. Kepada yang pergi: 안녕히 가세요.||가다 = go. To the one who goes: 안녕히 가세요.}}
+?? {{Sebelum makan, orang Korea berkata…||Before eating, Koreans say…}}|잘 먹겠습니다.|잘 먹었습니다.|안녕하세요?|괜찮아요.|잘 먹겠습니다. = {{saya akan makan dengan baik||I will eat well}}
+?? {{Di mana letak kata kerja dalam kalimat Korea?||Where does the verb stand in a Korean sentence?}}|{{di akhir||at the end}}|{{di awal||at the start}}|{{setelah subjek||after the subject}}|{{bebas||anywhere}}|저는 커피를 마셔요.
+?? {{Mana yang berarti “terima kasih”?||Which one means “thank you”?}}|감사합니다|죄송합니다|안녕하세요|괜찮아요|감사합니다 = {{terima kasih||thank you}}
+?? {{Dengarkan. Mana yang kamu dengar?||Listen. Which one do you hear?}}|안녕하세요|안녕히|감사합니다|죄송합니다|안녕하세요 = {{halo||hello}}|안녕하세요
+?? {{Akhiran mana yang paling cocok untuk berbicara dengan teman dekat sebaya?||Which ending suits a close friend of your age?}}|-아/어|-습니다|-아요/어요|-ㅂ니다|{{반말 dipakai dengan teman dekat.||반말 is used with close friends.}}
+?? {{Potongan 는 dan 를 disebut…||Pieces like 는 and 를 are called…}}|{{partikel||particles}}|{{kata kerja||verbs}}|{{batchim||batchim}}|{{salam||greetings}}|저는 / 커피를
+?? {{Kamu menginjak kaki orang. Kamu berkata…||You step on someone’s foot. You say…}}|죄송합니다.|감사합니다.|잘 먹었습니다.|안녕히 가세요.|죄송합니다 = {{mohon maaf||I am sorry}}

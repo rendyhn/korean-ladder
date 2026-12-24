@@ -1,0 +1,42 @@
+Korean Ladder educational content
+Copyright (c) 2026 rendyhn
+
+The educational content of Korean Ladder (lesson text, word lists and their
+meanings, grammar explanations, example sentences, dialogues, readings, exam
+tasks and model answers) is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+
+It contains material adapted from
+
+  한국어기초사전 (Basic Korean Dictionary), National Institute of Korean
+  Language (국립국어원), https://krdict.korean.go.kr
+  licensed under CC BY-SA 2.0 KR
+  (https://creativecommons.org/licenses/by-sa/2.0/kr/)
+
+namely the graded word list, origins, pronunciations, irregular forms, part of
+the Indonesian and English meanings, the dictionary example sentences
+(content/dict.tsv, data/ex.js) and the proverbs and idioms
+(content/idioms.tsv). Changes made: selection, shortening, many corrected or
+newly written meanings (content/gloss.tsv, content/extra.tsv,
+content/words1.txt, content/words2.txt) and assignment to lessons.
+The National Institute of Korean Language does not endorse this project.
+No audio of the dictionary is included.
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format.
+  - Adapt: remix, transform, and build upon the material, even commercially.
+
+Under the following terms:
+  - Attribution: give appropriate credit ("Korean Ladder by rendyhn", with a
+    link to https://github.com/rendyhn/korean-ladder, and the National
+    Institute of Korean Language for the dictionary material), provide a link
+    to the license, and indicate if changes were made.
+  - ShareAlike: if you remix, transform, or build upon the material, you must
+    distribute your contributions under the same license.
+
+This is a human-readable summary. The full legal text is at:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+The content is provided as is, without warranty. It was prepared with AI
+assistance and has not been reviewed by a native-speaking teacher; please check
+it before relying on it, and report errors on the repository's issue tracker.

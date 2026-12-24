@@ -1,0 +1,38 @@
+Korean Ladder is released under two licenses:
+
+- The software is licensed under the MIT License (below). This covers the
+  application code, the exercise- and exam-generating logic, the build script
+  and the tools: build.js, tools/, src/.
+
+- The educational content is licensed under the Creative Commons
+  Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0); see
+  LICENSE-CONTENT. This covers everything in content/ and the files made from
+  it in data/: lesson text, word lists and meanings, grammar explanations,
+  example sentences, dialogues, readings, exam tasks and model answers.
+
+The built pages (index.html, en/index.html, app.*.js) combine both and are
+covered by each license for its respective part.
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 rendyhn
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

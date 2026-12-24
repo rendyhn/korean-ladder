@@ -1,0 +1,732 @@
+@6-1|기계가 판단하는 시대|Zaman ketika mesin menilai|When machines decide
+> Membahas etika teknologi ~ Discuss the ethics of technology
+> Menyatakan kemungkinan besar ~ State strong likelihood
+~ 과학과 기술|철학·윤리|학문 용어|컴퓨터
+#N을/를 불문하고|Tanpa membedakan|Irrespective of
+= Hampir sama dengan **을/를 막론하고**; lazim di pengumuman. || Nearly the same as **을/를 막론하고**; common in notices.
+경력[을 불문하고] 지원할 수 있다.|Siapa pun boleh melamar tanpa memandang pengalaman.|Anyone may apply irrespective of experience.
+동서고금[을 불문하고] 사랑은 문학의 주제였다.|Di segala tempat dan zaman, cinta adalah tema sastra.|In every age and place love has been a theme of literature.
+#V/A-(으)ㄹ 공산이 크다|Besar kemungkinannya|Be highly likely to
+= Perkiraan, sering untuk hal yang tidak diinginkan. || A forecast, often of something unwelcome.
+이대로라면 [실패할 공산이 크다].|Kalau begini terus, besar kemungkinan gagal.|At this rate it is very likely to fail.
+협상이 길어질 [공산이 크다].|Besar kemungkinan perundingan akan berlarut-larut.|The talks are very likely to drag on.
+%채용은 누가 하는가|Siapa yang merekrut?|Who does the hiring?
+서연: 우리 회사도 내년부터 서류 심사를 인공지능에 맡긴대요.|Katanya mulai tahun depan perusahaan kita juga menyerahkan seleksi berkas kepada AI.|I hear our company will leave the screening of applications to AI from next year.
+민수: 사람보다 공정하지 않을까요? 학연이나 지연에 흔들리지 않을 테니까요.|Bukankah lebih adil daripada manusia? Tidak terpengaruh ikatan almamater atau daerah.|Wouldn't it be fairer than people? It won't be swayed by school or home-town ties.
+서연: 글쎄요. 과거의 합격자 자료로 학습했다면 과거의 편견까지 배웠을 공산이 커요.|Entahlah. Kalau dilatih dengan data pelamar yang dulu lulus, besar kemungkinan ia belajar prasangka masa lalu juga.|I'm not so sure. If it was trained on past successful candidates, it has very likely learned past prejudices too.
+민수: 외국의 어떤 기업은 여성 지원자의 점수를 깎는 프로그램을 폐기했다고 들었어요.|Saya dengar perusahaan di luar negeri membuang program yang mengurangi nilai pelamar perempuan.|I've heard a company abroad scrapped a program that marked women down.
+서연: 더 큰 문제는 왜 떨어졌는지 아무도 설명해 주지 못한다는 거예요.|Masalah lebih besarnya, tidak ada yang bisa menjelaskan kenapa seseorang gagal.|The bigger problem is that nobody can explain why one was rejected.
+민수: 이유를 물을 권리마저 사라지면 안 되겠네요.|Hak untuk menanyakan alasan pun tidak boleh hilang.|Then even the right to ask why would be lost, and that mustn't happen.
+?서연 씨가 말하는 더 큰 문제는?|떨어진 이유를 설명할 수 없다.|비용이 많이 든다.|속도가 느리다.|지원자가 줄어든다.|5
+&누구를 살릴 것인가|Siapa yang harus diselamatkan?|Whom should it save?
+브레이크가 고장 난 자율 주행차 앞에 다섯 명의 보행자가 있고, 방향을 틀면 한 명이 다친다고 하자.|Misalkan mobil swakemudi remnya blong: di depan ada lima pejalan kaki, jika berbelok satu orang terluka.|Suppose the brakes of a self-driving car fail: ahead are five pedestrians, but if it swerves one person will be hurt.
+철학 교실에서나 다루던 이 가상의 문제가 이제는 기술자의 책상 위에 놓여 있다.|Soal rekaan yang dulu hanya dibahas di kelas filsafat kini ada di meja insinyur.|This imaginary problem, once confined to philosophy classes, now lies on engineers' desks.
+한 국제 연구팀이 전 세계 수백만 명에게 물어보았더니, 많은 사람을 살려야 한다는 데에는 문화권을 불문하고 의견이 비슷했다.|Sebuah tim internasional menanyai jutaan orang di dunia; soal menyelamatkan lebih banyak orang, pendapatnya serupa di semua budaya.|When an international team asked millions of people around the world, opinion was similar across cultures that the greater number should be saved.
+그러나 젊은이와 노인 중 누구를 먼저 살릴 것인지에 대해서는 지역에 따라 답이 갈렸다.|Tetapi soal mendahulukan yang muda atau yang tua, jawabannya terbelah menurut wilayah.|But on whether to save the young or the old first, answers differed by region.
+문제는 사람은 순간의 본능으로 움직이지만 기계는 미리 정해진 값에 따라 움직인다는 점이다.|Masalahnya, manusia bergerak dengan naluri sesaat, sedangkan mesin menurut nilai yang sudah ditetapkan.|The trouble is that people act on instant instinct, while machines act on values set beforehand.
+누군가는 책상 앞에 앉아 생명의 순서를 숫자로 입력해야 하는 것이다.|Seseorang harus duduk di meja dan memasukkan urutan nyawa sebagai angka.|Someone must sit at a desk and enter the ranking of lives as numbers.
+기술의 문제로 보이지만 실은 우리가 어떤 사회를 원하는가를 묻는 질문이다.|Tampak sebagai masalah teknik, tetapi sesungguhnya pertanyaan tentang masyarakat macam apa yang kita inginkan.|It looks like a technical problem, but in truth it asks what kind of society we want.
+?지역에 따라 답이 달랐던 질문은?|젊은이와 노인 중 누구를 먼저 살릴 것인가|많은 사람을 살릴 것인가|브레이크를 고칠 것인가|기계를 만들 것인가|4
+?글쓴이가 이 문제를 어떻게 보는가?|사회의 가치를 묻는 문제|단순한 기술 문제|철학 교실만의 문제|이미 해결된 문제|7
+!Pada 2016 pemain baduk **이세돌** menghadapi program AlphaGo di Seoul dan kalah 1–4. Kemenangannya di babak keempat masih dikenang sebagai “kemenangan terakhir manusia” atas AlphaGo. || In 2016 the Go player **이세돌** faced the AlphaGo program in Seoul and lost 1–4. His win in game four is still remembered as the last human victory over AlphaGo.
+@6-2|나이 듦을 배우다|Belajar menua|Learning to grow old
+> Bersyukur atas hal yang nyaris buruk ~ Be thankful it wasn't worse
+~ 보건과 의료|사회 제도|삶의 상태|친족|신체 변화|체력 상태
+#V/A-(으)니(까) 망정이지 · -기에 망정이지|Untung …, kalau tidak|It's a good thing that … or else
+= Nyaris celaka. || A near miss.
+일찍 [발견했기에 망정이지] 큰일 날 뻔했다.|Untung cepat ketahuan, kalau tidak bisa celaka.|It's a good thing it was found early, or it could have been serious.
+네가 옆에 [있었으니 망정이지] 혼자였으면 울었을 거야.|Untung kamu di sampingku, kalau sendirian aku pasti menangis.|It's lucky you were there; alone I'd have cried.
+#V-는 게 고작이다 · N이/가 고작이다|Paling-paling hanya|At most, no more than
+= Menganggap sesuatu sangat sedikit. || Regards something as very little.
+하루에 네 시간 [자는 게 고작이다].|Tidur paling-paling hanya empat jam sehari.|I sleep four hours a day at the very most.
+명절에 전화 [한 통이 고작이었다].|Paling-paling hanya satu telepon saat hari raya.|One phone call on holidays was all.
+%어머니의 냄비|Panci ibu|Mother's saucepan
+수진: 어제 엄마가 냄비를 불에 올려놓고 외출하셨어요. 이웃이 알려 줬으니 망정이지 불이 날 뻔했어요.|Kemarin ibu pergi dengan panci masih di atas api. Untung tetangga memberi tahu, kalau tidak bisa kebakaran.|Yesterday Mum went out with a pan on the stove. It's a good thing a neighbour told us, or there'd have been a fire.
+유미: 큰일 날 뻔했네요. 병원에는 가 보셨어요?|Nyaris celaka. Sudah periksa ke dokter?|That was close. Has she been to the doctor?
+수진: 가벼운 치매 초기래요. 저도 일 때문에 일주일에 한 번 찾아뵙는 게 고작이라 막막해요.|Katanya demensia ringan tahap awal. Karena kerja, saya paling-paling menengok seminggu sekali, jadi bingung.|They say it's early, mild dementia. With my job I can visit once a week at most, and I'm at a loss.
+유미: 보건소의 치매 안심 센터에 가 보세요. 검사도 해 주고 가족 상담도 해 줘요.|Coba ke pusat layanan demensia di puskesmas. Ada pemeriksaan dan konseling keluarga.|Try the dementia centre at the public health office. They do tests and counsel families.
+수진: 엄마는 자식에게 짐이 되기 싫다고 자꾸 괜찮다고만 하세요.|Ibu terus bilang baik-baik saja karena tidak mau membebani anak.|Mum keeps saying she's fine because she doesn't want to be a burden.
+유미: 혼자 짊어지지 마세요. 오래 가는 길이니까 같이 가야죠.|Jangan dipikul sendiri. Ini jalan panjang, harus ditempuh bersama.|Don't carry it alone. It's a long road; you need company on it.
+?불이 나지 않은 이유는?|이웃이 알려 줘서|어머니가 돌아와서|수진 씨가 집에 있어서|비가 와서|1
+&담장 없는 마을|Desa tanpa tembok|A village without walls
+네덜란드의 한 마을에는 슈퍼마켓과 극장, 카페가 있지만 주민은 모두 치매 환자이다.|Di sebuah desa di Belanda ada supermarket, teater, dan kafe, tetapi semua warganya penderita demensia.|A village in the Netherlands has a supermarket, a theatre and a café, but all its residents have dementia.
+계산대의 점원도, 정원사도 실은 훈련받은 돌봄 전문가이다.|Kasir dan tukang kebunnya sebenarnya tenaga perawat terlatih.|The cashier and the gardener are in fact trained carers.
+노인들은 마음대로 산책하고, 돈을 내지 않고 물건을 들고 나와도 아무도 나무라지 않는다.|Para lansia bebas berjalan-jalan, dan bila membawa barang tanpa membayar pun tidak ada yang menegur.|The old people stroll as they like, and if they walk out with goods unpaid nobody scolds them.
+기존의 시설에서는 안전을 이유로 하루 종일 방 안에 머물게 하는 게 고작이었다.|Di fasilitas biasa, demi keamanan mereka paling-paling hanya dibiarkan di kamar seharian.|In ordinary institutions, for safety's sake, the most they could do was keep them in a room all day.
+비용이 많이 들고 현실을 속이는 것이라는 비판도 없지 않다.|Bukan tanpa kritik: biayanya besar dan dianggap membohongi kenyataan.|There is no lack of criticism that it is costly and a kind of deception.
+그러나 약의 양이 줄고 표정이 밝아졌다는 보고는 우리에게 중요한 것을 가르쳐 준다.|Namun laporan bahwa takaran obat berkurang dan wajah mereka lebih cerah mengajarkan hal penting.|But reports that they need less medicine and look happier teach us something important.
+돌본다는 것은 위험을 없애는 일이 아니라 그 사람다운 하루를 지켜 주는 일이라는 것을.|Bahwa merawat bukan menghilangkan risiko, melainkan menjaga hari-hari yang tetap menjadi milik orang itu.|That to care is not to remove every risk but to protect a day that is still that person's own.
+?이 마을에서 점원으로 일하는 사람은?|훈련받은 돌봄 전문가|치매 환자|환자의 가족|일반 상인|2
+?글쓴이가 생각하는 ‘돌봄’은?|그 사람다운 하루를 지켜 주는 것|모든 위험을 없애는 것|비용을 줄이는 것|방 안에 머물게 하는 것|7
+!Korea punya asuransi perawatan jangka panjang (**노인장기요양보험**) sejak 2008. Hari ulang tahun ke-60 (**환갑**) dulu dirayakan besar; kini orang lebih merayakan ke-70 (**칠순**) atau ke-80 (**팔순**). || Korea has had long-term care insurance (**노인장기요양보험**) since 2008. The 60th birthday (**환갑**) was once a grand feast; now people celebrate the 70th (**칠순**) or 80th (**팔순**).
+@6-3|부의 그늘|Bayang-bayang kekayaan|The shadow of wealth
+> Menganalisis ketimpangan ~ Analyse inequality
+~ 경제·경영|경제 상태|사회 문제|경제 행위 주체|법|사회 제도
+#V-(으)ㄹ 대로 V-아/어서|Sudah sepenuhnya …|To the utmost
+= Keadaan mencapai puncaknya. || A state has reached its limit.
+[지칠 대로 지쳐서] 말할 힘도 없다.|Sudah lelah selelah-lelahnya, bicara pun tak kuat.|I'm utterly worn out, without strength to speak.
+갈등이 [커질 대로 커졌다].|Konflik sudah membesar sampai puncaknya.|The conflict has grown as big as it can.
+#N은/는 고사하고 · V-기는 고사하고|Jangankan …|Let alone (formal)
+= Lebih tertulis daripada **은/는커녕**. || More written than **은/는커녕**.
+저축[은 고사하고] 생활비도 모자란다.|Jangankan menabung, biaya hidup pun kurang.|I can't cover my living costs, let alone save.
+[사과하기는 고사하고] 오히려 화를 냈다.|Jangankan minta maaf, malah marah.|Far from apologising, he got angry.
+%전세 사기|Penipuan sewa|A rental scam
+민수: 뉴스에서 본 그 전세 사기, 제 후배도 당했어요. 보증금 일억을 통째로 날렸대요.|Penipuan sewa di berita itu, junior saya juga kena. Uang jaminan seratus juta won lenyap semua.|That rental scam on the news: a younger friend of mine was hit too. He lost his whole hundred-million-won deposit.
+서연: 세상에, 어떻게 그런 일이…. 집주인은 뭐래요?|Ya ampun, kok bisa…. Pemilik rumah bilang apa?|Good heavens, how could that happen…? What does the landlord say?
+민수: 사과는 고사하고 연락조차 안 된대요. 후배는 지칠 대로 지쳐서 밥도 못 먹어요.|Jangankan minta maaf, dihubungi pun tidak bisa. Junior saya sudah lelah sampai tidak bisa makan.|Never mind an apology, he can't even be reached. My friend is so worn out he can't eat.
+서연: 등기부는 확인했대요?|Apa dia sudah memeriksa surat tanahnya?|Did he check the property register?
+민수: 계약하는 날에는 깨끗했대요. 그런데 바로 다음 날 집주인이 대출을 받은 거예요.|Katanya pada hari kontrak bersih. Tapi besoknya pemilik langsung mengambil pinjaman.|It was clean on the day of the contract. But the very next day the landlord took out a loan on it.
+서연: 제도의 빈틈을 노린 거네요. 혼자 싸우게 두면 안 되겠어요.|Mereka memanfaatkan celah aturan. Dia tidak boleh dibiarkan berjuang sendiri.|They exploited a gap in the system. We can't leave him to fight alone.
+민수: 피해자들이 모여서 같이 소송을 준비하고 있대요. 저도 돕기로 했어요.|Para korban berkumpul menyiapkan gugatan bersama. Saya juga akan membantu.|The victims have got together to prepare a lawsuit. I've agreed to help.
+?집주인은 언제 대출을 받았어요?|계약한 다음 날|계약하기 전날|소송을 한 뒤|이사한 해|5
+&기울어진 운동장|Lapangan yang miring|The tilted pitch
+경쟁은 공정해야 한다고 누구나 말한다.|Semua orang berkata persaingan harus adil.|Everyone says competition should be fair.
+그러나 한쪽으로 기울어진 운동장에서 아무리 규칙을 지킨들 결과는 뻔하다.|Namun di lapangan yang miring, sepatuh apa pun pada aturan, hasilnya sudah jelas.|But on a pitch that slopes to one side, however well the rules are kept, the result is plain.
+부모의 소득이 높을수록 자녀의 대학 진학률이 높다는 조사 결과는 새삼스럽지 않다.|Hasil survei bahwa semakin tinggi penghasilan orang tua, semakin tinggi peluang anaknya kuliah bukan hal baru.|It is no news that the higher the parents' income, the more likely the child is to go to university.
+태어날 때 입에 문 숟가락의 색깔로 계층을 나누는 ‘수저 계급론’이 유행한 것도 이 때문이다.|Karena itulah “teori kelas sendok”, yang membagi golongan menurut warna sendok saat lahir, sempat populer.|This is why the “spoon class theory”, which sorts people by the spoon they were born with, caught on.
+노력하면 된다는 말은 때로 실패의 책임을 개인에게만 돌리는 구실이 된다.|Ungkapan “asal berusaha pasti bisa” kadang menjadi dalih untuk melemparkan tanggung jawab kegagalan kepada individu.|“You can do it if you try” sometimes becomes an excuse for laying all the blame for failure on the individual.
+물론 운동장을 평평하게 만드는 일은 결과를 똑같이 나누자는 뜻이 아니다.|Tentu meratakan lapangan bukan berarti membagi hasil sama rata.|Of course, levelling the pitch does not mean sharing out results equally.
+적어도 공이 저절로 굴러 내려가지는 않게 하자는 최소한의 약속이다.|Itu hanya janji minimal agar bola tidak menggelinding dengan sendirinya.|It is at least a minimum promise that the ball should not roll downhill by itself.
+?‘수저 계급론’은 무엇을 비유한 말인가?|부모의 재산에 따른 계층|식사 예절|운동 경기의 규칙|대학의 순위|4
+?글쓴이가 주장하는 것은?|출발 조건을 공정하게 해야 한다.|결과를 똑같이 나누어야 한다.|노력하면 누구나 성공한다.|경쟁을 없애야 한다.|7
+!**전세** adalah sistem sewa khas Korea: penyewa menyerahkan uang jaminan besar (sering 50–80% harga rumah) tanpa sewa bulanan, dan uang itu dikembalikan saat kontrak dua tahun berakhir. || **전세** is a rental system peculiar to Korea: the tenant hands over a large deposit (often 50–80% of the price) instead of monthly rent and gets it back when the two-year contract ends.
+@6-4|갈라진 땅|Tanah yang terbelah|A divided land
+> Membicarakan sejarah yang menyakitkan ~ Talk about painful history
+~ 정치|역사|무기|지역|친족|사회 행사|감정
+#V-(으)ㄴ 이래(로) · N 이래|Sejak (sampai kini)|Ever since
+= Rentang dari peristiwa penting sampai sekarang. || The span from an important event until now.
+한국에 [온 이래로] 이렇게 추운 겨울은 처음이다.|Sejak datang ke Korea, baru kali ini musim dingin sedingin ini.|This is the coldest winter since I came to Korea.
+창립 [이래] 가장 큰 위기를 맞았다.|Kami menghadapi krisis terbesar sejak didirikan.|We face the greatest crisis since our foundation.
+#N을/를 금치 못하다 · 금할 수 없다|Tidak dapat menahan (rasa)|Be unable to hold back
+= Dengan kata perasaan: 눈물, 놀라움, 슬픔. || With words of feeling: 눈물, 놀라움, 슬픔.
+관객들은 눈물[을 금치 못했다].|Penonton tak kuasa menahan air mata.|The audience could not hold back their tears.
+놀라움[을 금할 수 없었다].|Aku tak dapat menahan rasa kagum.|I could not contain my amazement.
+%전망대에서|Di menara pandang|At the observatory
+마이클: 저 강 건너가 정말 북한이에요? 사람이 밭에서 일하는 것까지 보이네요.|Di seberang sungai itu benar Korea Utara? Sampai terlihat orang bekerja di ladang.|Is that really North Korea across the river? I can even see someone working in a field.
+지훈: 네, 가장 가까운 곳은 이 킬로미터도 안 돼요. 수영해서 건널 수 있을 것 같은 거리죠.|Ya, titik terdekatnya tak sampai dua kilometer. Jaraknya seolah bisa direnangi.|Yes, at the nearest point it's under two kilometres. It looks as if you could swim it.
+마이클: 이렇게 가까운데 칠십 년이 넘도록 못 갔다니 믿기지 않아요.|Sedekat ini, tetapi lebih dari tujuh puluh tahun tidak bisa didatangi. Sulit dipercaya.|So close, and yet no one has been able to go for over seventy years. It's hard to believe.
+지훈: 저희 할아버지 고향이 바로 저쪽이에요. 돌아가실 때까지 명절마다 여기 와서 절을 하셨어요.|Kampung halaman kakek saya tepat di sana. Sampai wafat, setiap hari raya beliau datang ke sini dan bersujud.|My grandfather's home was just over there. Until he died he came here every holiday to bow.
+마이클: 다시 만난 가족이 있었어요?|Apa ada keluarga yang sempat bertemu lagi?|Did he ever see his family again?
+지훈: 아니요. 신청은 했지만 순서가 오지 않았어요. 사진 한 장 남기지 못한 걸 늘 슬퍼하셨죠.|Tidak. Beliau mendaftar, tapi gilirannya tak kunjung tiba. Beliau selalu sedih karena tak punya selembar foto pun.|No. He applied, but his turn never came. It always grieved him that he hadn't a single photograph.
+?할아버지가 명절마다 이곳에 온 이유는?|고향이 강 건너에 있어서|경치가 좋아서|가족을 만나려고|밭에서 일하려고|4
+&잃어버린 삼십 년|Tiga puluh tahun yang hilang|Thirty lost years
+1983년 6월 30일 밤, 한 방송국이 전쟁 때 헤어진 가족을 찾아 주는 프로그램을 시작했다.|Malam 30 Juni 1983, sebuah stasiun televisi memulai program mencari keluarga yang terpisah semasa perang.|On the night of 30 June 1983 a television station began a programme to find families separated in the war.
+원래 두 시간도 안 되는 방송으로 계획되었으나 신청자가 끝없이 몰려들었다.|Semula direncanakan kurang dari dua jam, tetapi pendaftar terus berdatangan tanpa henti.|It had been planned for less than two hours, but applicants poured in without end.
+방송국 벽은 이름과 고향을 적은 종이로 뒤덮였고, 광장에서 밤을 새우는 사람도 많았다.|Dinding stasiun penuh kertas berisi nama dan kampung halaman, dan banyak orang bermalam di alun-alun.|The walls of the station were covered with papers bearing names and home towns, and many spent the night in the square.
+생방송은 138일 동안 이어졌고, 만여 명이 가족과 다시 만났다.|Siaran langsung berlangsung 138 hari, dan lebih dari sepuluh ribu orang bertemu kembali dengan keluarganya.|The live broadcast went on for 138 days, and more than ten thousand people were reunited with their families.
+흉터 하나, 어릴 때 부르던 이름 하나로 남매를 알아보는 장면에 온 국민이 눈물을 금치 못했다.|Seluruh rakyat tak kuasa menahan tangis melihat adegan saudara saling mengenali dari satu bekas luka atau nama kecil.|The whole nation wept to see brothers and sisters recognise each other by a scar or a childhood name.
+이 기록물은 2015년 유네스코 세계기록유산이 되었다.|Arsip ini menjadi Memori Dunia UNESCO pada 2015.|The archive entered UNESCO's Memory of the World Register in 2015.
+휴전선이 그어진 이래 아직도 서로의 생사조차 모르는 이들이 있다.|Sejak garis gencatan senjata ditarik, masih ada yang bahkan tidak tahu keluarganya hidup atau mati.|Ever since the armistice line was drawn there have been people who do not know even now whether their kin are alive.
+?프로그램이 길어진 이유는?|신청자가 계속 몰려들어서|처음부터 길게 계획해서|방송 사고가 나서|광장이 넓어서|2
+?이 글의 내용과 같은 것은?|만 명이 넘는 사람이 가족을 만났다.|방송은 두 시간 만에 끝났다.|2015년에 방송을 시작했다.|신청자가 거의 없었다.|4
+!Perang Korea dimulai **25 Juni 1950** (disebut **육이오**) dan berhenti dengan gencatan senjata **27 Juli 1953**, bukan perjanjian damai. Lagu **잃어버린 30년** diputar sepanjang siaran itu. || The Korean War began on **25 June 1950** (called **육이오**) and stopped with an armistice on **27 July 1953**, not a peace treaty. The song **잃어버린 30년** was played throughout that broadcast.
+@6-5|기적의 이면|Sisi lain keajaiban|Behind the miracle
+> Menulis dengan nada kontras yang sastrawi ~ Write with literary contrast
+~ 역사|경제·경영|직업@|사회 활동|경제 산물|건축
+#V-(으)ㄹ지언정|Lebih baik … daripada; biarpun|Though …, never; rather than
+= Tekad yang lebih kuat daripada **-(으)ㄹ망정**. || A firmer resolve than **-(으)ㄹ망정**.
+[부러질지언정] 휘지는 않겠다.|Lebih baik patah daripada membungkuk.|I would rather break than bend.
+[굶을지언정] 남을 속이지는 않는다.|Biarpun lapar, aku tidak akan menipu orang.|I'd go hungry before I deceived anyone.
+#V/A-건만 · V/A-건마는|Padahal, meskipun (sastra)|Although (literary)
+= Kenyataan bertentangan dengan harapan. || Reality runs against expectation.
+봄이 [왔건만] 봄 같지 않다.|Musim semi telah tiba, tetapi tak terasa seperti musim semi.|Spring has come, yet it is not like spring.
+그토록 [말렸건만] 듣지 않았다.|Padahal sudah kucegah mati-matian, ia tidak mendengar.|I tried so hard to stop him, yet he would not listen.
+%아버지의 작업복|Baju kerja ayah|Father's work clothes
+수진: 창고를 정리하다가 아버지 작업복을 찾았어요. 1978년 사우디아라비아라고 적혀 있네요.|Waktu merapikan gudang saya menemukan baju kerja ayah. Tertulis Arab Saudi, 1978.|Clearing out the shed I found my father's work clothes. They're marked Saudi Arabia, 1978.
+민수: 건설 현장에서 일하셨어요? 그때 많이들 가셨다면서요.|Beliau bekerja di proyek bangunan? Katanya waktu itu banyak yang berangkat.|Did he work on a building site? I hear many went in those days.
+수진: 삼 년 동안 모래바람 속에서 번 돈을 한 푼도 안 쓰고 다 보내셨대요.|Tiga tahun beliau bekerja di tengah badai pasir, dan semua uangnya dikirim tanpa dipakai sepeser pun.|For three years in the sandstorms he sent home every penny he earned.
+민수: 가족은 넉넉해졌겠지만 외로우셨겠어요.|Keluarganya pasti jadi berkecukupan, tetapi beliau pasti kesepian.|The family must have been better off, but he must have been lonely.
+수진: 돌아오셨을 때 제가 아버지를 못 알아보고 울었대요. 그토록 보고 싶었던 딸이건만요.|Katanya waktu beliau pulang, saya tidak mengenalinya dan menangis. Padahal sayalah putri yang amat dirindukannya.|When he came back I didn't recognise him and cried, they say. The daughter he had so longed to see.
+민수: 그 옷, 버리지 말고 액자에 넣어 두세요.|Baju itu jangan dibuang, bingkailah.|Don't throw those clothes away. Have them framed.
+?아버지는 번 돈을 어떻게 했어요?|가족에게 모두 보냈다.|창고에 두었다.|현장에서 다 썼다.|집을 지었다.|3
+&한강의 기적이 말하지 않는 것|Yang tidak diceritakan Keajaiban Sungai Han|What the Miracle on the Han leaves out
+전쟁이 끝난 1953년, 한국은 세계에서 가장 가난한 나라 중 하나였다.|Tahun 1953 saat perang usai, Korea termasuk negara termiskin di dunia.|In 1953, when the war ended, Korea was one of the poorest countries in the world.
+그로부터 반세기도 지나지 않아 선진국들의 모임에 이름을 올린 것을 사람들은 ‘한강의 기적’이라고 부른다.|Belum setengah abad kemudian namanya tercantum di klub negara maju; orang menyebutnya “Keajaiban Sungai Han”.|Less than half a century later it had joined the club of developed nations, and people call this the “Miracle on the Han”.
+그러나 기적이라는 말은 땀을 흘린 사람들의 얼굴을 지운다.|Tetapi kata “keajaiban” menghapus wajah orang-orang yang berkeringat.|But the word miracle wipes out the faces of those who sweated for it.
+하루 열네 시간씩 재봉틀을 돌린 어린 여공들, 독일의 탄광과 병원으로 떠난 광부와 간호사들이 있었다.|Ada buruh perempuan belia yang menjalankan mesin jahit empat belas jam sehari, ada penambang dan perawat yang pergi ke tambang dan rumah sakit di Jerman.|There were young factory girls at their sewing machines fourteen hours a day, and miners and nurses who left for the pits and hospitals of Germany.
+1970년, 스물두 살의 재단사 전태일은 노동자도 사람답게 일하게 해 달라고 외치며 자신의 몸을 바쳤다.|Tahun 1970 Jeon Tae-il, penjahit berusia dua puluh dua tahun, mengorbankan nyawanya sambil menuntut agar buruh diperlakukan sebagai manusia.|In 1970 Jeon Tae-il, a tailor of twenty-two, gave his life crying out that workers be allowed to work as human beings.
+법은 이미 있었건만 지키는 곳이 없었던 것이다.|Undang-undangnya sudah ada, tetapi tak ada yang mematuhinya.|The law existed already, yet nobody kept it.
+숫자로 기록된 성장을 자랑할지언정 이들의 이름을 잊어서는 안 된다.|Boleh saja kita membanggakan pertumbuhan yang tercatat dalam angka, tetapi nama-nama mereka tak boleh dilupakan.|We may be proud of growth recorded in figures, but we must not forget their names.
+?글쓴이가 ‘기적’이라는 말을 비판하는 이유는?|노력한 사람들을 가리기 때문에|성장이 느렸기 때문에|외국의 도움이 없었기 때문에|한강이 더러웠기 때문에|3
+?전태일이 요구한 것은?|노동자의 사람다운 대우|재봉틀의 수입|독일로 가는 것|새로운 법의 폐지|5
+!Korea masuk OECD tahun 1996. Pada 2009 Korea masuk komite negara donor (DAC) dan sering disebut negara pertama yang berubah dari penerima menjadi pemberi bantuan di sana. || Korea joined the OECD in 1996. In 2009 it joined the donors' committee (DAC) and is often called the first country to go from receiving aid to giving it there.
+@6-6|만세 소리|Seruan kemerdekaan|The cry for independence
+> Memahami pidato dan teks resmi bersejarah ~ Understand speeches and historical texts
+~ 정치|역사|정치 및 행정 행위|사회 활동|언어 행위|종교
+#N에 힘입어|Berkat dukungan, didorong oleh|Thanks to, buoyed by
+= Bantuan atau dorongan yang membawa hasil baik. || Support that brings a good result.
+팬들의 응원[에 힘입어] 우승했다.|Kami juara berkat dukungan penggemar.|Buoyed by the fans' support, we won.
+기술 발전[에 힘입어] 생산이 늘었다.|Produksi meningkat berkat kemajuan teknologi.|Production grew thanks to technical progress.
+#V-아/어 마지않다|Dengan setulus hati, tak henti|Sincerely, never cease to
+= Dengan 바라다, 존경하다, 감사하다; sangat resmi. || With 바라다, 존경하다, 감사하다; very formal.
+여러분의 건강을 [바라 마지않습니다].|Kami tak henti mendoakan kesehatan Anda semua.|We sincerely wish you all good health.
+제가 [존경해 마지않는] 분입니다.|Beliau orang yang sangat saya hormati.|He is a person I respect deeply.
+%서대문에서|Di Seodaemun|At Seodaemun
+흐엉: 이 좁은 방에 몇 명이 갇혀 있었다고요?|Berapa orang yang dikurung di kamar sesempit ini?|How many people were held in this tiny cell?
+서연: 한 방에 서른 명이 넘게 있었대요. 누울 자리가 없어서 교대로 잤다고 해요.|Katanya lebih dari tiga puluh orang satu sel. Karena tak ada tempat berbaring, mereka tidur bergantian.|Over thirty to a cell, they say. There was no room to lie down, so they slept in turns.
+흐엉: 유관순 열사도 여기에 있었지요?|Yu Gwan-sun juga ditahan di sini, kan?|Yu Gwan-sun was here too, wasn't she?
+서연: 네. 감옥 안에서도 만세를 외치다가 모진 고문을 받고, 열여덟 살도 되기 전에 세상을 떠났어요.|Ya. Di dalam penjara pun ia terus berseru merdeka, disiksa kejam, dan meninggal sebelum genap delapan belas tahun.|Yes. She went on crying for independence even in prison, was cruelly tortured, and died before she was eighteen.
+흐엉: 저희 나라도 식민지였던 적이 있어서 남의 일 같지 않네요.|Negara saya juga pernah dijajah, jadi rasanya bukan urusan orang lain.|My country was a colony once too, so this doesn't feel like someone else's story.
+서연: 그래서 이런 곳을 없애지 않고 남겨 두는 거겠지요.|Karena itulah tempat seperti ini tidak dihapus, tetapi dipertahankan.|That must be why places like this are kept rather than torn down.
+?사람들이 교대로 잔 이유는?|누울 자리가 없어서|일을 해야 해서|날씨가 추워서|만세를 외치려고|2
+&종이 한 장이 만든 함성|Gemuruh dari selembar kertas|A roar born of one sheet of paper
+1919년 3월 1일 오후, 서울의 한 공원에서 학생이 독립 선언서를 읽기 시작했다.|Sore 1 Maret 1919, di sebuah taman di Seoul, seorang pelajar mulai membacakan naskah proklamasi kemerdekaan.|On the afternoon of 1 March 1919, in a park in Seoul, a student began to read a declaration of independence.
+민족 대표 서른세 명이 이름을 올린 이 글은 밤사이 몰래 인쇄되어 전국으로 옮겨졌다.|Naskah yang ditandatangani tiga puluh tiga wakil bangsa ini dicetak diam-diam semalaman dan dibawa ke seluruh negeri.|Signed by thirty-three representatives of the nation, it had been secretly printed and carried across the country.
+“우리는 오늘 조선이 독립한 나라이며 조선인이 자주적인 국민임을 선언한다.”|“Kami hari ini menyatakan bahwa Joseon adalah negara merdeka dan orang Joseon adalah bangsa yang berdaulat.”|“We hereby declare that Korea is an independent state and that Koreans are a self-governing people.”
+첫 문장이 끝나자 사람들은 품에서 태극기를 꺼내 들고 거리로 나섰다.|Begitu kalimat pertama usai, orang mengeluarkan Taegeukgi dari balik baju dan turun ke jalan.|When the first sentence ended, people drew Taegeukgi flags from their clothes and went out into the streets.
+선언서는 폭력을 쓰지 말고 질서를 지키라고 당부하였다.|Naskah itu berpesan agar tidak memakai kekerasan dan menjaga ketertiban.|The declaration urged them to use no violence and to keep order.
+그럼에도 총칼의 진압으로 수많은 사람이 죽거나 다쳤다.|Meski begitu, penindasan bersenjata menewaskan dan melukai banyak orang.|Even so, armed suppression killed and wounded a great many.
+비록 독립을 바로 이루지는 못했으나, 이 운동에 힘입어 그해 4월 상하이에 대한민국 임시 정부가 세워졌다.|Walau kemerdekaan tidak langsung tercapai, berkat gerakan ini pada April tahun itu berdirilah Pemerintahan Sementara Republik Korea di Shanghai.|Though it did not at once win independence, on its strength the Provisional Government of the Republic of Korea was set up in Shanghai that April.
+?독립 선언서가 사람들에게 당부한 것은?|폭력을 쓰지 말라는 것|밤에 모이라는 것|상하이로 가라는 것|총을 준비하라는 것|5
+?이 운동의 결과로 알맞은 것은?|임시 정부가 세워졌다.|바로 독립을 이루었다.|공원이 만들어졌다.|아무 변화가 없었다.|7
+!Tanggal penting: **삼일절** (1 Maret), **광복절** (15 Agustus 1945), **개천절** (3 Oktober), **한글날** (9 Oktober), **제헌절** (17 Juli). Makna 태극기: lingkaran = keseimbangan yin-yang, empat garis = langit, bumi, air, api. || Key dates: **삼일절** (1 March), **광복절** (15 August 1945), **개천절** (3 October), **한글날** (9 October), **제헌절** (17 July). The 태극기: the circle is the balance of yin and yang, the four sets of bars heaven, earth, water and fire.
+@6-7|별을 노래하는 마음|Hati yang menyanyikan bintang|A heart that sings of stars
+> Membaca puisi modern ~ Read modern poetry
+~ 문학|한국의 문학|예술|감정|천체|철학·윤리|종교
+#V-노라면|Kalau terus …, lama-lama|If one goes on …-ing
+= Sastrawi, mirip **-다 보면**. || Literary, like **-다 보면**.
+[살아가노라면] 좋은 날도 온다.|Selama terus hidup, hari baik akan datang.|Go on living and good days will come.
+그 노래를 [듣노라면] 고향이 떠오른다.|Bila mendengar lagu itu, terbayang kampung halaman.|When I listen to that song, my home comes to mind.
+#V-(으)리라 · V-(으)리라고|Akan kulakukan; pasti akan|I shall; it will surely
+= Tekad atau dugaan dalam gaya puisi. || Resolve or conjecture in poetic style.
+반드시 [돌아오리라].|Aku pasti akan kembali.|I shall surely return.
+[성공하리라고] 믿어 의심치 않는다.|Aku yakin tanpa ragu ia akan berhasil.|I have no doubt that he will succeed.
+%시 낭송회|Malam pembacaan puisi|A poetry reading
+유미: 오늘 낭송할 시는 윤동주의 ‘서시’입니다. 1941년, 스물네 살 때 쓴 작품이에요.|Puisi yang akan dibacakan hari ini “Prolog” karya Yun Dong-ju, ditulis tahun 1941 saat ia berusia dua puluh empat.|The poem we'll read today is “Prologue” by Yun Dong-ju, written in 1941 when he was twenty-four.
+마이클: “죽는 날까지 하늘을 우러러 한 점 부끄럼이 없기를.” 첫 줄부터 마음이 무거워지네요.|“Sampai hari kematianku, menatap langit tanpa setitik pun rasa malu.” Baris pertamanya saja sudah membuat hati berat.|“Till the day I die, may I look up to heaven without a speck of shame.” From the first line it weighs on the heart.
+서연: 우리말로 시를 쓰는 것조차 어려웠던 시절이니까요. 시집도 생전에 내지 못했어요.|Karena itu masa ketika menulis puisi dalam bahasa Korea saja sudah sulit. Bukunya pun tidak sempat terbit semasa hidupnya.|It was a time when even writing poetry in Korean was hard. His book was never published in his lifetime.
+마이클: “잎새에 이는 바람에도 나는 괴로워했다.” 왜 바람에 괴로워했을까요?|“Bahkan oleh angin yang menggoyang daun aku tersiksa.” Mengapa ia tersiksa oleh angin?|“Even the wind stirring in the leaves pained me.” Why would the wind pain him?
+유미: 작은 흔들림에도 자신을 돌아본다는 뜻으로 많이 읽어요.|Banyak yang menafsirkannya sebagai merenungi diri bahkan pada getaran kecil.|It's often read as examining himself at the slightest stirring.
+서연: 읽노라면 저도 하루를 돌아보게 돼요.|Kalau membacanya, saya pun jadi merenungi hari saya.|As I read it, I find myself looking back over my own day.
+?윤동주의 시집에 대한 설명으로 맞는 것은?|살아 있을 때 나오지 못했다.|1941년에 출판되었다.|외국어로 쓰였다.|스물네 살에 상을 받았다.|3
+&부끄러움이라는 힘|Kekuatan bernama malu|The strength called shame
+윤동주의 시에는 ‘부끄러움’이라는 말이 자주 나온다.|Dalam puisi Yun Dong-ju kata “malu” sering muncul.|The word “shame” appears often in the poems of Yun Dong-ju.
+나라를 잃은 시대에 총을 들지 못하고 시나 쓰고 있다는 자책이었으리라.|Mungkin itu rasa bersalah karena di zaman kehilangan negara ia tidak mengangkat senjata, hanya menulis puisi.|It must have been self-reproach: in an age without a country, he had not taken up arms but only wrote poems.
+그는 일본 유학 중에 독립운동을 했다는 이유로 체포되어 1945년 2월 후쿠오카의 감옥에서 숨을 거두었다.|Saat belajar di Jepang ia ditangkap dengan tuduhan gerakan kemerdekaan dan meninggal di penjara Fukuoka pada Februari 1945.|While studying in Japan he was arrested for the independence movement, and he died in Fukuoka prison in February 1945.
+광복을 여섯 달 앞둔 날이었다.|Enam bulan sebelum kemerdekaan.|It was six months before liberation.
+친구가 마루 밑에 숨겨 둔 원고 덕분에 그의 시는 세상에 나올 수 있었다.|Berkat naskah yang disembunyikan temannya di bawah lantai rumah, puisinya bisa sampai ke dunia.|Thanks to a manuscript a friend had hidden under the floor, his poems came into the world.
+부끄러움을 모르는 시대일수록 그의 시는 더 또렷하게 들린다.|Semakin suatu zaman tak tahu malu, semakin jelas puisinya terdengar.|The more shameless the age, the more clearly his poems are heard.
+자신을 돌아볼 줄 아는 마음은 약함이 아니라 끝까지 사람으로 남으려는 힘이다.|Hati yang mampu bercermin bukan kelemahan, melainkan kekuatan untuk tetap menjadi manusia sampai akhir.|A heart able to examine itself is not weakness but the strength to remain human to the end.
+?그의 시가 남을 수 있었던 까닭은?|친구가 원고를 숨겨 두어서|감옥에서 출판해서|일본에서 유명해서|가족이 외워서|5
+?글쓴이는 ‘부끄러움’을 어떻게 보는가?|사람으로 남으려는 힘|버려야 할 약함|시인만의 버릇|패배의 표시|7
+!Puisi lain yang wajib dikenal: **진달래꽃** (김소월), **님의 침묵** (한용운), **향수** (정지용). Kumpulan **하늘과 바람과 별과 시** (윤동주) terbit anumerta pada 1948. || Other poems to know: **진달래꽃** (김소월), **님의 침묵** (한용운), **향수** (정지용). 윤동주's collection **하늘과 바람과 별과 시** came out after his death, in 1948.
+@6-8|옛글에서 길을 찾다|Mencari jalan dalam tulisan kuno|Finding the way in old writings
+> Memahami gaya bahasa klasik ~ Understand the classical style
+~ 철학·윤리|교육|역사|학문@|문학|태도
+#V/A-거늘 · V/A-(으)ㄹ진대|Padahal; kalau memang|When (surely); if indeed
+= Gaya klasik: **-거늘** = padahal seharusnya; **-(으)ㄹ진대** = kalau demikian halnya. || Classical style: **-거늘** = whereas it is so; **-(으)ㄹ진대** = if that is so.
+새도 은혜를 [알거늘] 사람이 어찌 모르겠는가.|Burung pun tahu balas budi, masa manusia tidak?|Even birds know gratitude; how then can people not?
+[그럴진대] 무엇을 더 망설이겠는가.|Kalau memang begitu, apa lagi yang diragukan?|If that is so, why hesitate further?
+#V/A-(으)되|Tetapi (dengan syarat)|But, provided that
+= Mengizinkan sambil memberi batas. || Allows, while setting a limit.
+[말하되] 짧게 하라.|Bicaralah, tetapi singkat.|Speak, but be brief.
+도와[주되] 간섭하지는 마라.|Bantulah, tetapi jangan ikut campur.|Help, but do not interfere.
+%고전 수업|Kelas klasik|The classics class
+교수: ‘온고지신’은 옛것을 익혀 새것을 안다는 뜻입니다. 이 말을 요즘 예로 설명해 볼까요?|“Ongojisin” berarti mempelajari yang lama untuk memahami yang baru. Siapa bisa memberi contoh masa kini?|“Ongojisin” means knowing the new by mastering the old. Can someone give a modern example?
+리나: 전통 문양을 휴대폰 화면에 응용한 디자인이 생각나요.|Saya teringat desain yang menerapkan motif tradisional di layar ponsel.|I think of designs that use traditional patterns on phone screens.
+교수: 좋습니다. 그대로 베끼는 것과는 무엇이 다를까요?|Bagus. Apa bedanya dengan sekadar meniru?|Good. How does that differ from mere copying?
+리나: 옛것에서 배우되 거기에 머무르지 않는다는 점이요.|Belajar dari yang lama, tetapi tidak berhenti di situ.|One learns from the old but doesn't stop there.
+교수: 정확합니다. 공자는 묻기를 부끄러워하지 말라고도 했습니다. 배움에 나이가 없거늘 하물며 질문에 부끄러움이 있겠습니까.|Tepat. Konfusius juga berkata jangan malu bertanya. Belajar tak mengenal umur, apalagi bertanya, mengapa harus malu?|Exactly. Confucius also said not to be ashamed of asking. Learning has no age; how much less should a question bring shame.
+리나: 그럼 하나만 더 여쭤봐도 될까요?|Kalau begitu, boleh saya bertanya satu lagi?|Then may I ask just one more?
+?‘온고지신’의 뜻은 무엇이에요?|옛것을 익혀 새것을 안다.|나이가 들면 지혜로워진다.|질문은 짧게 한다.|새것이 옛것보다 낫다.|1
+&책만 읽은 바보|Si bodoh yang hanya membaca|The fool who only read books
+조선 후기의 학자 이덕무는 스스로를 ‘책만 보는 바보’라고 불렀다.|Yi Deok-mu, cendekiawan akhir Joseon, menyebut dirinya “si bodoh yang hanya membaca buku”.|Yi Deok-mu, a scholar of late Joseon, called himself “the fool who only looks at books”.
+첩의 자손이라는 신분 때문에 재주가 뛰어나도 벼슬길이 막혀 있었다.|Karena keturunan selir, jalan menjadi pejabat tertutup baginya sepandai apa pun ia.|As the descendant of a concubine, he was barred from office however gifted.
+겨울밤 추위를 견디다 못해 책을 이불 위에 비늘처럼 늘어놓고 잤다는 이야기가 전해진다.|Konon pada malam musim dingin, tak tahan dingin, ia menjejerkan buku di atas selimut seperti sisik lalu tidur.|The story goes that on winter nights, unable to bear the cold, he laid books over his quilt like scales and slept.
+굶주린 끝에 아끼던 맹자를 팔아 밥을 지어 먹고는 “맹자가 밥을 지어 주었다”고 농담했다.|Ketika kelaparan ia menjual kitab Mengzi kesayangannya untuk membeli beras, lalu bergurau, “Mengzi menanakkan nasi untukku.”|Starving, he sold his treasured Mencius to buy rice, and joked, “Mencius has cooked me dinner.”
+마흔이 가까워서야 정조의 부름을 받아 왕실 도서관에서 일하게 되었다.|Baru menjelang usia empat puluh ia dipanggil Raja Jeongjo untuk bekerja di perpustakaan kerajaan.|Only when he was nearly forty did King Jeongjo summon him to work in the royal library.
+세상이 알아주지 않아도 원망하지 않되 배움을 멈추지도 않았던 것이다.|Ia tidak menyesali dunia yang tak mengakuinya, tetapi juga tidak berhenti belajar.|Though the world did not know his worth he bore no grudge, but neither did he stop learning.
+쓸모로만 배움의 값을 따질진대 그의 젊은 날은 헛된 것이었으리라.|Kalau nilai belajar hanya diukur dari gunanya, masa mudanya tentu sia-sia.|If learning is to be valued only by its use, his youth was surely wasted.
+?이덕무가 오랫동안 벼슬을 하지 못한 이유는?|신분 때문에|재주가 없어서|책을 싫어해서|나이가 어려서|2
+?이 글에서 글쓴이가 전하려는 것은?|배움은 쓸모만으로 따질 수 없다.|책은 이불로 쓸 수 있다.|농담을 잘해야 한다.|벼슬이 가장 중요하다.|7
+!Idiom Sino-Korea yang sering keluar di TOPIK II: **온고지신, 역지사지** (menempatkan diri di posisi orang lain), **과유불급** (berlebihan sama buruknya dengan kekurangan), **새옹지마** (untung-malang silih berganti), **우공이산** (tekun memindahkan gunung). || Sino-Korean idioms that turn up in TOPIK II: **온고지신, 역지사지** (put yourself in another's place), **과유불급** (too much is as bad as too little), **새옹지마** (fortune turns), **우공이산** (persistence moves mountains).
+@6-9|편지로 싸운 두 학자|Dua sarjana yang berdebat lewat surat|Two scholars who argued by letter
+> Mengikuti debat pemikiran ~ Follow an intellectual debate
+~ 철학·윤리|학문|인간관계|교육|태도|인지 행위
+#V-(으)ㅁ직하다|Patut, layak, cukup|Be worth, likely enough
+= Bernilai atau mungkin. || Valuable or plausible.
+한 번쯤 [읽음직한] 책이다.|Buku yang patut dibaca sekali.|It is a book worth reading once.
+어디엔가 [있음직한] 이야기다.|Kisah yang rasanya bisa terjadi di suatu tempat.|It is the kind of story that might well be true.
+#N인즉(슨) · V/A-(으)ㄴ즉|Bila ditilik, sebab|As for (the fact); since
+= Sangat formal atau bergaya kuno. || Very formal or old-fashioned.
+말[인즉] 옳지만 실천이 어렵다.|Ucapannya benar, tetapi sulit dijalankan.|What he says is right, but hard to practise.
+이미 [늦은즉] 서두를 까닭이 없다.|Karena sudah terlambat, tak ada alasan bergegas.|As it is already late, there is no cause to hurry.
+%악성 댓글|Komentar jahat|Malicious comments
+지훈: 제 블로그 글에 누가 욕을 잔뜩 써 놨어요. 의견이 다르면 다르다고 하면 될 것을.|Ada yang menulis caci maki di blog saya. Kalau beda pendapat, bilang saja beda.|Someone has filled my blog with insults. If they disagree, they could simply say so.
+서연: 속상하겠어요. 답글은 달았어요?|Pasti kesal. Sudah dibalas?|That must hurt. Did you reply?
+지훈: 똑같이 갚아 주려다가 그만뒀어요. 그 사람 말인즉 제 근거가 약하다는 건데, 그건 맞거든요.|Tadinya mau membalas setimpal, tapi tidak jadi. Intinya ia bilang alasan saya lemah, dan itu benar.|I was going to pay him back in kind, but I stopped. What he means is that my argument is weak, and that's true.
+서연: 와, 저 같으면 화부터 냈을 거예요.|Wah, kalau saya pasti marah dulu.|Wow, I'd have lost my temper first.
+지훈: 욕은 버리고 지적만 받으면 되죠. 고친 글을 올렸더니 그 사람이 사과하더라고요.|Buang makiannya, ambil kritiknya. Setelah saya unggah tulisan yang diperbaiki, orang itu minta maaf.|Throw out the insults and keep the criticism. When I posted a corrected version, he apologised.
+서연: 배움직한 태도네요.|Sikap yang patut ditiru.|That's an attitude worth learning from.
+?지훈 씨가 답글을 달지 않은 이유는?|지적이 맞다고 생각해서|글을 지우고 싶어서|욕을 못 봐서|시간이 없어서|3
+&스물여섯 살의 나이 차|Selisih umur dua puluh enam tahun|Twenty-six years apart
+1558년, 갓 과거에 합격한 젊은 학자 기대승이 당대 최고의 학자 이황을 찾아갔다.|Tahun 1558, Gi Dae-seung, sarjana muda yang baru lulus ujian negara, menemui Yi Hwang, sarjana terbesar zamannya.|In 1558 Gi Dae-seung, a young scholar who had just passed the state examination, called on Yi Hwang, the greatest scholar of the day.
+스승과 제자뻘이었건만 기대승은 이황의 이론에 정면으로 의문을 제기했다.|Meski ibarat guru dan murid, Gi Dae-seung terang-terangan mempertanyakan teori Yi Hwang.|Though they were as master and pupil, Gi Dae-seung openly questioned Yi Hwang's theory.
+사람의 착한 마음과 감정은 어디에서 오는가 하는 문제였다.|Persoalannya: dari mana datangnya hati yang baik dan perasaan manusia?|The question was where human goodness and human feelings come from.
+이황은 화를 내기는커녕 자신의 설명이 온당하지 못했다고 인정하는 편지를 보냈다.|Jangankan marah, Yi Hwang mengirim surat yang mengakui penjelasannya kurang tepat.|Far from being angry, Yi Hwang sent a letter admitting that his explanation had been faulty.
+이렇게 시작된 논쟁은 여덟 해 동안 편지로 이어졌다.|Debat yang bermula demikian berlanjut lewat surat selama delapan tahun.|The debate thus begun went on by letter for eight years.
+두 사람은 끝내 같은 결론에 이르지 않았으나, 서로의 글을 읽고 생각을 고쳐 나갔다.|Keduanya tidak pernah sampai pada kesimpulan yang sama, tetapi terus memperbaiki pikiran setelah membaca tulisan lawan.|They never reached the same conclusion, but each revised his thinking on reading the other.
+이기려는 논쟁이 아니라 배우려는 논쟁이었던즉, 오늘의 토론장에서도 본받음직하다.|Karena itu debat untuk belajar, bukan untuk menang, ia patut diteladani di arena diskusi masa kini.|Since it was a debate to learn and not to win, it deserves to be imitated in our own discussions.
+?기대승의 질문에 이황은 어떻게 했는가?|설명이 부족했음을 인정했다.|화를 내며 거절했다.|답장을 하지 않았다.|제자로 삼지 않았다.|4
+?두 사람의 논쟁에서 배울 점은?|배우기 위해 토론하는 태도|상대를 이기는 기술|편지를 빨리 쓰는 법|나이를 따지는 예절|7
+!**이황** (nama pena 퇴계) ada di uang 1.000 won. Akademi Konfusianisme (**서원**) seperti 도산서원, sembilan di antaranya, menjadi Warisan Dunia UNESCO pada 2019. || **이황** (pen name 퇴계) is on the 1,000-won note. Nine Confucian academies (**서원**), 도산서원 among them, became a UNESCO World Heritage site in 2019.
+@6-10|글자에 담긴 과학|Ilmu di balik huruf|The science inside the script
+> Menjelaskan sistem dengan istilah ilmiah ~ Explain a system in scholarly terms
+~ 언어|언어@|학문 용어|신체 부위|모양|역사
+#V-건대|Kalau (saya) …; sejauh|As I …; from what
+= Dengan 생각하다, 짐작하다, 바라다, 듣다. || With 생각하다, 짐작하다, 바라다, 듣다.
+내가 [생각하건대] 이 길이 옳다.|Menurut hemat saya, jalan inilah yang benar.|As I see it, this is the right way.
+[바라건대] 부디 건강하십시오.|Harapan saya, semoga Anda sehat selalu.|It is my wish that you keep well.
+#N에 버금가다|Hampir menyamai, nomor dua setelah|Be second only to
+= Nyaris setara. || Almost equal to.
+수도[에 버금가는] 도시이다.|Kota ini hampir menyamai ibu kota.|It is a city second only to the capital.
+전문가[에 버금가는] 실력을 갖추었다.|Kemampuannya hampir setara ahli.|His skill is next to that of an expert.
+%자음의 비밀|Rahasia konsonan|The secret of the consonants
+흐엉: 선생님, ㄱ과 ㅋ이 비슷하게 생긴 건 우연이에요?|Pak/Bu Guru, apakah kebetulan huruf g dan kh dalam Hangeul mirip?|Teacher, is it a coincidence that the letters for g and kh look alike?
+선생님: 아닙니다. 소리가 더 거세지면 획을 하나 더하게 만든 거예요. ㄷ에 획을 더하면 ㅌ이 되지요.|Bukan. Kalau bunyinya makin kuat, ditambah satu goresan. Huruf d ditambah goresan jadi th.|No. When the sound gets stronger, a stroke is added. Add a stroke to d and you get th.
+흐엉: 그럼 처음 모양은 어디에서 나왔어요?|Lalu bentuk awalnya dari mana?|Then where did the basic shapes come from?
+선생님: 소리를 낼 때 혀와 입술과 목의 모양을 본떴습니다. ㄴ을 발음하면서 혀끝을 느껴 보세요.|Dari bentuk lidah, bibir, dan tenggorokan saat berbunyi. Ucapkan n dan rasakan ujung lidahnya.|They copy the shape of the tongue, lips and throat as they make the sound. Say n and feel the tip of your tongue.
+흐엉: 정말 혀가 위로 올라가면서 구부러지네요! 글자가 입속 그림이었군요.|Benar, lidahnya naik dan melengkung! Jadi huruf itu gambar di dalam mulut.|My tongue really does curl up! So the letters were pictures of the inside of the mouth.
+선생님: 짐작하건대 당시 사람들도 여러분처럼 놀랐을 겁니다.|Dugaan saya, orang zaman itu pun sama terkejutnya dengan kalian.|I imagine people then were just as amazed as you.
+?자음에 획을 더하는 경우는?|소리가 더 거세질 때|소리가 약해질 때|모음과 만날 때|글자를 작게 쓸 때|2
+&하늘과 땅과 사람|Langit, bumi, manusia|Heaven, earth and man
+훈민정음의 모음은 세 개의 기본 글자에서 출발한다.|Vokal Hunminjeongeum bertolak dari tiga huruf dasar.|The vowels of Hunminjeongeum begin from three basic letters.
+둥근 점은 하늘을, 평평한 선은 땅을, 곧게 선 선은 사람을 본뜬 것이다.|Titik bulat meniru langit, garis datar meniru bumi, dan garis tegak meniru manusia.|The round dot stands for heaven, the flat line for the earth, the upright line for man.
+이 셋을 이리저리 결합하면 밝은 소리와 어두운 소리가 짝을 이루며 생겨난다.|Dengan menggabungkan ketiganya, lahirlah bunyi terang dan bunyi gelap yang berpasangan.|Combine the three in various ways and bright and dark sounds arise in pairs.
+현대의 언어학자들은 자음이 소리의 특징까지 획으로 나타낸다는 점에 주목하여 이를 ‘자질 문자’라고 분류하기도 한다.|Para ahli bahasa modern memperhatikan bahwa konsonannya menggambarkan bahkan ciri bunyi lewat goresan, dan ada yang menggolongkannya sebagai “aksara fitur”.|Modern linguists, noting that the consonants show even features of sound by strokes, sometimes class it as a “featural script”.
+글자를 만든 원리를 설명한 해례본은 오랫동안 사라졌다가 1940년에야 발견되었다.|Buku penjelasan prinsip pembuatannya, Haerye, lama hilang dan baru ditemukan pada 1940.|The Haerye, the book explaining these principles, was long lost and came to light only in 1940.
+수집가 전형필은 당시 집 열 채 값에 버금가는 돈을 치르고 이 책을 지켜 냈다고 전해진다.|Konon kolektor Jeon Hyeong-pil membayar uang yang hampir setara harga sepuluh rumah untuk menyelamatkannya.|The collector Jeon Hyeong-pil is said to have paid a sum close to the price of ten houses to save it.
+생각하건대 그가 산 것은 책이 아니라 한 언어의 출생증명서였다.|Kalau direnungkan, yang ia beli bukan buku, melainkan akta kelahiran sebuah bahasa tulis.|When one thinks of it, what he bought was not a book but the birth certificate of a script.
+?곧게 선 선은 무엇을 본뜬 것인가?|사람|하늘|땅|바다|2
+?해례본의 가치는 무엇인가?|글자를 만든 원리를 설명한다.|집값을 기록했다.|언어학자가 썼다.|1940년에 만들어졌다.|5
+!Vokal titik langit (**아래아, ㆍ**) resmi dihapus dari ejaan pada 1933, tetapi masih terlihat di merek seperti 한글과컴퓨터 (**아래ᄒᆞᆫ글**) dan dalam bahasa Jeju. Papan ketik ponsel **천지인** memakai tiga unsur ㅣ, ㆍ, ㅡ. || The heaven dot (**아래아, ㆍ**) was dropped from the spelling in 1933 but survives in brand names such as **아래ᄒᆞᆫ글** and in the Jeju language. The phone keyboard **천지인** uses the three elements ㅣ, ㆍ, ㅡ.
+@6-11|옮길 수 없는 말|Kata yang tak terterjemahkan|Words that will not translate
+> Membahas penerjemahan dan nuansa ~ Discuss translation and nuance
+~ 언어|언어@|문학|문화 차이|감정|직업@|말@
+#V-(으)ㄹ 것까지(는) 없다|Tidak perlu sampai|There's no need to go so far as
+= Tindakan itu berlebihan. || The action would be excessive.
+그렇게 [화낼 것까지는 없잖아요].|Tidak perlu sampai marah begitu, kan.|There's no need to get so angry.
+일부러 [찾아올 것까지는 없습니다].|Tidak perlu sampai datang khusus.|You need not go to the trouble of coming.
+#V/A-느니 (V/A-느니) (하다)|Katanya ini, katanya itu|Saying this and that
+= Berbagai pendapat yang ribut. || Assorted, noisy opinions.
+짜[다느니] 맵[다느니] 말이 많다.|Banyak omong: katanya asin, katanya pedas.|They keep complaining it's too salty, too hot.
+[가느니 마느니] 하며 다투었다.|Mereka bertengkar soal pergi atau tidak.|They quarrelled over whether to go or not.
+%‘정’을 번역하라면|Kalau harus menerjemahkan “jeong”|If you had to translate “jeong”
+유미: 이 문장에서 막혔어요. “그놈의 정 때문에 못 헤어진다.” ‘정’을 뭐라고 옮겨야 할까요?|Saya mentok di kalimat ini: “Tidak bisa berpisah gara-gara jeong sialan itu.” Kata “jeong” diterjemahkan apa, ya?|I'm stuck on this sentence: “I can't leave him because of that wretched jeong.” How would you translate “jeong”?
+리나: 인도네시아어로 ‘사랑’이라고 하면 안 돼요?|Dalam bahasa Indonesia tidak bisa “cinta”?|Couldn't you say “love”?
+유미: 사랑이 식어도 정은 남는다고들 하잖아요. 사랑보다 오래되고 끈끈한 거예요.|Orang bilang cinta mendingin pun jeong tetap tinggal. Lebih tua dan lebih lekat daripada cinta.|People say that jeong stays when love has cooled. It's older and stickier than love.
+리나: 동료들은 뭐래요?|Teman-teman bilang apa?|What do your colleagues say?
+유미: 애정이라느니 미련이라느니 의견이 다 달라요. 주석을 달까도 생각했고요.|Ada yang bilang kasih sayang, ada yang bilang berat hati, semua beda. Saya sempat berpikir memberi catatan kaki.|Some say affection, some say attachment; they all differ. I've even thought of adding a note.
+리나: 주석까지 달 것까지는 없을 것 같아요. 앞뒤 이야기로 느끼게 하면 되지 않을까요?|Rasanya tidak perlu sampai catatan kaki. Biarkan pembaca merasakannya dari cerita.|I don't think you need go as far as a note. Can't you let the reader feel it from the story?
+유미: 맞아요. 한 단어로 옮기려고 욕심을 냈나 봐요.|Benar. Mungkin saya terlalu bernafsu mencari satu kata.|You're right. Perhaps I was greedy, wanting one word for it.
+?리나 씨의 제안은 무엇이에요?|이야기의 흐름으로 느끼게 하기|주석을 달기|‘사랑’으로 옮기기|문장을 빼기|6
+&번역은 배신인가|Apakah menerjemahkan itu berkhianat?|Is translation betrayal?
+이탈리아에는 ‘번역자는 반역자’라는 오래된 말장난이 있다.|Di Italia ada permainan kata lama: “penerjemah adalah pengkhianat”.|Italian has an old play on words: “translator, traitor”.
+원문의 맛을 그대로 옮길 수 없다는 한탄이 담긴 말이다.|Di dalamnya ada keluhan bahwa rasa naskah asli tak bisa dipindahkan utuh.|It holds a lament that the flavour of the original cannot be carried over intact.
+한강의 소설 ‘채식주의자’가 2016년 영국에서 큰 상을 받았을 때에도 번역을 둘러싼 논쟁이 벌어졌다.|Saat novel Han Kang “Vegetarian” meraih penghargaan besar di Inggris pada 2016 pun terjadi perdebatan soal terjemahannya.|When Han Kang's novel “The Vegetarian” won a major prize in Britain in 2016, there was a debate over the translation too.
+오역이 있다느니 원작보다 화려하다느니 하는 지적이 쏟아졌다.|Kritik bermunculan: ada salah terjemah, lebih mewah daripada aslinya.|Critics poured in, saying there were mistranslations, or that it was more ornate than the original.
+다른 한편에서는 그 번역이 없었더라면 세계의 독자가 이 작품을 만나지 못했으리라고 반박했다.|Pihak lain membantah: tanpa terjemahan itu pembaca dunia tidak akan mengenal karya ini.|Others replied that without it the world's readers would never have met the work.
+작가 자신은 번역을 두고 원작과 톤이 통한다며 신뢰를 나타냈다.|Pengarangnya sendiri menyatakan percaya karena nadanya selaras dengan karya asli.|The author herself expressed trust in it, saying it shared the tone of the original.
+완벽하게 옮길 수 없다는 사실이 옮기기를 그만둘 이유가 되지는 않는다.|Kenyataan bahwa tak ada terjemahan sempurna bukan alasan untuk berhenti menerjemahkan.|That nothing can be translated perfectly is no reason to stop translating.
+?‘번역자는 반역자’라는 말에 담긴 뜻은?|원문을 그대로 옮기기 어렵다.|번역자는 거짓말을 한다.|번역은 불법이다.|원작이 재미없다.|2
+?글쓴이의 태도로 알맞은 것은?|한계가 있어도 번역은 필요하다.|번역을 그만두어야 한다.|오역은 용서할 수 없다.|원작만 읽어야 한다.|7
+!Kata yang sering dianggap sulit diterjemahkan: **정** (ikatan batin), **한** (duka terpendam), **눈치** (kepekaan), **답답하다** (sesak hati), **서운하다** (kecewa halus), **애교** (manja menggemaskan). || Words often called untranslatable: **정** (deep attachment), **한** (pent-up sorrow), **눈치** (reading the room), **답답하다** (stifled, frustrated), **서운하다** (gently hurt), **애교** (winsome cuteness).
+@6-12|뇌의 풍경|Lanskap otak|The landscape of the brain
+> Meringkas penelitian ~ Summarise research
+~ 보건과 의료|신체 내부|심리|학문 용어|인지 행위|감각
+#V-다시피 하다|Boleh dibilang, nyaris|Practically, as good as
+= Hampir seperti benar-benar melakukannya. || Almost as if one really did it.
+도서관에서 [살다시피 한다].|Boleh dibilang ia tinggal di perpustakaan.|She practically lives in the library.
+며칠을 [굶다시피 했다].|Beberapa hari aku nyaris tidak makan.|I went practically without food for days.
+#V-(으)ㄹ라치면|Setiap kali hendak … (biasanya)|Whenever one is about to
+= Pengalaman berulang: begitu mau melakukan, terjadi sesuatu. || Repeated experience: whenever you try, something happens.
+[외출할라치면] 비가 온다.|Setiap mau keluar, hujan turun.|Whenever I'm about to go out it rains.
+낮잠이라도 [잘라치면] 전화가 울렸다.|Setiap hendak tidur siang, telepon berdering.|Whenever I tried to nap, the phone would ring.
+%잠 못 드는 밤|Malam tanpa tidur|A sleepless night
+민수: 요즘 밤을 새우다시피 해요. 누워서 잠이 들라치면 휴대폰에 손이 가요.|Akhir-akhir ini saya nyaris begadang tiap malam. Setiap hampir tertidur, tangan meraih ponsel.|I'm practically up all night these days. Just as I'm about to drop off, my hand goes to my phone.
+서연: 휴대폰 화면의 빛이 잠을 부르는 호르몬을 줄인대요.|Katanya cahaya layar ponsel mengurangi hormon pemanggil tidur.|They say the light from the screen lowers the hormone that brings sleep.
+민수: 알아요. 짧은 영상 하나만 보려다가 두 시간이 훌쩍 지나가요.|Saya tahu. Niatnya nonton satu video pendek, tahu-tahu dua jam lewat.|I know. I mean to watch one short video and two hours fly by.
+서연: 의지의 문제가 아니라 그렇게 설계된 거예요. 다음 영상이 무엇일지 모르니까 뇌가 계속 기대하거든요.|Itu bukan soal kemauan, memang dirancang begitu. Karena tidak tahu video berikutnya apa, otak terus berharap.|It isn't a matter of will; it's designed that way. You never know what's next, so the brain keeps hoping.
+민수: 그럼 어떻게 끊죠?|Lalu bagaimana menghentikannya?|So how do I stop?
+서연: 저는 침실 밖에 충전기를 뒀어요. 자명종도 따로 샀고요.|Saya menaruh pengisi daya di luar kamar. Beli jam weker juga.|I keep the charger outside the bedroom. And I bought an alarm clock.
+민수: 의지보다 거리가 답이군요.|Jadi jawabannya jarak, bukan kemauan.|So the answer is distance, not will power.
+?서연 씨가 쓰는 방법은?|침실 밖에서 충전하기|영상을 하나만 보기|밤을 새우기|휴대폰을 팔기|6
+&택시 기사의 뇌|Otak sopir taksi|The taxi driver's brain
+런던의 택시 기사가 되려면 이만 오천 개가 넘는 거리의 이름과 위치를 외워야 한다.|Untuk menjadi sopir taksi London, orang harus menghafal nama dan letak lebih dari dua puluh lima ribu jalan.|To become a London taxi driver one must memorise the names and places of over twenty-five thousand streets.
+보통 삼사 년을 이 공부에 매달리다시피 해야 겨우 시험을 통과한다.|Biasanya orang harus nyaris sepenuhnya menekuni ini tiga sampai empat tahun baru lulus.|It usually takes three or four years of almost total devotion to pass the test.
+연구자들이 이들의 뇌를 촬영해 보니 공간 기억을 맡는 해마의 뒷부분이 일반인보다 컸다.|Saat otak mereka dipindai, bagian belakang hipokampus yang mengurus ingatan ruang lebih besar daripada orang biasa.|When researchers scanned their brains, the back part of the hippocampus, which handles spatial memory, was larger than in other people.
+운전 경력이 길수록 그 차이는 더 뚜렷했다.|Semakin lama pengalaman menyetir, semakin nyata bedanya.|The longer they had driven, the clearer the difference.
+어른의 뇌는 굳어서 변하지 않는다는 오랜 믿음이 흔들리는 순간이었다.|Saat itulah keyakinan lama bahwa otak orang dewasa kaku dan tak berubah mulai goyah.|It was a moment that shook the old belief that the adult brain is fixed.
+다만 얻는 것이 있으면 잃는 것도 있어서, 새로운 도형을 기억하는 능력은 오히려 떨어졌다고 한다.|Hanya saja ada yang didapat ada yang hilang: kemampuan mengingat bentuk baru konon justru menurun.|Yet where there is gain there is loss: their ability to remember new shapes, it is said, was poorer.
+늦었다고 생각하며 책을 덮을라치면 이 기사들의 뇌를 떠올려 볼 일이다.|Setiap kali hendak menutup buku karena merasa sudah terlambat, ingatlah otak para sopir ini.|Whenever you are about to shut your book, thinking it is too late, remember these drivers' brains.
+?택시 기사들의 뇌에서 큰 부분은 무엇을 담당하는가?|공간 기억|언어|감정|시각|3
+?이 글이 전하려는 것은?|어른의 뇌도 배우면 변한다.|운전은 뇌에 해롭다.|기억력은 타고난다.|도형을 많이 외워야 한다.|7
+!Kesulitan bahasa Korea menurut Institut Dinas Luar Negeri AS: kategori tersulit untuk penutur Inggris, sekitar 2.200 jam kelas. Untuk penutur Indonesia pun urutan kata SOV dan tingkat kesopanan perlu waktu, jadi pelan-pelan saja. || The US Foreign Service Institute places Korean in its hardest group for English speakers, at about 2,200 class hours. So take your time: slow progress is normal.
+@6-13|우주를 향하여|Menuju antariksa|Towards space
+> Menyatakan keyakinan dan alasan formal ~ Express certainty and formal reasons
+~ 과학과 기술|천체|자연|교통 수단|학문 용어|수@
+#V/A-(으)ㅁ에 틀림없다 · -(으)ㄴ/는 것이 틀림없다|Pasti, tak salah lagi|There is no doubt that
+= Kesimpulan yang sangat yakin. || A very confident conclusion.
+그는 거짓말을 [했음에 틀림없다].|Ia pasti berbohong.|There is no doubt he lied.
+무슨 일이 [생긴 것이 틀림없어요].|Pasti terjadi sesuatu.|Something must have happened.
+#V/A-(으)ㄴ/는지라|Karena keadaannya|Seeing that, as
+= Alasan bergaya kuno atau sastra. || A reason in an old-fashioned or literary style.
+길이 [먼지라] 서둘러 떠났다.|Karena perjalanan jauh, kami segera berangkat.|As the way was long, we set out in haste.
+워낙 [급한지라] 인사도 못 드렸습니다.|Karena sangat mendesak, saya tak sempat memberi salam.|It was so urgent that I couldn't even greet you.
+%발사 중계|Siaran peluncuran|Watching the launch
+마이클: 십, 구, 팔… 와, 올라간다! 제가 다 떨리네요.|Sepuluh, sembilan, delapan… wah, naik! Saya ikut gemetar.|Ten, nine, eight… it's going up! Even I'm trembling.
+지훈: 첫 번째 발사는 마지막 단계에서 실패했던지라 다들 숨을 죽이고 보고 있어요.|Karena peluncuran pertama gagal di tahap terakhir, semua menonton sambil menahan napas.|The first launch failed at the last stage, so everyone's watching with bated breath.
+마이클: 연구원들은 지금 심정이 어떨까요?|Bagaimana perasaan para peneliti sekarang?|How must the engineers be feeling?
+지훈: 십 년 넘게 이날만 기다렸으니 속이 타들어 갔을 게 틀림없어요.|Lebih dari sepuluh tahun mereka menanti hari ini, pasti hatinya tegang sekali.|They've waited over ten years for this day. They must be in agony.
+마이클: “목표 궤도에 도달했습니다!” 성공이에요!|“Sudah mencapai orbit sasaran!” Berhasil!|“Target orbit reached!” They've done it!
+지훈: 저기 보세요. 연구원들이 서로 부둥켜안고 울고 있어요.|Lihat itu. Para peneliti berpelukan sambil menangis.|Look at them. The engineers are hugging one another in tears.
+?사람들이 숨을 죽이고 본 이유는?|첫 발사가 실패했기 때문에|소리가 컸기 때문에|날씨가 나빴기 때문에|처음 발사하기 때문에|2
+&창백한 푸른 점|Titik biru pucat|The pale blue dot
+2022년 6월, 한국은 스스로 만든 로켓 누리호로 위성을 궤도에 올렸다.|Juni 2022 Korea menempatkan satelit di orbit dengan roket buatan sendiri, Nuri.|In June 2022 Korea put a satellite into orbit with Nuri, a rocket of its own making.
+일 톤이 넘는 위성을 자기 힘으로 쏘아 올릴 수 있는 일곱 번째 나라가 된 것이다.|Korea menjadi negara ketujuh yang mampu meluncurkan satelit lebih dari satu ton dengan kekuatan sendiri.|It became the seventh country able to launch a satellite of over one ton by its own means.
+굶는 사람이 있는데 왜 그 많은 돈을 하늘에 뿌리느냐는 물음은 늘 되풀이된다.|Pertanyaan “mengapa uang sebanyak itu dihamburkan ke langit saat masih ada yang lapar” selalu berulang.|The question is always raised why so much money is scattered in the sky while people go hungry.
+그러나 날씨를 예보하고 길을 안내하고 산불을 찾아내는 일이 모두 위성의 몫이다.|Namun meramal cuaca, menunjukkan jalan, menemukan kebakaran hutan, semuanya tugas satelit.|But forecasting the weather, guiding us on the road and spotting forest fires are all the work of satellites.
+1990년 탐사선 보이저 1호는 육십억 킬로미터 밖에서 지구의 사진을 찍어 보냈다.|Tahun 1990 wahana Voyager 1 mengirim foto bumi dari jarak enam miliar kilometer.|In 1990 the probe Voyager 1 sent back a photograph of the earth from six billion kilometres away.
+사진 속 지구는 햇빛 속에 떠 있는 먼지 한 점에 지나지 않았다.|Dalam foto itu bumi tak lebih dari setitik debu yang melayang di sinar matahari.|In it the earth was no more than a speck of dust floating in a sunbeam.
+그 작은 점 위에서 서로 미워하며 살기에는 우리의 시간이 너무 짧은 것이 틀림없다.|Tak salah lagi, waktu kita terlalu singkat untuk hidup saling membenci di atas titik kecil itu.|There is no doubt that our time is too short to spend it hating one another on that small dot.
+?누리호 발사의 의미는?|스스로 위성을 올릴 능력을 갖추었다.|처음으로 사람을 보냈다.|외국 로켓을 빌렸다.|달에 도착했다.|2
+?마지막 문장에서 글쓴이가 말하려는 것은?|서로 미워하지 말고 살자.|우주로 이사하자.|사진을 많이 찍자.|로켓을 더 만들자.|7
+!Badan antariksa Korea **우주항공청** (KASA) berdiri Mei 2024 di Sacheon. Nama 누리 adalah kata asli Korea untuk “dunia, semesta”; pengorbit bulannya bernama **다누리** (2022). || Korea's space agency **우주항공청** (KASA) opened in May 2024 in Sacheon. The name 누리 is a native Korean word for “world, universe”; its lunar orbiter is called **다누리** (2022).
+@6-14|유전자를 자르는 가위|Gunting gen|Scissors that cut genes
+> Berargumen tentang batas sains ~ Argue about the limits of science
+~ 보건과 의료|과학과 기술|철학·윤리|동식물|신체 내부|식물
+#N에 입각하여 · N에 의거하여|Berlandaskan · berdasarkan (aturan)|Based on · in accordance with
+= **입각** = prinsip atau fakta; **의거** = hukum atau peraturan. || **입각** = principles or facts; **의거** = law or rules.
+사실[에 입각하여] 보도해야 한다.|Pemberitaan harus berlandaskan fakta.|Reporting must be based on facts.
+법[에 의거하여] 처벌한다.|Dihukum berdasarkan undang-undang.|It is punished in accordance with the law.
+#V/A-다손 치더라도|Sekalipun andaikata|Even granting that
+= Pengandaian yang kuat lalu ditolak. || A strong concession, then an objection.
+[안전하다손 치더라도] 서두를 일은 아니다.|Andaikata aman pun, ini bukan hal yang perlu diburu-buru.|Even granting it is safe, it is not a thing to rush.
+네 말이 [옳다손 치더라도] 태도가 틀렸다.|Andaikata ucapanmu benar pun, sikapmu salah.|Even if you are right, your manner is wrong.
+%맞춤 아기|Bayi pesanan|Designer babies
+사회자: 유전자 가위로 태어날 아기의 병을 미리 고치는 일, 허용해야 할까요?|Bolehkah gunting gen dipakai untuk menyembuhkan penyakit bayi sebelum lahir?|Should we allow gene scissors to cure a baby's disease before birth?
+의사: 치료 방법이 없는 병으로 아이를 잃은 부모를 저는 수없이 보았습니다. 가능하다면 막아야 합니다.|Saya sudah berkali-kali melihat orang tua kehilangan anak karena penyakit yang tak ada obatnya. Kalau bisa, harus dicegah.|I have seen countless parents lose children to incurable diseases. If we can prevent it, we must.
+철학자: 병을 고치는 일이 옳다손 치더라도 어디까지가 병입니까? 작은 키도, 나쁜 시력도 고칩니까?|Andaikata menyembuhkan penyakit itu benar, sampai mana disebut penyakit? Tubuh pendek, mata minus, disembuhkan juga?|Granting that curing disease is right, where does disease end? Shall we cure shortness, or poor eyesight?
+의사: 생명을 위협하는 병에 한해 엄격한 기준에 의거하여 허용하면 됩니다.|Izinkan khusus untuk penyakit yang mengancam jiwa, berdasarkan standar ketat.|Allow it only for life-threatening disease, under strict standards.
+철학자: 한번 열린 문은 닫기 어렵습니다. 게다가 바뀐 유전자는 후손에게까지 이어집니다.|Pintu yang sudah terbuka sulit ditutup. Lagi pula gen yang diubah diwariskan sampai keturunan.|A door once opened is hard to shut. Besides, altered genes pass on to descendants.
+사회자: 태어나지 않은 사람에게는 동의를 구할 수 없다는 점도 생각해야겠군요.|Kita juga harus mengingat bahwa persetujuan tidak bisa diminta dari orang yang belum lahir.|We must also consider that the unborn cannot be asked for consent.
+?철학자가 걱정하는 것은?|병의 기준이 점점 넓어지는 것|의사가 부족한 것|치료비가 비싼 것|수술이 아픈 것|3
+&종자 금고|Brankas benih|The seed vault
+북극에 가까운 노르웨이의 섬, 얼어붙은 산속 깊은 곳에 씨앗을 보관하는 금고가 있다.|Di sebuah pulau Norwegia dekat Kutub Utara, jauh di dalam gunung beku, ada brankas penyimpan benih.|On a Norwegian island near the Arctic, deep in a frozen mountain, there is a vault that stores seeds.
+전쟁이나 재해로 작물이 사라질 때를 대비하여 세계 각국이 맡긴 씨앗이 백만 종류가 넘는다.|Lebih dari sejuta jenis benih dititipkan negara-negara dunia untuk berjaga-jaga bila tanaman musnah karena perang atau bencana.|Countries have deposited over a million kinds of seed there against the loss of crops through war or disaster.
+실제로 시리아 내전으로 연구소를 잃은 과학자들이 맡겨 둔 씨앗을 되찾아 다시 심은 일이 있었다.|Benar terjadi: ilmuwan yang kehilangan lembaganya akibat perang saudara Suriah mengambil kembali titipannya dan menanamnya lagi.|In fact, scientists who had lost their institute in the Syrian civil war took back their deposited seeds and planted them again.
+경상북도 봉화에도 산속 깊이 야생 식물의 씨앗을 지키는 시설이 있다.|Di Bonghwa, Gyeongsang Utara, juga ada fasilitas di dalam gunung yang menjaga benih tumbuhan liar.|In Bonghwa, North Gyeongsang Province, too there is a facility deep in the hills guarding the seeds of wild plants.
+새 품종을 만드는 기술이 아무리 발전했다손 치더라도 이미 사라진 생명을 되살리기는 어렵다.|Andaikata teknologi varietas baru sangat maju pun, makhluk yang sudah punah sulit dihidupkan kembali.|However far the making of new varieties may have advanced, it is hard to bring back life that is gone.
+쓰이지 않기를 바라면서 짓는 창고, 이것은 미래에 대한 가장 겸손한 투자이다.|Gudang yang dibangun dengan harapan tak pernah dipakai: inilah investasi paling rendah hati untuk masa depan.|A storehouse built in the hope that it will not be used is the humblest investment in the future.
+?종자 금고를 만든 목적은?|작물이 사라질 때를 대비하려고|새 품종을 팔려고|얼음을 연구하려고|관광객을 모으려고|2
+?‘겸손한 투자’라고 한 이유는?|쓰이지 않기를 바라며 준비하기 때문에|돈이 적게 들기 때문에|이익이 크기 때문에|아무도 모르기 때문에|6
+!Fasilitas di Bonghwa bernama **백두대간 글로벌 시드볼트**. Korea sangat bangga pada tanaman aslinya, misalnya **구상나무** (Abies koreana), leluhur banyak pohon Natal di Barat. || The Bonghwa facility is the **백두대간 글로벌 시드볼트**. Koreans are proud of native plants such as the **구상나무** (Abies koreana), ancestor of many Western Christmas trees.
+@6-15|국경을 넘는 물건들|Barang lintas batas|Goods across borders
+> Membaca analisis ekonomi dunia ~ Read analyses of the world economy
+~ 경제·경영|경제 행위|경제 산물|정치|지역|교통|경제 수단
+#N을/를 필두로|Dipimpin oleh, mulai dari|With … at the head
+= Yang terdepan dalam sebuah rangkaian. || The first or leading one in a series.
+반도체[를 필두로] 수출이 회복되었다.|Ekspor pulih, dipimpin semikonduktor.|Exports recovered, led by semiconductors.
+서울[을 필두로] 전국에서 행사가 열린다.|Acara digelar di seluruh negeri, dimulai dari Seoul.|Events are held nationwide, beginning with Seoul.
+#N에 즈음하여|Menjelang, pada kesempatan|On the occasion of
+= Bahasa pidato resmi. || The language of formal speeches.
+새해[에 즈음하여] 인사드립니다.|Menjelang tahun baru, kami menyampaikan salam.|On the occasion of the New Year we send our greetings.
+창립 기념일[에 즈음하여] 책을 펴냈다.|Pada kesempatan hari jadi, diterbitkan sebuah buku.|A book was published to mark the anniversary.
+%공급이 끊기면|Kalau pasokan terputus|When supplies are cut
+팀장: 부품 하나가 안 들어와서 공장 전체가 멈췄다고요?|Gara-gara satu suku cadang tidak datang, seluruh pabrik berhenti?|The whole factory has stopped for want of one part?
+수진: 네, 그 부품을 만드는 나라에서 수출을 제한했습니다. 재고는 사흘 치가 고작입니다.|Ya, negara pembuatnya membatasi ekspor. Persediaan paling-paling tiga hari.|Yes. The country that makes it has restricted exports. We have three days' stock at most.
+팀장: 다른 거래처는 알아봤어요?|Sudah cari pemasok lain?|Have you looked for other suppliers?
+수진: 베트남을 필두로 네 나라에 문의해 놓았습니다. 다만 값이 이 할쯤 비쌉니다.|Sudah menghubungi empat negara, mulai dari Vietnam. Hanya saja harganya sekitar dua puluh persen lebih mahal.|I've made enquiries in four countries, starting with Vietnam. But the price is some twenty per cent higher.
+팀장: 싼값만 보고 한 곳에만 의존한 게 잘못이었네요.|Kesalahannya kita bergantung pada satu tempat hanya karena murah.|It was a mistake to depend on one source just because it was cheap.
+수진: 이번 일을 계기로 거래처를 최소한 두 곳으로 나누는 게 좋겠습니다.|Dari kejadian ini, sebaiknya pemasok dibagi minimal dua.|After this, I think we should split our orders between at least two suppliers.
+?공장이 멈춘 이유는?|부품이 들어오지 않아서|직원이 부족해서|값이 올라서|재고가 너무 많아서|2
+&상자 하나가 바꾼 세계|Kotak yang mengubah dunia|The box that changed the world
+세계화를 이끈 발명품을 하나만 고르라면 컴퓨터보다 쇠 상자를 꼽는 학자들이 있다.|Kalau diminta memilih satu penemuan yang memimpin globalisasi, ada sarjana yang memilih kotak besi, bukan komputer.|Asked to choose the one invention that drove globalisation, some scholars name not the computer but a steel box.
+1956년 미국의 한 운송업자가 크기가 똑같은 상자에 짐을 담아 배에 실었다.|Tahun 1956 seorang pengusaha angkutan Amerika memuat barang ke kapal dalam kotak berukuran seragam.|In 1956 an American haulier loaded a ship with goods packed in boxes of the same size.
+그 전에는 짐꾼들이 자루와 통을 하나하나 어깨에 메고 날라야 했다.|Sebelumnya para kuli harus memanggul karung dan tong satu per satu.|Before that, dockers had to carry sacks and barrels one by one on their shoulders.
+컨테이너 덕분에 배에 짐을 싣는 비용은 수십 분의 일로 줄었다.|Berkat peti kemas, biaya memuat kapal turun menjadi sepersekian puluhnya.|Thanks to the container, the cost of loading a ship fell to a small fraction of what it had been.
+부산항을 필두로 한 한국의 항구들도 이 상자와 함께 성장했다.|Pelabuhan-pelabuhan Korea, dipimpin Busan, juga tumbuh bersama kotak ini.|Korea's ports, Busan first among them, grew up with this box.
+그러나 세계가 하나의 공장이 되자, 한 곳의 고장이 모두의 고장이 되었다.|Namun ketika dunia menjadi satu pabrik, kerusakan di satu tempat menjadi kerusakan bagi semua.|But once the world became a single factory, a breakdown in one place became a breakdown for all.
+우리가 누리는 싼값에는 연결의 위험이라는 보이지 않는 값이 붙어 있는 셈이다.|Harga murah yang kita nikmati ternyata disertai harga tak kasatmata: risiko keterhubungan.|To the low prices we enjoy, an unseen price is attached: the risk of being connected.
+?컨테이너가 가져온 변화는?|운송 비용이 크게 줄었다.|짐꾼이 늘었다.|배가 작아졌다.|상자가 비싸졌다.|4
+?글쓴이가 말하는 ‘보이지 않는 값’은?|연결로 인한 위험|상자의 무게|항구의 크기|컴퓨터의 가격|7
+!**부산항** adalah salah satu pelabuhan peti kemas tersibuk di dunia (sekitar peringkat ketujuh). Produk ekspor utama Korea: semikonduktor, mobil, kapal, petrokimia. || **부산항** is one of the busiest container ports in the world (around seventh). Korea's main exports are semiconductors, cars, ships and petrochemicals.
+@6-16|뜨는 동네의 그림자|Bayangan kampung yang naik daun|The shadow of a trendy neighbourhood
+> Menggambarkan situasi yang hampir terjadi ~ Describe what is on the verge of happening
+~ 주거 생활|건축|사회 문제|경제 행위 장소|지역|주생활|문화 생활
+#V-(으)ㄴ/는 양|Seolah-olah, berlagak|As though, pretending
+= Bersikap seakan-akan begitu. || Behaving as if it were so.
+모든 것을 [아는 양] 말한다.|Ia bicara seolah tahu segalanya.|He talks as though he knew everything.
+아무 일도 [없었던 양] 웃었다.|Ia tertawa seolah tak terjadi apa-apa.|She laughed as though nothing had happened.
+#V-(으)ㄹ 판이다 · V-(으)ㄹ 판에|Sudah di ambang; di saat …|Be on the point of; at a time when
+= Keadaan genting, lisan. || A critical situation, spoken.
+이러다가는 가게를 [닫을 판이에요].|Kalau begini bisa-bisa toko harus ditutup.|At this rate we'll have to close the shop.
+한 푼이 [아쉬울 판에] 외제 차라니.|Saat satu sen pun berharga, malah beli mobil impor.|A foreign car, at a time when every penny counts!
+%떠나는 국숫집|Kedai mi yang pergi|The noodle shop is leaving
+서연: 할머니, 가게 문을 닫으신다고요? 삼십 년이나 하셨는데요.|Nek, kedainya mau ditutup? Sudah tiga puluh tahun, kan.|You're closing the shop, Grandma? After thirty years?
+할머니: 월세를 세 배로 올려 달라는데 무슨 수로 버텨. 국수 팔아서 월세 내면 남는 게 없을 판이야.|Sewanya minta dinaikkan tiga kali lipat, mana bisa bertahan. Jualan mi cuma habis untuk sewa.|They want three times the rent; how could I hold out? I'd sell noodles just to pay it.
+서연: 동네가 유명해진 게 다 이런 가게들 덕분인데 너무하네요.|Padahal kampung ini terkenal berkat kedai seperti ini. Keterlaluan.|It's shops like this that made the neighbourhood famous. It's too much.
+할머니: 젊은이들이 사진 찍으러 올 때는 좋았지. 그게 나를 밀어낼 줄 누가 알았겠어.|Waktu anak muda datang berfoto, senang rasanya. Siapa sangka itu yang akan mengusirku.|I was glad when the young people came to take pictures. Who'd have thought it would push me out?
+서연: 구청에서 상생 협약을 맺은 골목도 있대요. 같이 가서 상담해 봐요.|Katanya ada gang yang membuat perjanjian saling menguntungkan lewat kantor distrik. Ayo kita konsultasi ke sana.|I hear the district office has arranged fair-rent agreements in some streets. Let's go and ask together.
+할머니: 말이라도 고맙네. 국수 한 그릇 먹고 가. 돈은 됐어.|Terima kasih, niatmu saja sudah cukup. Makan mi dulu semangkuk. Tak usah bayar.|It's kind of you just to say so. Have a bowl of noodles before you go. No charge.
+?할머니가 가게를 닫는 이유는?|월세가 크게 올라서|손님이 없어서|건강이 나빠서|다른 동네가 좋아서|2
+&골목의 일생|Riwayat hidup sebuah gang|The life of an alley
+처음에는 월세가 싼 낡은 골목이었다.|Mula-mula ia hanya gang tua yang sewanya murah.|At first it was a run-down alley with cheap rents.
+가난한 화가가 작업실을 얻고, 젊은 부부가 작은 빵집을 열었다.|Pelukis miskin menyewa studio, pasangan muda membuka toko roti kecil.|A poor painter took a studio, a young couple opened a little bakery.
+벽에는 그림이 그려지고, 주말이면 사진기를 든 사람들이 줄을 섰다.|Dinding-dinding dilukis, dan tiap akhir pekan orang berkamera mengantre.|Pictures appeared on the walls, and at weekends people with cameras queued up.
+그러자 부동산이 들어서고 땅값이 뛰기 시작했다.|Lalu agen properti berdatangan dan harga tanah mulai melonjak.|Then estate agents moved in and land prices began to leap.
+화가와 빵집이 떠난 자리에는 어느 도시에나 있는 큰 상점이 원래 주인인 양 간판을 달았다.|Di bekas studio dan toko roti, toko besar yang ada di kota mana pun memasang papan nama seolah tuan rumah asli.|Where the painter and the bakery had been, a chain store found in every city hung its sign as though it had always owned the place.
+개성이 사라지자 손님도 사라졌고, 골목에는 ‘임대’라고 쓴 종이만 남았다.|Begitu ciri khasnya lenyap, pengunjung pun lenyap, dan di gang tinggal kertas bertuliskan “disewakan”.|When its character went, so did the customers, and nothing remained in the alley but signs reading “to let”.
+황금알을 낳는 거위의 배를 가른 이야기를 우리는 어릴 때 이미 읽었다.|Kisah angsa bertelur emas yang dibelah perutnya sudah kita baca sejak kecil.|We all read as children the story of the goose that laid the golden eggs.
+?골목에서 손님이 사라진 이유는?|개성이 없어져서|월세가 싸서|그림이 많아서|빵집이 생겨서|6
+?마지막 문장이 비유하는 것은?|욕심 때문에 소중한 것을 잃었다.|동물을 보호해야 한다.|금을 모아야 한다.|동화를 읽어야 한다.|7
+!Gejala ini di Korea disebut **젠트리피케이션**; Lembaga Bahasa Nasional menganjurkan padanan **둥지 내몰림** (“terusir dari sarang”). Contoh yang sering disebut: 경리단길 dan 삼청동 di Seoul. || Koreans call this **젠트리피케이션**; the language institute suggests **둥지 내몰림** (“driven from the nest”). Often-cited examples are 경리단길 and 삼청동 in Seoul.
+@6-17|영화를 해부하다|Membedah film|Dissecting a film
+> Menulis kritik ~ Write criticism
+~ 대중 문화|예술|문화 활동|공연|대중 매체|밝기|모양|소리@
+#V-(으)락 V-(으)락 (하다)|Bolak-balik antara|Now … now …
+= Dua keadaan berganti-ganti. || Two states alternating.
+불빛이 [보일락 말락] 했다.|Cahaya itu nyaris terlihat, nyaris tidak.|The light flickered on the edge of sight.
+비가 [오락가락한다].|Hujannya datang dan pergi.|The rain comes and goes.
+#V-(으)ㄹ 듯 말 듯 (하다) · V-(으)ㄴ 듯 만 듯|Seperti mau … seperti tidak|As if about to, but not quite
+= Batas yang samar. || A blurred border.
+[알 듯 말 듯한] 미소를 지었다.|Ia tersenyum samar, sulit ditebak.|She gave a smile that was hard to read.
+잠을 [잔 듯 만 듯하다].|Rasanya tidur tapi seperti tidak tidur.|I feel as if I had hardly slept.
+%계단이라는 언어|Bahasa bernama tangga|The language of stairs
+리나: ‘기생충’을 다시 봤는데 계단이 정말 많이 나오더라고요.|Saya menonton ulang “Parasite”, ternyata banyak sekali adegan tangga.|I watched “Parasite” again, and there are so many stairs in it.
+지훈: 감독이 의도한 거예요. 올라가고 내려가는 것으로 계층을 보여 주죠.|Itu disengaja sutradaranya. Kelas sosial ditunjukkan lewat naik dan turun.|The director meant it. Going up and down shows class.
+리나: 비 오는 날 끝없이 내려가는 장면에서는 숨이 막혔어요.|Di adegan hari hujan ketika mereka turun tanpa henti, saya sesak napas.|In the scene where they go down and down in the rain I could hardly breathe.
+지훈: 맞아요. 대사 한마디 없이도 집이 얼마나 낮은 곳에 있는지 느껴지잖아요.|Betul. Tanpa satu kata dialog pun terasa betapa rendahnya letak rumah mereka.|Yes. Without a word of dialogue you feel how low down their home is.
+리나: 주인공이 웃는 듯 우는 듯한 마지막 표정도 잊히지 않아요.|Ekspresi terakhir tokoh utamanya, antara tertawa dan menangis, juga tak terlupakan.|I can't forget the hero's last expression either, half laughing, half crying.
+지훈: 좋은 영화는 답을 주지 않고 질문을 남기는 법이죠.|Film yang baik memang tidak memberi jawaban, melainkan meninggalkan pertanyaan.|Good films don't give answers; they leave questions.
+?지훈 씨는 계단이 무엇을 보여 준다고 했어요?|계층의 차이|집의 넓이|날씨의 변화|인물의 나이|2
+&침묵이 말하는 장면|Adegan ketika hening berbicara|When silence speaks
+요즘 영화는 관객이 지루해할세라 쉴 새 없이 장면을 바꾼다.|Film masa kini terus berganti adegan tanpa henti, takut penonton bosan.|Films today change scenes without pause for fear the audience should be bored.
+그러나 어떤 감독들은 거꾸로 화면을 멈춘 듯 만 듯 오래 붙들어 둔다.|Namun sebagian sutradara justru menahan layar lama-lama, seakan berhenti seakan tidak.|But some directors do the reverse and hold the screen for a long time, all but still.
+빈방에 바람이 들어 커튼이 흔들리고, 멀리서 개 짖는 소리가 들릴락 말락 한다.|Angin masuk ke kamar kosong, tirai bergoyang, dan gonggongan anjing dari jauh nyaris tak terdengar.|Wind enters an empty room and stirs the curtain; far off a dog's bark is just barely heard.
+아무 일도 일어나지 않는 그 순간, 관객은 비로소 떠난 사람을 떠올린다.|Pada saat tak terjadi apa-apa itulah penonton baru teringat pada orang yang telah pergi.|In that moment when nothing happens, the audience at last remembers the one who has gone.
+설명하지 않음으로써 더 많이 말하는 방식이다.|Itulah cara berbicara lebih banyak dengan tidak menjelaskan.|It is a way of saying more by not explaining.
+빠른 영화가 우리를 데려가는 기차라면 느린 영화는 우리를 내려 주는 역이다.|Kalau film cepat adalah kereta yang membawa kita, film lambat adalah stasiun tempat kita diturunkan.|If a fast film is a train that carries us along, a slow film is a station that lets us off.
+내려서 걸어 보지 않은 사람은 그곳의 냄새를 알지 못한다.|Orang yang tidak turun dan berjalan tidak akan tahu bau tempat itu.|One who has not got off and walked does not know the smell of the place.
+?느린 영화가 말하는 방식은?|설명하지 않고 느끼게 한다.|장면을 빨리 바꾼다.|대사를 많이 한다.|음악을 크게 한다.|5
+?글쓴이가 느린 영화를 역에 비유한 까닭은?|스스로 걸으며 느끼게 해서|기차가 나와서|사람이 많아서|빨리 지나가서|6
+!Film bisu Korea pertama yang terkenal, **아리랑** (나운규, 1926), hilang dan masih dicari sampai kini. Festival film terbesar Korea: **부산국제영화제** (sejak 1996, tiap musim gugur). || The most famous early Korean silent film, **아리랑** (나운규, 1926), is lost and still being sought. Korea's largest film festival is the **부산국제영화제** (since 1996, every autumn).
+@6-18|아리랑 고개|Bukit Arirang|Arirang Pass
+> Berbicara tentang musik rakyat ~ Talk about folk music
+~ 음악|예술|전통 문화|역사|감정|지역|소리|지형
+#V-(으)니만 못하다|Lebih buruk daripada tidak|Be worse than not
+= Hasilnya malah lebih jelek. || The result is worse than doing nothing.
+서두르면 [안 하느니만 못하다].|Kalau terburu-buru, lebih baik tidak usah.|If you rush, it's worse than not doing it.
+잘못된 위로는 [침묵만 못하다].|Penghiburan yang keliru lebih buruk daripada diam.|Clumsy comfort is worse than silence.
+#V-거니 V-거니|Silih berganti|Taking turns, back and forth
+= Dua pihak saling melakukan. || Two sides doing it in turn.
+술잔을 [주거니 받거니] 밤을 새웠다.|Mereka saling menuang minuman sampai pagi.|They passed the cup back and forth all night.
+[앞서거니 뒤서거니] 산을 올랐다.|Mereka mendaki silih menyusul.|They climbed, now one ahead, now the other.
+%합창 연습|Latihan paduan suara|Choir practice
+지휘자: 자, 후렴부터 다시 합시다. 메기고 받는 부분을 잊지 마세요.|Ayo ulang dari refrein. Jangan lupa bagian sahut-menyahutnya.|Now, again from the refrain. Don't forget the call and response.
+흐엉: 메기고 받는 게 뭐예요?|Apa itu sahut-menyahut?|What's call and response?
+지휘자: 한 사람이 앞부분을 부르면 나머지가 함께 이어서 부르는 거예요. 옛날에 일할 때 주거니 받거니 하면서 힘을 냈지요.|Satu orang menyanyikan bagian depan, yang lain menyambung bersama. Dulu orang bersahutan begitu saat bekerja agar kuat.|One sings a line and the rest join in after. In the old days people sang back and forth like that as they worked, to keep going.
+흐엉: 그런데 이 아리랑은 제가 아는 것보다 훨씬 빠르네요.|Tapi Arirang ini jauh lebih cepat daripada yang saya tahu.|But this Arirang is much faster than the one I know.
+지휘자: 진도 아리랑이에요. 정선은 느리고 구슬프고, 밀양은 씩씩하지요. 고을마다 다 달라요.|Ini Arirang Jindo. Yang dari Jeongseon lambat dan sendu, yang Miryang gagah. Tiap daerah berbeda.|This is the Jindo Arirang. The Jeongseon one is slow and mournful, the Miryang one spirited. Every region has its own.
+흐엉: 음을 틀릴까 봐 걱정돼요.|Saya takut nadanya salah.|I'm afraid of singing wrong notes.
+지휘자: 틀릴까 봐 작게 부르는 건 안 부르느니만 못해요. 마음껏 부르세요!|Bernyanyi pelan karena takut salah lebih buruk daripada tidak bernyanyi. Nyanyikan sepuasnya!|Singing softly for fear of mistakes is worse than not singing. Sing out!
+?지휘자가 흐엉 씨에게 한 조언은?|틀려도 크게 부르세요.|천천히 부르세요.|혼자 연습하세요.|후렴만 부르세요.|7
+&뜻 모를 이름의 노래|Lagu yang namanya tak diketahui artinya|A song whose name no one can explain
+아리랑이 무슨 뜻이냐고 물으면 학자마다 대답이 다르다.|Kalau ditanya apa arti “arirang”, tiap ahli menjawab berbeda.|Ask what “arirang” means and every scholar gives a different answer.
+사람의 이름이라는 설, 고개의 이름이라는 설, 그저 흥을 돋우는 소리라는 설까지 수십 가지이다.|Ada puluhan teori: nama orang, nama bukit, atau sekadar bunyi penyemangat.|There are dozens of theories: a person's name, the name of a hill pass, or simply a sound to lift the spirits.
+뜻은 몰라도 전 세계에 흩어진 한국인은 이 가락 앞에서 걸음을 멈춘다.|Walau tak tahu artinya, orang Korea di seluruh dunia berhenti melangkah saat mendengar lagunya.|Though they do not know the meaning, Koreans scattered over the world stop at the sound of this tune.
+지금까지 알려진 노래만 육십여 종, 삼천육백여 곡에 이른다고 한다.|Yang dikenal sampai kini konon sekitar enam puluh jenis dan tiga ribu enam ratus lagu.|Some sixty versions and three thousand six hundred songs are known, it is said.
+정해진 악보도 주인도 없어서 누구나 자기 사연을 얹어 부를 수 있기 때문이다.|Sebab tak ada partitur baku maupun pemilik, siapa pun bisa menyanyikannya dengan kisahnya sendiri.|For there is no fixed score and no owner, so anyone can sing it with a story of their own.
+2012년에는 남한의, 2014년에는 북한의 아리랑이 각각 인류무형문화유산이 되었다.|Arirang dari Selatan pada 2012 dan dari Utara pada 2014 masing-masing menjadi warisan takbenda dunia.|The Arirang of the South in 2012 and of the North in 2014 each became intangible heritage of humanity.
+갈라진 두 땅이 고개를 주거니 받거니 넘으며 같은 노래를 부르고 있는 것이다.|Dua tanah yang terbelah itu menyanyikan lagu yang sama, bersahutan melintasi bukit.|Two divided lands are singing the same song, back and forth across the pass.
+?아리랑의 종류가 많은 이유는?|누구나 자기 사연을 넣어 불러서|악보가 정해져 있어서|주인이 여러 명이어서|나라에서 만들어서|5
+?이 글의 내용과 같은 것은?|아리랑의 뜻은 분명하지 않다.|아리랑은 한 곡뿐이다.|북한의 아리랑만 등재되었다.|외국인이 만든 노래이다.|1
+!Lirik paling dikenal: **“나를 버리고 가시는 님은 십 리도 못 가서 발병 난다”** (“Kekasih yang meninggalkanku, belum sepuluh ri kakinya akan sakit”). Satu **리** kira-kira 0,4 km. || The best-known line: **“나를 버리고 가시는 님은 십 리도 못 가서 발병 난다”** (“The love who leaves me will have sore feet before ten ri”). One **리** is about 0.4 km.
+@6-19|비어 있어 아름다운|Indah karena kosong|Beautiful because empty
+> Menulis tentang estetika ~ Write about aesthetics
+~ 예술|미술|건축|철학·윤리|모양|색깔|계절|기상
+#A-기 이를 데 없다|Luar biasa, tak terkira|Beyond words
+= Tingkat tertinggi, sastra. || The highest degree, literary.
+마음이 [쓸쓸하기 이를 데 없다].|Hatiku sepi tak terkira.|I am lonely beyond words.
+솜씨가 [정교하기 이를 데 없다].|Keterampilannya halus luar biasa.|The workmanship is exquisite beyond words.
+#N에 다름 아니다|Tak lain adalah|Be nothing other than
+= Gaya esai; menegaskan hakikat. || Essay style; states what something really is.
+용서는 용기[에 다름 아니다].|Memaafkan tak lain adalah keberanian.|Forgiveness is nothing other than courage.
+침묵은 동의[에 다름 아니었다].|Diam itu tak lain adalah persetujuan.|The silence was nothing other than consent.
+%텅 빈 종이|Kertas kosong|Empty paper
+유미: 이 그림은 절반이 비어 있네요. 다 그리지 못한 걸까요?|Separuh lukisan ini kosong. Belum selesai dilukis?|Half of this picture is empty. Was it left unfinished?
+서연: 일부러 비워 둔 거예요. 저 빈 곳이 강일 수도 있고 안개일 수도 있어요.|Sengaja dikosongkan. Bagian kosong itu bisa sungai, bisa kabut.|It's left empty on purpose. That space may be a river, or mist.
+유미: 배 한 척만 그렸는데 물이 보이는 것 같아요. 신기하기 이를 데 없네요.|Cuma satu perahu yang dilukis, tapi airnya seperti terlihat. Ajaib sekali.|Only a boat is drawn, yet I seem to see water. It's wonderful beyond words.
+서연: 나머지는 보는 사람의 마음이 채우는 거죠. 그걸 여백의 미라고 해요.|Sisanya diisi hati yang memandang. Itu disebut keindahan ruang kosong.|The rest is filled in by the viewer's mind. It's called the beauty of empty space.
+유미: 저는 방도 일정표도 빈틈없이 채우는 사람인데 반성하게 되네요.|Saya orang yang mengisi kamar dan jadwal sampai penuh, jadi merasa tersindir.|I'm someone who fills every gap in my room and my diary. It makes me think.
+서연: 이번 주말에는 하루쯤 비워 두세요. 거기에서 뭐가 떠오를지 모르잖아요.|Akhir pekan ini kosongkan satu hari. Siapa tahu ada yang muncul di sana.|Leave one day blank this weekend. You never know what will come up in it.
+?그림에서 비어 있는 부분은 무엇을 나타내요?|보는 사람이 상상하는 강이나 안개|화가의 실수|종이의 흠|하얀 배|2
+&추운 겨울의 그림|Lukisan musim dingin|A picture of the cold season
+1844년, 제주도에 유배된 학자 김정희는 낡은 집 한 채와 나무 네 그루를 그렸다.|Tahun 1844, sarjana Kim Jeong-hui yang diasingkan di Jeju melukis sebuah rumah usang dan empat pohon.|In 1844 the scholar Kim Jeong-hui, an exile on Jeju, painted a worn-out house and four trees.
+종이의 대부분은 텅 비어 있어 쓸쓸하기 이를 데 없다.|Sebagian besar kertasnya kosong, sepi tak terkira.|Most of the paper is empty, and it is desolate beyond words.
+권력을 잃자 찾아오던 사람들은 발길을 끊었다.|Begitu ia kehilangan kekuasaan, orang-orang yang dulu datang berhenti berkunjung.|When he lost power, those who used to visit him stopped coming.
+오직 제자 이상적만이 중국에서 구한 귀한 책을 해마다 보내 주었다.|Hanya muridnya, Yi Sang-jeok, yang setiap tahun mengiriminya buku langka dari Tiongkok.|Only his pupil Yi Sang-jeok sent him, year after year, precious books obtained in China.
+그림 옆에 김정희는 공자의 말을 적었다. “날이 추워진 뒤에야 소나무가 시들지 않음을 안다.”|Di samping lukisan ia menulis kata Konfusius: “Baru setelah hari menjadi dingin orang tahu bahwa pinus tidak layu.”|Beside the picture he wrote the words of Confucius: “Only when the year turns cold do we know that the pine does not wither.”
+세한도, 곧 추운 시절의 그림은 변치 않는 마음에 대한 감사 편지에 다름 아니다.|Sehando, lukisan musim yang dingin, tak lain adalah surat terima kasih untuk hati yang tak berubah.|Sehando, the picture of the cold season, is nothing other than a letter of thanks for a constant heart.
+빈 종이는 쓸쓸함이 아니라, 말로 다 할 수 없는 고마움이 머무는 자리였다.|Kertas kosong itu bukan kesepian, melainkan tempat bersemayamnya rasa terima kasih yang tak terucapkan.|The empty paper was not loneliness but a place for a gratitude beyond words.
+?이상적은 스승을 위해 무엇을 했는가?|귀한 책을 보내 주었다.|집을 지어 주었다.|나무를 심었다.|제주도에 함께 살았다.|4
+?공자의 말에서 ‘소나무’가 뜻하는 것은?|어려울 때도 변하지 않는 사람|추위에 약한 사람|권력을 가진 사람|제주도의 자연|6
+!**세한도** adalah Harta Nasional Korea (국보). Pada 2020 kolektor 손창근 menyumbangkannya kepada negara tanpa imbalan. Gaya kaligrafi 김정희 disebut **추사체**. || **세한도** is a National Treasure (국보). In 2020 the collector 손창근 donated it to the nation without payment. 김정희's calligraphy style is called **추사체**.
+@6-20|죄와 벌|Kejahatan dan hukuman|Crime and punishment
+> Berargumen tentang keadilan ~ Argue about justice
+~ 법|사법|철학·윤리|사회 제도|치안|무기|정치 및 치안
+#V/A-기로서니|Sekalipun …, masa sampai|Even if … surely one shouldn't
+= Mengakui sebab tetapi menolak akibat yang berlebihan. || Grants the cause but rejects the excess.
+아무리 [화가 났기로서니] 물건을 던지면 어떡해.|Semarah apa pun, masa sampai melempar barang?|However angry you were, how could you throw things?
+좀 [늦었기로서니] 그렇게 소리칠 것까지는 없잖아.|Cuma terlambat sedikit, masa sampai membentak begitu.|Even if I was a little late, there's no need to shout.
+#V-아/어서야 (되겠는가)|Kalau begitu, masa pantas?|If one does that, how can …?
+= Teguran lewat pertanyaan retoris. || A reproach in the form of a rhetorical question.
+어른이 거짓말을 [해서야 되겠습니까]?|Orang dewasa berbohong, masa pantas?|Is it right for an adult to lie?
+이렇게 [느려서야] 언제 끝나겠어요?|Kalau selambat ini, kapan selesainya?|At this pace, when will it ever be finished?
+%국민 참여 재판|Sidang dengan juri|The jury trial
+수진: 저 배심원으로 뽑혔어요. 음주 운전 사건이래요.|Saya terpilih jadi juri. Katanya kasus menyetir sambil mabuk.|I've been chosen for a jury. It's a drunk-driving case.
+민수: 와, 어땠어요? 어려운 말이 많죠?|Wah, bagaimana? Banyak istilah sulit, ya?|Wow, how was it? Lots of difficult words?
+수진: 말보다 마음이 어려웠어요. 피고인이 울면서 빚 때문에 일을 두 개나 했다고 하더라고요.|Bukan istilahnya, yang sulit hatinya. Terdakwa menangis, katanya karena utang ia bekerja di dua tempat.|It was hard on the heart rather than the ears. The accused wept and said he'd held two jobs because of debt.
+민수: 사정이 딱하기로서니 술을 마시고 운전대를 잡으면 안 되죠.|Semalang apa pun keadaannya, tetap tidak boleh menyetir sambil mabuk.|However sad his case, he mustn't drink and drive.
+수진: 저도 그렇게 생각했는데, 피해자가 용서한다는 편지를 읽을 때는 모두 말을 잃었어요.|Saya juga berpikir begitu, tapi waktu surat pemberian maaf dari korban dibacakan, semua terdiam.|I thought so too, but when the victim's letter of forgiveness was read, we were all speechless.
+민수: 그래서 결론은요?|Lalu keputusannya?|And the verdict?
+수진: 유죄지만 벌은 조금 가볍게요. 법은 차갑고 사람은 따뜻해야 한다는 말을 배웠어요.|Bersalah, tetapi hukumannya sedikit diringankan. Saya belajar bahwa hukum harus dingin dan manusia harus hangat.|Guilty, but with a lighter sentence. I learned that the law should be cool and people warm.
+?모두 말을 잃은 순간은?|피해자의 편지를 읽을 때|피고인이 울 때|판결이 나왔을 때|배심원으로 뽑혔을 때|5
+&멈춘 사형대|Tiang gantungan yang berhenti|The silent gallows
+한국의 법에는 사형이 남아 있지만, 1997년 12월 이후로 한 번도 집행되지 않았다.|Hukuman mati masih ada dalam hukum Korea, tetapi sejak Desember 1997 tidak pernah dilaksanakan.|The death penalty remains in Korean law, but it has not been carried out once since December 1997.
+국제 인권 단체는 이를 근거로 한국을 사실상의 사형 폐지국으로 분류한다.|Atas dasar itu organisasi hak asasi internasional menggolongkan Korea sebagai negara yang praktis menghapusnya.|On these grounds an international human rights group classes Korea as abolitionist in practice.
+끔찍한 범죄가 일어날 때마다 다시 집행하라는 목소리가 높아진다.|Setiap terjadi kejahatan mengerikan, suara yang menuntut eksekusi kembali meninggi.|Each time a dreadful crime occurs, voices rise demanding that it be resumed.
+남의 생명을 빼앗은 자의 생명까지 세금으로 지켜서야 되겠느냐는 것이다.|Masa nyawa perampas nyawa dijaga dengan uang pajak, begitu katanya.|Is it right, they ask, that taxes should guard the life of one who took another's?
+반대편에서는 사람의 판단에는 잘못이 있기 마련이며, 죽은 뒤에는 바로잡을 길이 없다고 답한다.|Pihak lain menjawab bahwa penilaian manusia pasti bisa keliru, dan setelah mati tak ada jalan memperbaikinya.|The other side answers that human judgement is bound to err, and that after death there is no way to put it right.
+실제로 수십 년이 지나 무죄가 밝혀진 사건들이 있다.|Memang ada perkara yang puluhan tahun kemudian terbukti tidak bersalah.|There are indeed cases in which innocence came to light decades later.
+분노가 크기로서니 정의의 이름으로 또 하나의 잘못을 더해서야 되겠는가.|Sebesar apa pun amarah kita, pantaskah menambah satu kesalahan lagi atas nama keadilan?|However great our anger, should we add another wrong in the name of justice?
+?한국이 ‘사실상의 사형 폐지국’으로 분류되는 까닭은?|오랫동안 집행하지 않아서|법에서 사형을 없애서|범죄가 없어서|국민이 모두 반대해서|2
+?글쓴이의 입장은?|사형 집행에 반대한다.|사형을 빨리 집행하자고 한다.|세금을 늘리자고 한다.|판단을 하지 않는다.|7
+!Sistem juri Korea (**국민참여재판**) berlaku sejak 2008; pendapat juri tidak mengikat hakim, tetapi sering diikuti. Konstitusi dijaga **헌법재판소** (Mahkamah Konstitusi, sejak 1988). || Korea has had jury trials (**국민참여재판**) since 2008; the verdict does not bind the judge but is usually followed. The Constitution is guarded by the **헌법재판소** (Constitutional Court, since 1988).
+@6-21|펜의 무게|Bobot sebuah pena|The weight of the pen
+> Membahas kebebasan dan tanggung jawab ~ Discuss freedom and responsibility
+~ 언론|정치|언어 행위|대중 매체|소통|직업@|태도
+#N에도 아랑곳하지 않고 · 아랑곳없이|Tanpa memedulikan|Heedless of
+= Tidak terpengaruh oleh hal itu. || Not affected by it.
+추위[에도 아랑곳하지 않고] 줄을 섰다.|Mereka mengantre tanpa memedulikan dingin.|They queued, heedless of the cold.
+비난[에도 아랑곳없이] 자기 길을 갔다.|Ia terus di jalannya tanpa memedulikan kecaman.|She went her own way regardless of the criticism.
+#V/A-(으)ㄹ 리 만무하다|Mustahil|It is out of the question that
+= Versi sangat formal dari **-(으)ㄹ 리가 없다**. || A very formal **-(으)ㄹ 리가 없다**.
+증거 없이 [믿을 리 만무하다].|Mustahil percaya tanpa bukti.|No one could possibly believe it without evidence.
+그가 약속을 [잊었을 리 만무하다].|Mustahil ia lupa janji.|He cannot possibly have forgotten his promise.
+%기사를 내릴 수 없습니다|Berita ini tidak bisa ditarik|I can't withdraw the story
+편집장: 광고주가 그 기사를 내려 달라고 또 전화했어요.|Pengiklan menelepon lagi, minta berita itu ditarik.|The advertiser has called again asking us to take the story down.
+기자: 사실과 다른 부분이 있다고 합니까?|Apa mereka bilang ada yang tidak sesuai fakta?|Do they say anything in it is untrue?
+편집장: 그건 아니고, 계속 실으면 광고를 끊겠다는 거죠.|Bukan, tetapi kalau tetap dimuat, iklannya dihentikan.|No, but if we keep it up they'll pull their advertising.
+기자: 압력에도 아랑곳하지 않는 게 신문이라고 저한테 가르치셨잖아요.|Bukankah Anda yang mengajari saya bahwa koran tidak peduli pada tekanan?|You taught me that a newspaper pays no heed to pressure.
+편집장: 하하, 제 말에 제가 걸렸네. 직원들 월급 걱정에 잠깐 흔들렸어요.|Haha, saya kena ucapan sendiri. Sempat goyah karena memikirkan gaji karyawan.|Ha, caught by my own words. I wavered a moment, thinking of the staff's wages.
+기자: 독자들이 진실을 외면할 리 만무합니다. 끝까지 가 보시죠.|Mustahil pembaca berpaling dari kebenaran. Mari kita teruskan.|Our readers cannot possibly turn away from the truth. Let's see it through.
+편집장: 좋아요. 대신 숫자 하나까지 다시 확인합시다.|Baik. Tapi setiap angka kita periksa ulang.|All right. But let's check every last figure again.
+?광고주가 전화한 이유는?|기사를 내리게 하려고|광고를 늘리려고|사실을 바로잡으려고|기자를 칭찬하려고|1
+&하얀 광고란|Kolom iklan yang kosong|The blank advertising space
+1974년 겨울, 한 신문의 광고란이 새하얗게 비어 나왔다.|Musim dingin 1974, kolom iklan sebuah koran terbit kosong putih.|In the winter of 1974 the advertising columns of a newspaper came out blank white.
+기자들이 언론의 자유를 지키겠다고 선언하자 정권이 기업들을 눌러 광고를 끊게 한 것이다.|Setelah para wartawan menyatakan akan menjaga kebebasan pers, penguasa menekan perusahaan agar menghentikan iklan.|When the reporters declared that they would defend the freedom of the press, the regime pressed companies to withdraw their advertisements.
+광고 없는 신문이 오래 버틸 리 만무하다고 그들은 믿었다.|Mereka yakin mustahil koran tanpa iklan bertahan lama.|They believed that a paper without advertising could not possibly last.
+그런데 뜻밖의 일이 벌어졌다. 독자들이 돈을 모아 그 빈칸을 사기 시작한 것이다.|Namun terjadi hal tak terduga: pembaca mengumpulkan uang dan mulai membeli kolom kosong itu.|But something unexpected happened. Readers pooled their money and began to buy the blank spaces.
+“배운 대로 실천하지 못한 부끄러움을 이렇게 광고합니다.” 이름을 밝히지 않은 학생들의 글도 실렸다.|“Kami mengiklankan rasa malu karena tak mampu menjalankan yang kami pelajari,” begitu bunyi tulisan pelajar tanpa nama.|“We hereby advertise our shame at not having practised what we were taught,” ran a notice from students who gave no name.
+위협에도 아랑곳없이 작은 격려의 글이 날마다 지면을 채웠다.|Tanpa memedulikan ancaman, tulisan dukungan kecil memenuhi halaman setiap hari.|Heedless of threats, small messages of support filled the page day after day.
+결국 많은 기자가 쫓겨났지만, 그 흰 지면은 가장 많은 말을 한 지면으로 기억된다.|Pada akhirnya banyak wartawan dipecat, tetapi halaman putih itu dikenang sebagai halaman yang paling banyak bicara.|In the end many reporters were dismissed, but that white page is remembered as the one that said the most.
+?광고란이 비게 된 이유는?|정권이 기업에 압력을 넣어서|종이가 부족해서|독자가 줄어서|기자가 실수해서|2
+?독자들은 어떻게 했는가?|돈을 모아 빈칸에 격려의 글을 실었다.|신문을 끊었다.|기업에 항의했다.|새 신문을 만들었다.|4
+!Peristiwa itu dikenal sebagai **동아일보 백지 광고 사태** (Desember 1974 – 1975). Istilah berita: **특종** (berita eksklusif), **보도** (pemberitaan), **사설** (tajuk rencana), **정정 보도** (ralat). || The event is known as the **동아일보 백지 광고 사태** (December 1974 – 1975). News terms: **특종** (scoop), **보도** (report), **사설** (editorial), **정정 보도** (correction).
+@6-22|철조망 너머의 숲|Hutan di balik kawat berduri|The forest beyond the wire
+> Menulis harapan yang bertentangan dengan kenyataan ~ Write of hopes against reality
+~ 환경 문제|동물류|지형|자연|동식물|식물류|계절|지리 정보
+#V-는 법이 없다|Tidak pernah (kebiasaan)|Never (as a habit)
+= Tidak pernah sekali pun terjadi. || It never once happens.
+그는 약속에 [늦는 법이 없다].|Ia tidak pernah terlambat janji.|He is never late for an appointment.
+자연은 [서두르는 법이 없다].|Alam tidak pernah tergesa-gesa.|Nature never hurries.
+#V/A-(으)련마는 · V/A-(으)련만|Pasti …, sayangnya|It would …, but alas
+= Harapan yang sayangnya tidak terwujud. || A wish that sadly is not fulfilled.
+날개가 있으면 [날아가련만].|Seandainya punya sayap, aku pasti terbang.|Had I wings I would fly to you, but alas.
+비라도 오면 [시원하련마는] 하늘은 맑기만 하다.|Kalau saja hujan pasti sejuk, tetapi langit cerah saja.|Rain would cool the air, but the sky stays clear.
+%두루미를 기다리며|Menunggu burung bangau|Waiting for the cranes
+마이클: 새벽부터 나와서 손발이 다 얼었어요. 정말 올까요?|Sejak subuh di sini, tangan kaki beku. Apa benar akan datang?|We've been out since dawn and my hands and feet are frozen. Will they really come?
+해설사: 두루미는 약속을 어기는 법이 없습니다. 해가 뜨면 강에서 자던 새들이 들판으로 날아올 거예요.|Bangau tidak pernah ingkar janji. Begitu matahari terbit, burung yang tidur di sungai akan terbang ke ladang.|Cranes never break a promise. When the sun rises, the birds that slept on the river will fly to the fields.
+마이클: 왜 하필 이렇게 위험한 곳에 살아요?|Kenapa justru hidup di tempat seberbahaya ini?|Why do they live in such a dangerous place, of all places?
+해설사: 새들에게는 사람이 없는 이곳이 가장 안전하거든요. 지뢰가 사람을 막아 준 셈이지요.|Bagi burung, tempat tanpa manusia inilah yang paling aman. Ranjau seakan menahan manusia.|For birds this place without people is the safest of all. The mines, in a way, have kept people out.
+마이클: 슬픈 이야기네요. 어, 저기 보세요! 온다!|Cerita yang sedih. Eh, lihat di sana! Datang!|That's a sad story. Oh, look over there! They're coming!
+해설사: 부부가 새끼를 가운데에 두고 날지요? 저렇게 평생 함께 삽니다.|Lihat, sepasang induk terbang dengan anaknya di tengah? Begitulah mereka hidup bersama seumur hidup.|See how the pair fly with their young one between them? They stay together all their lives.
+마이클: 우리도 저렇게 자유롭게 넘나들 수 있으면 좋으련만요.|Seandainya kita juga bisa melintas sebebas itu.|If only we too could cross as freely as that.
+?두루미가 그곳에 사는 이유는?|사람이 없어서 안전하기 때문에|날씨가 따뜻하기 때문에|사람들이 먹이를 주기 때문에|산이 높기 때문에|4
+&인간이 떠난 자리|Tempat yang ditinggalkan manusia|Where people have gone
+한반도의 허리를 가로지르는 비무장 지대는 길이 약 248킬로미터, 폭 4킬로미터의 띠이다.|Zona demiliterisasi yang membelah pinggang semenanjung Korea adalah jalur sepanjang sekitar 248 km dan selebar 4 km.|The demilitarised zone across the waist of the Korean peninsula is a strip some 248 kilometres long and four wide.
+이름과 달리 세계에서 가장 무장된 곳이며, 땅속에는 아직 수많은 지뢰가 묻혀 있다.|Berbeda dari namanya, inilah tempat paling bersenjata di dunia, dan di tanahnya masih tertanam banyak ranjau.|Despite its name it is among the most heavily armed places on earth, and countless mines still lie in its soil.
+전쟁이 멈춘 뒤 칠십여 년 동안 사람의 발길이 끊기자 불탄 들판은 숲과 늪이 되었다.|Selama tujuh puluh tahun lebih sejak perang berhenti, tanpa jejak manusia, padang yang terbakar menjadi hutan dan rawa.|In the seventy-odd years since the fighting stopped, with no human footstep, the burnt fields have become forest and marsh.
+산양과 사향노루, 두루미를 비롯한 멸종 위기 동물 백여 종이 이곳에서 살아간다.|Lebih dari seratus jenis hewan terancam punah, termasuk goral, rusa kesturi, dan bangau, hidup di sini.|Some hundred endangered species live here, among them gorals, musk deer and cranes.
+자연은 용서를 비는 법도 재촉하는 법도 없이 그저 제 할 일을 했을 따름이다.|Alam tak pernah minta maaf atau tergesa; ia hanya melakukan tugasnya.|Nature, never asking pardon and never hurrying, has simply done its work.
+언젠가 철조망이 걷히는 날이 오면 기쁘기 그지없으련만, 그날 이 숲은 어떻게 될까.|Kelak bila kawat berduri itu disingkirkan, alangkah bahagianya; tetapi apa jadinya hutan ini pada hari itu?|If a day comes when the wire is taken down, how glad we shall be; yet what will become of this forest then?
+평화를 준비한다는 것은 길을 놓을 곳뿐 아니라 놓지 않을 곳을 정하는 일이기도 하다.|Menyiapkan perdamaian berarti juga menentukan di mana jalan tidak akan dibangun.|To prepare for peace is to decide not only where roads shall run but also where they shall not.
+?비무장 지대가 숲이 된 이유는?|오랫동안 사람이 들어가지 않아서|나무를 많이 심어서|지뢰를 없애서|농사를 지어서|3
+?글쓴이가 평화 이후에 대해 말하려는 것은?|개발하지 않을 곳도 정해야 한다.|길을 많이 놓아야 한다.|숲을 밭으로 바꾸어야 한다.|동물을 옮겨야 한다.|7
+!**두루미** (bangau mahkota merah) melambangkan umur panjang dan ada di uang logam 500 won. Tempat pengamatannya di musim dingin: **철원** (Cheorwon), Gangwon. || The **두루미** (red-crowned crane) stands for long life and is on the 500-won coin. In winter they can be watched at **철원** (Cheorwon) in Gangwon.
+@6-23|사설을 읽다|Membaca tajuk rencana|Reading an editorial
+> Membedakan fakta, opini, dan nada ~ Tell facts, opinion and tone apart
+~ 사회 문제|언론|언어 행위|학문 행위|정치|교육|사회 생활
+#V/A-(으)ㄹ는지|Entah apakah|Whether (uncertain)
+= Keraguan tentang masa depan. || Doubt about the future.
+제때 [도착할는지] 모르겠다.|Entah apakah akan tiba tepat waktu.|I don't know whether we shall arrive in time.
+그 말을 [믿을는지] 걱정이다.|Aku khawatir apakah ia akan percaya.|I worry whether she will believe it.
+#V/A-(으)면 몰라도 · V-는다면 모를까|Kecuali kalau …|Unless; it might be different if
+= Hanya syarat itu yang bisa mengubah keadaan. || Only that condition could change things.
+네가 직접 [부탁하면 몰라도] 안 들어줄 거야.|Kecuali kamu sendiri yang minta, ia tidak akan mengabulkan.|He won't agree, unless perhaps you ask him yourself.
+공짜로 [준다면 모를까] 사지는 않겠다.|Kecuali dikasih gratis, aku tidak akan membelinya.|I might take it for free, but I won't buy it.
+#V-기에 이르다 · V-(으)ㄹ 지경에 이르다|Sampai pada titik|Come to the point of
+= Perkembangan mencapai tahap akhir. || A development reaches its final stage.
+결국 [헤어지기에 이르렀다].|Akhirnya mereka sampai berpisah.|In the end they came to part.
+갈등은 법정까지 [가기에 이르렀다].|Konflik itu sampai dibawa ke pengadilan.|The conflict went as far as the courts.
+%신문 읽기 모임|Kelompok baca koran|The newspaper-reading group
+서연: 오늘 사설은 어린이 출입을 막는 식당에 대한 거예요. 글쓴이의 태도가 어떤 것 같아요?|Tajuk hari ini tentang restoran yang melarang anak-anak masuk. Menurut kalian sikap penulisnya bagaimana?|Today's editorial is about restaurants that bar children. What do you make of the writer's attitude?
+흐엉: 가게 주인의 어려움은 인정하지만 금지에는 비판적이에요. ‘빗장을 거는 손쉬운 해결’이라고 썼잖아요.|Ia mengakui kesulitan pemilik toko, tetapi kritis terhadap larangan. Ia menulis “penyelesaian gampang dengan memasang palang pintu”.|He admits the owners' difficulties but is critical of the ban. He calls it “the easy solution of bolting the door”.
+지훈: 저는 가게의 자유라고 생각했는데요. 뜨거운 음식을 나르다가 사고가 나면 누가 책임져요?|Saya kira itu kebebasan pemilik. Kalau terjadi kecelakaan saat membawa makanan panas, siapa yang tanggung jawab?|I thought it was the owner's freedom. If there's an accident with hot food, who's responsible?
+서연: 그 점도 셋째 문단에 나와요. 책임 기준이 분명하다면 모를까, 지금은 주인이 불리하다고요.|Itu juga ada di paragraf ketiga: kecuali aturannya jelas, saat ini pemilik memang dirugikan.|That's in the third paragraph too: unless the rules on liability are clear, owners are at a disadvantage now.
+흐엉: 결국 가게와 부모를 싸우게 하지 말고 제도를 고치자는 말이네요.|Jadi intinya, jangan mengadu toko dan orang tua, tetapi perbaiki aturannya.|So in the end he says: don't set shops against parents; mend the system.
+지훈: 다시 읽으니 제 생각도 조금 바뀔는지 모르겠어요.|Setelah dibaca lagi, entah, mungkin pendapat saya juga sedikit berubah.|Reading it again, I wonder if I might be changing my mind a little.
+?사설의 결론은 무엇이에요?|제도를 고쳐야 한다.|어린이의 출입을 막아야 한다.|가게 문을 닫아야 한다.|부모가 책임져야 한다.|5
+&[사설] 손쉬운 금지, 어려운 공존|[Tajuk] Mudah melarang, sulit hidup bersama|[Editorial] Banning is easy, living together is hard
+‘어린이는 들어올 수 없습니다.’ 이런 안내문을 붙인 가게가 전국에 수백 곳에 이른다.|“Anak-anak dilarang masuk.” Ratusan tempat usaha di seluruh negeri memasang pemberitahuan seperti ini.|“No children allowed.” Hundreds of businesses across the country now display such a sign.
+주인들의 고충을 모르는 바 아니다. 뛰어다니는 아이가 다치면 배상 책임은 고스란히 가게의 몫이 된다.|Kami bukan tidak memahami kesulitan pemilik. Kalau anak yang berlarian terluka, ganti ruginya sepenuhnya ditanggung toko.|We are not unaware of the owners' troubles. If a child running about is hurt, liability falls wholly on the shop.
+그러나 일부의 잘못을 이유로 한 집단 전체에 빗장을 거는 것은 손쉬운 만큼 위험한 해결이다.|Namun memasang palang bagi satu kelompok karena kesalahan sebagian orang adalah penyelesaian yang semudah itu pula bahayanya.|But to bolt the door on a whole group for the faults of a few is a solution as dangerous as it is easy.
+어린이 다음은 누구인가. 이미 노인과 외국인을 꺼리는 가게까지 나타나기에 이르렀다.|Setelah anak-anak, siapa lagi? Kini sudah sampai muncul toko yang enggan menerima lansia dan orang asing.|After children, who? It has come to the point where shops shun the old and foreigners as well.
+국가인권위원회도 2017년 이러한 제한이 차별에 해당한다고 판단한 바 있다.|Komisi Nasional HAM pada 2017 pun pernah menilai pembatasan semacam ini termasuk diskriminasi.|In 2017 the National Human Rights Commission too found that such a restriction amounted to discrimination.
+사고의 책임을 합리적으로 나누는 기준과 보험을 마련한다면 모를까, 가게와 부모의 싸움에 맡겨 둘 일이 아니다.|Selama belum ada aturan dan asuransi yang membagi tanggung jawab secara wajar, ini tak bisa diserahkan pada pertengkaran toko dan orang tua.|Until there are rules and insurance that share liability reasonably, this is not something to be left to a quarrel between shops and parents.
+아이를 반기지 않는 사회가 아이가 없다고 한탄한들 누가 귀를 기울이겠는가.|Kalau masyarakat yang tak menyambut anak-anak mengeluh kekurangan anak, siapa yang mau mendengar?|If a society that does not welcome children laments its lack of them, who will listen?
+?글쓴이가 인정하는 가게 주인의 어려움은?|사고의 책임을 혼자 져야 한다.|손님이 줄어든다.|보험료가 비싸다.|외국인이 많이 온다.|2
+?이 글의 태도로 가장 알맞은 것은?|금지를 비판하고 제도의 개선을 요구한다.|가게의 결정을 지지한다.|부모의 잘못을 나무란다.|문제를 가볍게 여긴다.|6
+!Struktur tajuk Korea: fakta → pengakuan sisi lain (**-는 바 아니다**) → **그러나** + kritik → usul → pertanyaan retoris. Soal TOPIK II nomor 48–50 menanyakan tujuan, isian, dan sikap penulis dari teks seperti ini. || A Korean editorial runs: facts → conceding the other side (**-는 바 아니다**) → **그러나** + criticism → proposal → rhetorical question. TOPIK II items 48–50 ask for purpose, a blank and the writer's attitude in texts like this.
+@6-24|길 위에서|Di atas perjalanan|On the road
+> Merenungkan perjalanan belajar sendiri ~ Look back on your own journey
+~ 삶의 행위|언어|교육|감정|시간@|개념@|태도|철학·윤리
+#V-거든 · N(이)거든|Kalau (nanti) …, maka|If (when) … then
+= Syarat yang diikuti perintah atau ajakan. || A condition followed by a request or suggestion.
+힘이 [들거든] 언제든지 전화해라.|Kalau berat, teleponlah kapan saja.|If things get hard, call me any time.
+그를 [만나거든] 안부 전해 주세요.|Kalau bertemu dengannya, sampaikan salam.|If you see him, give him my regards.
+#V-았/었으면 싶다 · V-(으)면 하는 바람이다|Alangkah baiknya kalau|I wish, it is my hope that
+= Harapan yang halus. || A gentle wish.
+이 노래가 위로가 [되었으면 싶다].|Kuharap lagu ini menjadi penghiburan.|I wish this song may be a comfort.
+모두 [건강했으면 하는 바람이다].|Harapanku semoga semua sehat.|It is my hope that all may be well.
+%마지막 수업|Pelajaran terakhir|The last lesson
+선생님: 오늘이 마지막 수업이네요. 처음 만난 날 기억나요? 이름도 떨려서 못 말했는데.|Hari ini pelajaran terakhir. Ingat hari pertama? Menyebut nama saja gemetar.|This is our last lesson. Do you remember the first day? You were too nervous to say your name.
+리나: “저는 리나이에요”라고 해서 선생님이 고쳐 주셨잖아요.|Waktu itu saya salah menyebutkan akhiran setelah nama saya, dan Bapak/Ibu membetulkan.|I used the wrong ending after my name, and you corrected me.
+선생님: 하하, 그랬지요. 이제는 저하고 사설을 놓고 토론까지 하네요.|Haha, benar. Sekarang sudah sampai berdebat tentang tajuk rencana dengan saya.|Ha, so you did. And now you debate editorials with me.
+리나: 그런데도 아직 모르는 말이 끝이 없어요. 배울수록 멀어지는 산 같아요.|Meski begitu, kata yang tidak saya tahu masih tak ada habisnya. Seperti gunung yang makin didaki makin jauh.|Even so, there's no end to the words I don't know. It's like a mountain that recedes as I climb.
+선생님: 저도 매일 사전을 찾아요. 막히거든 처음 쓴 공책을 꺼내 보세요. 얼마나 멀리 왔는지 보일 거예요.|Saya pun setiap hari membuka kamus. Kalau mentok, keluarkan buku tulis pertamamu. Akan terlihat sudah sejauh mana kamu melangkah.|I look things up every day too. When you're stuck, take out your first notebook. You'll see how far you've come.
+리나: 선생님, 다음에는 제가 누군가에게 한국어를 가르쳐 줄 수 있었으면 싶어요.|Saya berharap kelak saya bisa mengajarkan bahasa Korea kepada seseorang.|I hope that one day I can teach Korean to someone myself.
+선생님: 벌써 하고 있잖아요. 그 마음이면 충분합니다.|Itu sudah kamu lakukan. Niat itu saja sudah cukup.|You already do. That heart is all it takes.
+?선생님은 막힐 때 무엇을 하라고 했어요?|처음 쓴 공책을 꺼내 보라고|사전을 버리라고|수업을 그만두라고|산에 올라가라고|5
+&당신이 여기까지 왔다면|Kalau Anda sudah sampai di sini|If you have come this far
+이 글을 읽고 있다면 당신은 이미 먼 길을 걸어온 사람이다.|Kalau Anda membaca tulisan ini, Anda sudah menempuh jalan yang jauh.|If you are reading this, you are someone who has already come a long way.
+처음에는 동그라미와 막대기로만 보이던 글자가 어느 날 소리가 되고, 소리는 뜻이 되었을 것이다.|Huruf yang mulanya cuma tampak seperti lingkaran dan tongkat suatu hari menjadi bunyi, lalu bunyi menjadi makna.|Letters that were once only circles and sticks turned one day into sounds, and the sounds into meaning.
+잊어버린 단어가 외운 단어보다 많다고 느낀 밤도 있었으리라.|Pasti ada malam ketika rasanya kata yang terlupa lebih banyak daripada yang dihafal.|There must have been nights when the words you had forgotten seemed more than those you knew.
+그러나 언어는 창고에 쌓는 물건이 아니라 몸에 스미는 비와 같아서, 젖은 줄도 모르는 사이에 당신을 바꾸어 놓는다.|Namun bahasa bukan barang yang ditumpuk di gudang, melainkan seperti hujan yang meresap ke tubuh, mengubah Anda tanpa terasa.|But a language is not goods piled in a storehouse; it is like rain that soaks into you, and changes you before you know you are wet.
+새로운 말을 배운다는 것은 세상을 보는 창을 하나 더 내는 일이다.|Mempelajari bahasa baru berarti membuka satu jendela lagi untuk memandang dunia.|To learn a new language is to open one more window on the world.
+시험은 끝이 있어도 배움에는 끝이 없으니, 지치거든 쉬어 가되 멈추지는 마시기를.|Ujian ada akhirnya, belajar tidak; kalau lelah beristirahatlah, tetapi jangan berhenti.|Exams come to an end but learning does not: when you are tired, rest, but do not stop.
+천 리 길도 한 걸음부터라 했다. 당신의 다음 한 걸음이 즐거웠으면 하는 바람이다.|Perjalanan seribu ri pun dimulai dari satu langkah. Semoga langkah Anda berikutnya menyenangkan.|A journey of a thousand ri begins with one step. It is my hope that your next one will be a happy one.
+?글쓴이는 언어를 무엇에 비유했는가?|몸에 스미는 비|창고의 물건|높은 산|긴 시험|4
+?글쓴이가 독자에게 바라는 것은?|쉬더라도 계속 배우는 것|시험을 다시 보는 것|단어를 모두 외우는 것|공부를 끝내는 것|6
+!**수고하셨습니다!** Semua pelajaran selesai. Langkah berikutnya: [simulasi TOPIK II](#/ujian/simulasi), latihan [menulis](#/menulis) dan [berbicara](#/bicara), lalu berita, novel, dan orang Korea sungguhan. || **수고하셨습니다!** You have finished every lesson. Next: a [TOPIK II mock test](#/ujian/simulasi), [writing](#/menulis) and [speaking](#/bicara) practice, and then the news, novels and real Korean people.
