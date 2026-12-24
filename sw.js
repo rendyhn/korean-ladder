@@ -1,7 +1,7 @@
 /* Service worker (template; build.js fills in the version and the file lists and writes ../sw.js).
    Same-origin files: network first, stored copy when offline. The page, the word list and the foundation are stored at the
    first visit; the lessons of the reader's language follow in the background, so the whole course works offline. */
-const PREFIX = 'koreanladder-', CACHE = PREFIX + 'fe58dc4033', RUNTIME = PREFIX + 'runtime';
+const PREFIX = 'koreanladder-', CACHE = PREFIX + 'b0cb5d7dd6', RUNTIME = PREFIX + 'runtime';
 const FILES = ["data/w.id.js","data/s0.id.js","app.id.js","data/w.en.js","data/s0.en.js","app.en.js","style.css"], LATER = ["data/s1.id.js","data/s2.id.js","data/s3.id.js","data/s4.id.js","data/s5.id.js","data/s6.id.js","data/idiom.id.js","data/talk.id.js","data/s1.en.js","data/s2.en.js","data/s3.en.js","data/s4.en.js","data/s5.en.js","data/s6.en.js","data/idiom.en.js","data/talk.en.js","data/ex.js","data/bank.js"];
 const PAGES = ['index.html', 'en/index.html'], pageOf = url => PAGES[+/\/en\/(index\.html)?$/.test(new URL(url).pathname)];
 const key = u => { const x = new URL(u, self.location.href); x.search = ''; x.hash = ''; return x.href; };
